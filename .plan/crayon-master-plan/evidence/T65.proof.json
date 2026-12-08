@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W13/T65",
+  "code": "T65",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-business --offline",
+      "exit_code": 0,
+      "duration_ms": 957,
+      "stdout_sha256": "6d168a5c60e7c3e0ef0715501ff093099d543b1c1f2d161f805e0bd7ef65b35d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 8 tests\ntest outreach_consent_is_normalized_and_reply_attribution_works ... ok\ntest billing_ledger_webhook_hmac_and_outreach_suppression ... ok\ntest reach_enforces_read_only_boundary_against_write_verbs ... ok\ntest reach_inbox_ingests_and_attributes_campaign_replies ... ok\ntest"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T65 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:40:41.619Z",
+  "envelope_sha256": "099c62d7048c4d05ae52165496b9beb839394a2b0ac33d6ebfd4c0f6faf8bcf4"
+}

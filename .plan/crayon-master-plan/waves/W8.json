@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W8",
+  "title": "Production Rust Binary Apps (Server, CLI, Worker, Host-Agent, Desktop)",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W8/T47",
+      "code": "T47",
+      "kind": "task",
+      "title": "Deepen apps/server Axum routes, state, middleware, and tests",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/server/src/main.rs",
+          "apps/server/src/state.rs",
+          "apps/server/src/routes.rs"
+        ],
+        "owner_globs": [
+          "apps/server/src/middleware.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W8.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-server --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "apps/server compiles with routes for all universes and integration tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T47",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T47.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W8/T48",
+      "code": "T48",
+      "kind": "task",
+      "title": "Deepen apps/cli universe commands, JSON formatting, and tests",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/cli/src/main.rs"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W8.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-cli --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "apps/cli subcommands and unit tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T48",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T48.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W8/T49",
+      "code": "T49",
+      "kind": "task",
+      "title": "Deepen apps/worker bounded Tokio dispatcher, retries, and tests",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/worker/src/main.rs"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W8.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-worker --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "apps/worker bounded job runtime and retry tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T49",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T49.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W8/T50",
+      "code": "T50",
+      "kind": "task",
+      "title": "Deepen apps/host-agent allowlisted executor, drift sync, and tests",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/host-agent/src/main.rs"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W8.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-host-agent --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "apps/host-agent typed executor and drift check tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T50",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T50.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W8/T51",
+      "code": "T51",
+      "kind": "task",
+      "title": "Deepen apps/desktop IDE buffer, LSP codec, git facade, and tests",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/desktop/src/main.rs",
+          "apps/desktop/src/buffer.rs",
+          "apps/desktop/src/lsp.rs"
+        ],
+        "owner_globs": [
+          "apps/desktop/src/git.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W8.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-desktop --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "apps/desktop buffer/LSP/git modules compile and perf/unit tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T51",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T51.proof.json"
+      }
+    }
+  ]
+}

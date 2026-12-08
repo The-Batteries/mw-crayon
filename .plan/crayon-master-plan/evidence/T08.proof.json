@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W2/T08",
+  "code": "T08",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python .brain/scripts/validate_master_task.py --batch .brain/batches/batch_a.json --allow-implementation",
+      "exit_code": 0,
+      "duration_ms": 232,
+      "stdout_sha256": "fbb13bb9869f9643442cc55a4e35f3891956b188eb25bf03f852e0946240fccd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "PASS: batch .brain\\batches\\batch_a.json validated with 0 errors.\r\n\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "batch_a.json passes --batch validation with exit code 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T16:56:38.438Z",
+  "envelope_sha256": "55edc8aac2e401c407a7b59adb0857d39b5362f82671306176044994c1030cf0"
+}

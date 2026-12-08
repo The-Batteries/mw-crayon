@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W2/T13",
+  "code": "T13",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python .brain/scripts/validate_master_task.py --batch .brain/batches/batch_f.json --allow-implementation",
+      "exit_code": 0,
+      "duration_ms": 236,
+      "stdout_sha256": "a30e3f8754c7fc00bbd9d53f211e30ade401bb9f416de9066f0a537b039eb54d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "PASS: batch .brain\\batches\\batch_f.json validated with 0 errors.\r\n\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "batch_f.json passes --batch validation with exit code 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T16:56:42.152Z",
+  "envelope_sha256": "c0c61299915fc06d7ebff87aff15721463f83240abc85499194565f4a5e8e0a2"
+}

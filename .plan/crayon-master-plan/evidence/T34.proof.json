@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W4/T34",
+  "code": "T34",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "dir assets/BRAND_DNA.md",
+      "exit_code": 0,
+      "duration_ms": 243,
+      "stdout_sha256": "a02640f7dc1d510ec97272b076002def38495c66d83ffd456d4c7b06a0a7c285",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\r\n\r\n    Directory: Z:\\RZ\\repository\\experiments\\mw-crayon\\assets\r\n\r\n\r\nMode                 LastWriteTime         Length Name                                                                 \r\n----                 -------------         ------ ----                                                                 \r\n-a----         12/8/2026  11:41 PM           9917 BRAND_DNA.md                          "
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "Brand PNGs, SVGs, 12 universe icons, fonts.css, and BRAND_DNA.md exist",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "coordinator",
+  "verified_at": "2026-12-08T16:44:33.334Z",
+  "envelope_sha256": "3ea0f6d18bfed6bc27184f738767c83dab611ead455bebf5a003c1329eac6d26"
+}

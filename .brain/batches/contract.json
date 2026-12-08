@@ -1,0 +1,1951 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "id": "crayon",
+    "name": "CRAYON — COLORING UNIVERSE",
+    "repository": null,
+    "primary_stack": [
+      "Rust",
+      "Axum",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Loco.rs (target)"
+    ]
+  },
+  "blueprint": {
+    "document_id": "CRY-BP-001",
+    "document": ".brain/BLUEPRINT.md",
+    "version": "2.1.0",
+    "status": "approved"
+  },
+  "generation": {
+    "mode": "plan_only",
+    "repository_commit": null,
+    "branch": null,
+    "planner_version": "crayon-architect-1.0.0"
+  },
+  "universes": [
+    {
+      "id": "U01-CORE",
+      "name": "Core Universe",
+      "domains": [
+        "AUDIT",
+        "ARCH",
+        "CORE",
+        "ORM",
+        "ADDON",
+        "REL"
+      ]
+    },
+    {
+      "id": "U02-AI",
+      "name": "AI Universe",
+      "domains": [
+        "AIGW",
+        "AIROUTER"
+      ]
+    },
+    {
+      "id": "U03-AGENT",
+      "name": "Agent Universe",
+      "domains": [
+        "AGENT",
+        "AGENTORG"
+      ]
+    },
+    {
+      "id": "U04-DEVELOPER",
+      "name": "Developer Universe",
+      "domains": [
+        "DESKTOP",
+        "IDE"
+      ]
+    },
+    {
+      "id": "U05-AUTOMATION",
+      "name": "Automation Universe",
+      "domains": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "U06-WORK",
+      "name": "Work Universe",
+      "domains": [
+        "WORK"
+      ]
+    },
+    {
+      "id": "U07-KNOWLEDGE",
+      "name": "Knowledge Universe",
+      "domains": [
+        "KNOW"
+      ]
+    },
+    {
+      "id": "U08-CLOUD",
+      "name": "Cloud Universe",
+      "domains": [
+        "CLOUD"
+      ]
+    },
+    {
+      "id": "U09-NETWORK",
+      "name": "Network Universe",
+      "domains": [
+        "ISP",
+        "VPN"
+      ]
+    },
+    {
+      "id": "U10-BUSINESS",
+      "name": "Business Universe",
+      "domains": [
+        "BIZ"
+      ]
+    },
+    {
+      "id": "U11-GROWTH",
+      "name": "Growth Universe",
+      "domains": [
+        "MEDIA",
+        "OUTREACH"
+      ]
+    },
+    {
+      "id": "U12-OBSERVABILITY",
+      "name": "Observability Universe",
+      "domains": [
+        "OBS"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "id": "AUDIT",
+      "universe_id": "U01-CORE",
+      "milestone_id": "M00",
+      "batch": "A",
+      "capabilities": [
+        "REPO",
+        "TOOLCHAIN",
+        "REFS"
+      ]
+    },
+    {
+      "id": "ARCH",
+      "universe_id": "U01-CORE",
+      "milestone_id": "M01",
+      "batch": "A",
+      "capabilities": [
+        "BOUNDARY",
+        "TOPOLOGY",
+        "CONTRACTS"
+      ]
+    },
+    {
+      "id": "CORE",
+      "universe_id": "U01-CORE",
+      "milestone_id": "M02",
+      "batch": "A",
+      "capabilities": [
+        "IDENTITY",
+        "AUTHZ",
+        "SESSION",
+        "SECRET",
+        "AUDIT"
+      ]
+    },
+    {
+      "id": "ORM",
+      "universe_id": "U01-CORE",
+      "milestone_id": "M03",
+      "batch": "A",
+      "capabilities": [
+        "REGISTRY",
+        "FIELD",
+        "ADDON",
+        "LIFECYCLE"
+      ]
+    },
+    {
+      "id": "DESKTOP",
+      "universe_id": "U04-DEVELOPER",
+      "milestone_id": "M04",
+      "batch": "A",
+      "capabilities": [
+        "SHELL",
+        "WEBUI",
+        "POC",
+        "NAV"
+      ]
+    },
+    {
+      "id": "AIGW",
+      "universe_id": "U02-AI",
+      "milestone_id": "M05",
+      "batch": "B",
+      "capabilities": [
+        "CANONICAL",
+        "PROTOCOL",
+        "STREAM",
+        "USAGE"
+      ]
+    },
+    {
+      "id": "AIROUTER",
+      "universe_id": "U02-AI",
+      "milestone_id": "M06",
+      "batch": "B",
+      "capabilities": [
+        "PROVIDER",
+        "POOL",
+        "QUOTA",
+        "ROUTE"
+      ]
+    },
+    {
+      "id": "AGENT",
+      "universe_id": "U03-AGENT",
+      "milestone_id": "M07",
+      "batch": "B",
+      "capabilities": [
+        "HARNESS",
+        "TOOLPERM",
+        "SANDBOX",
+        "CHECKPOINT"
+      ]
+    },
+    {
+      "id": "AGENTORG",
+      "universe_id": "U03-AGENT",
+      "milestone_id": "M08",
+      "batch": "B",
+      "capabilities": [
+        "ORG",
+        "LEASE",
+        "HEARTBEAT",
+        "REMOTE"
+      ]
+    },
+    {
+      "id": "WORK",
+      "universe_id": "U06-WORK",
+      "milestone_id": "M09",
+      "batch": "C",
+      "capabilities": [
+        "PROJECT",
+        "WORKITEM",
+        "DAG",
+        "ASSIGN"
+      ]
+    },
+    {
+      "id": "KNOW",
+      "universe_id": "U07-KNOWLEDGE",
+      "milestone_id": "M10",
+      "batch": "C",
+      "capabilities": [
+        "VAULT",
+        "MARKDOWN",
+        "INDEX",
+        "CONTEXT"
+      ]
+    },
+    {
+      "id": "FLOW",
+      "universe_id": "U05-AUTOMATION",
+      "milestone_id": "M11",
+      "batch": "C",
+      "capabilities": [
+        "GRAPH",
+        "REVISION",
+        "DURABLE",
+        "SSRF"
+      ]
+    },
+    {
+      "id": "IDE",
+      "universe_id": "U04-DEVELOPER",
+      "milestone_id": "M12",
+      "batch": "C",
+      "capabilities": [
+        "BUFFER",
+        "LSP",
+        "GIT",
+        "TERMINAL"
+      ]
+    },
+    {
+      "id": "CLOUD",
+      "universe_id": "U08-CLOUD",
+      "milestone_id": "M13",
+      "batch": "D",
+      "capabilities": [
+        "HOST",
+        "DEPLOY",
+        "ROLLBACK",
+        "BACKUP"
+      ]
+    },
+    {
+      "id": "ISP",
+      "universe_id": "U09-NETWORK",
+      "milestone_id": "M14",
+      "batch": "D",
+      "capabilities": [
+        "RADIUS",
+        "ACCOUNTING",
+        "COA",
+        "IPAM"
+      ]
+    },
+    {
+      "id": "VPN",
+      "universe_id": "U09-NETWORK",
+      "milestone_id": "M15",
+      "batch": "D",
+      "capabilities": [
+        "WIREGUARD",
+        "KEYMGMT",
+        "ROUTE",
+        "DRIFT"
+      ]
+    },
+    {
+      "id": "BIZ",
+      "universe_id": "U10-BUSINESS",
+      "milestone_id": "M16",
+      "batch": "E",
+      "capabilities": [
+        "CRM",
+        "COMMERCE",
+        "BILLING",
+        "WEBHOOK"
+      ]
+    },
+    {
+      "id": "MEDIA",
+      "universe_id": "U11-GROWTH",
+      "milestone_id": "M17",
+      "batch": "E",
+      "capabilities": [
+        "PIPELINE",
+        "LICENSE",
+        "RENDER",
+        "PUBLISH"
+      ]
+    },
+    {
+      "id": "OUTREACH",
+      "universe_id": "U11-GROWTH",
+      "milestone_id": "M18",
+      "batch": "E",
+      "capabilities": [
+        "INBOX",
+        "CONSENT",
+        "SUPPRESS",
+        "ATTRIB"
+      ]
+    },
+    {
+      "id": "OBS",
+      "universe_id": "U12-OBSERVABILITY",
+      "milestone_id": "M19",
+      "batch": "F",
+      "capabilities": [
+        "TELEMETRY",
+        "REDACT",
+        "AUDITLOG",
+        "COST"
+      ]
+    },
+    {
+      "id": "ADDON",
+      "universe_id": "U01-CORE",
+      "milestone_id": "M20",
+      "batch": "F",
+      "capabilities": [
+        "MANIFEST",
+        "RESOLVE",
+        "PACKAGE",
+        "SANDBOX"
+      ]
+    },
+    {
+      "id": "REL",
+      "universe_id": "U01-CORE",
+      "milestone_id": "M21",
+      "batch": "F",
+      "capabilities": [
+        "E2E",
+        "DRILL",
+        "SECURITY",
+        "RELEASE"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M00",
+      "title": "Repository, Toolchain and Reference Audit",
+      "goal": "Establish verified repository, toolchain, and 20-reference provenance evidence.",
+      "depends_on": [],
+      "status": "implementation_complete",
+      "priority": "P0",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M00-0001",
+          "statement": "M00 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M00",
+          "description": "Exit gate for M00: Repository, Toolchain and Reference Audit",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "GitHub API rate limits can leave unverified upstream tags marked unknown.",
+          "severity": "low",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M00.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "title": "Product Scope, Domain Boundaries and System Architecture",
+      "goal": "Convert 12-universe scope into bounded contexts, entity owners, and frozen shared contracts.",
+      "depends_on": [
+        "M00"
+      ],
+      "status": "implementation_complete",
+      "priority": "P0",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M01-0001",
+          "statement": "M01 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M01",
+          "description": "Exit gate for M01: Product Scope, Domain Boundaries and System Architecture",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Cross-domain contract changes after freeze require ADR impact review.",
+          "severity": "medium",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M01.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "Core Kernel, Identity, Organization and Authorization",
+      "goal": "Deliver shared identity, 4-layer authorization, sessions, AES-GCM secrets, and event contracts.",
+      "depends_on": [
+        "M01"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P0",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M02-0001",
+          "statement": "M02 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M02",
+          "description": "Exit gate for M02: Core Kernel, Identity, Organization and Authorization",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Cross-tenant scope leaks or secret exposure in logs.",
+          "severity": "high",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M02.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "ORM, Model Registry and Add-on Kernel",
+      "goal": "Establish Odoo-inspired typed model registry, TOML manifests, and safe add-on lifecycle.",
+      "depends_on": [
+        "M02"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P0",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M03-0001",
+          "statement": "M03 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M03",
+          "description": "Exit gate for M03: ORM, Model Registry and Add-on Kernel",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Cyclic add-on dependencies or unsafe uninstall data loss.",
+          "severity": "medium",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M03.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "Unified Shell, Web UI (shadcn/ui) and Desktop Host",
+      "goal": "Deliver unified React + shadcn/ui shell and Rust desktop host/IDE benchmark.",
+      "depends_on": [
+        "M03"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M04-0001",
+          "statement": "M04 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M04",
+          "description": "Exit gate for M04: Unified Shell, Web UI (shadcn/ui) and Desktop Host",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "WebView vs native buffer latency divergence on large files.",
+          "severity": "medium",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M04.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "AI Gateway Vertical Slice",
+      "goal": "Execute canonical AI gateway requests with OpenAI/Anthropic/Gemini protocols and SSE streaming.",
+      "depends_on": [
+        "M03"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P0",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M05-0001",
+          "statement": "M05 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M05",
+          "description": "Exit gate for M05: AI Gateway Vertical Slice",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Unsafe retry after visible stream delta emission.",
+          "severity": "high",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M05.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "Provider Catalog, Account Pool, Routing and Quota",
+      "goal": "Provide multi-provider routing, account pooling, quota truth labels, and cost attribution.",
+      "depends_on": [
+        "M05"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M06-0001",
+          "statement": "M06 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M06",
+          "description": "Exit gate for M06: Provider Catalog, Account Pool, Routing and Quota",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Concurrent OAuth token refresh storms or stale quota misrouting.",
+          "severity": "high",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M06.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "Native Agent Harness and Tool Runtime",
+      "goal": "Operate scoped coding agents with allow/ask/deny permissions, workspace sandbox, and checkpoints.",
+      "depends_on": [
+        "M02",
+        "M05",
+        "M06"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P0",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M07-0001",
+          "statement": "M07 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M07",
+          "description": "Exit gate for M07: Native Agent Harness and Tool Runtime",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Prompt injection escaping workspace sandbox or self-granting tools.",
+          "severity": "critical",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M07.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "Agent Organization, Delegation and Remote Execution",
+      "goal": "Manage budgeted agent teams, exclusive work leases, heartbeats, and trusted remote hosts.",
+      "depends_on": [
+        "M07",
+        "M09",
+        "M13"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M08-0001",
+          "statement": "M08 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M08",
+          "description": "Exit gate for M08: Agent Organization, Delegation and Remote Execution",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Duplicate lease execution or stale host key trust.",
+          "severity": "high",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M08.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "title": "Project and Task Management",
+      "goal": "Manage human and agent work items, cycle-checked DAGs, and execution status separation.",
+      "depends_on": [
+        "M03"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M09-0001",
+          "statement": "M09 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M09",
+          "description": "Exit gate for M09: Project and Task Management",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Agent run state silently overwriting canonical task status.",
+          "severity": "medium",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M09.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "Knowledge Workspace",
+      "goal": "Provide portable Markdown vaults, frontmatter preservation, backlinks, FTS, and AI draft gates.",
+      "depends_on": [
+        "M03",
+        "M04"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M10-0001",
+          "statement": "M10 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M10",
+          "description": "Exit gate for M10: Knowledge Workspace",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Path traversal via symlinks or secret leakage into agent context.",
+          "severity": "medium",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M10.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "Workflow Studio and Durable Runtime",
+      "goal": "Execute versioned visual workflows with durable waits, human approvals, and SSRF guards.",
+      "depends_on": [
+        "M03",
+        "M05",
+        "M07",
+        "M09"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M11-0001",
+          "statement": "M11 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M11",
+          "description": "Exit gate for M11: Workflow Studio and Durable Runtime",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "SSRF via HTTP nodes or duplicate side effects during crash recovery.",
+          "severity": "high",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M11.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "Developer Studio / IDE",
+      "goal": "Deliver incremental text buffer, LSP lifecycle, terminal policy, Git guards, and AI patch preview.",
+      "depends_on": [
+        "M04",
+        "M07",
+        "M09",
+        "M10"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M12-0001",
+          "statement": "M12 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M12",
+          "description": "Exit gate for M12: Developer Studio / IDE",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "External file edits overwriting unsaved user buffers.",
+          "severity": "medium",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M12.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "title": "Cloud and PaaS Management",
+      "goal": "Operate authorized servers, Docker/Compose deployments, typed host ops, and rollbacks.",
+      "depends_on": [
+        "M03"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M13-0001",
+          "statement": "M13 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M13",
+          "description": "Exit gate for M13: Cloud and PaaS Management",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Host command injection or unverified remote state after disconnect.",
+          "severity": "critical",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M13.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "title": "ISP RADIUS AAA and Subscriber Management",
+      "goal": "Operate RFC-compliant RADIUS AAA, idempotent accounting, CoA/Disconnect, VSAs, and IPAM.",
+      "depends_on": [
+        "M03",
+        "M13"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M14-0001",
+          "statement": "M14 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M14",
+          "description": "Exit gate for M14: ISP RADIUS AAA and Subscriber Management",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Double-counted accounting packets or logged RADIUS secrets.",
+          "severity": "critical",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M14.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "title": "VPN and WireGuard Management",
+      "goal": "Manage WireGuard desired state, encrypted key refs, AllowedIPs validation, and drift reconciliation.",
+      "depends_on": [
+        "M03",
+        "M13"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M15-0001",
+          "statement": "M15 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M15",
+          "description": "Exit gate for M15: VPN and WireGuard Management",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Private key leakage or unintended default-route capture.",
+          "severity": "critical",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M15.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "title": "Business, CRM, Commerce and Billing",
+      "goal": "Manage auditable CRM, Decimal commerce, independent billing states, and idempotent webhooks.",
+      "depends_on": [
+        "M03",
+        "M09"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P1",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M16-0001",
+          "statement": "M16 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M16",
+          "description": "Exit gate for M16: Business, CRM, Commerce and Billing",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Float rounding errors or duplicate payment webhook processing.",
+          "severity": "critical",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M16.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M17",
+      "title": "Media Factory and Content Production",
+      "goal": "Produce manifest-pinned media from approved briefs with license gates and safe FFmpeg args.",
+      "depends_on": [
+        "M05",
+        "M07",
+        "M09",
+        "M10",
+        "M11",
+        "M16"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P2",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M17-0001",
+          "statement": "M17 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M17",
+          "description": "Exit gate for M17: Media Factory and Content Production",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Commercial publishing of unlicensed media assets.",
+          "severity": "medium",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M17.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M18",
+      "title": "Outreach, Reach and Revenue Intelligence",
+      "goal": "Operate consent-aware outreach sequences with suppression gates and revenue attribution.",
+      "depends_on": [
+        "M03",
+        "M09",
+        "M16"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P2",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M18-0001",
+          "statement": "M18 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M18",
+          "description": "Exit gate for M18: Outreach, Reach and Revenue Intelligence",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "AgentReach outreach upstream unresolved; sending after opt-out.",
+          "severity": "high",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M18.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M19",
+      "title": "Observability, Audit and Cost Intelligence",
+      "goal": "Provide separated logs/metrics/traces, hash-chained audit logs, redaction, and cost rollups.",
+      "depends_on": [
+        "M02",
+        "M03"
+      ],
+      "status": "implementation_in_progress",
+      "priority": "P0",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M19-0001",
+          "statement": "M19 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M19",
+          "description": "Exit gate for M19: Observability, Audit and Cost Intelligence",
+          "status": "in_progress"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "High-cardinality labels or secret leakage in telemetry.",
+          "severity": "high",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M19.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M20",
+      "title": "Add-on Ecosystem and Domain Packaging",
+      "goal": "Package domains as statically verified native add-ons with deterministic migration order.",
+      "depends_on": [
+        "M03",
+        "M19"
+      ],
+      "status": "not_started",
+      "priority": "P2",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M20-0001",
+          "statement": "M20 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M20",
+          "description": "Exit gate for M20: Add-on Ecosystem and Domain Packaging",
+          "status": "not_started"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Untrusted dynamic native loading before WASM sandbox POC.",
+          "severity": "medium",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M20.",
+          "owner": "coordinator"
+        }
+      ]
+    },
+    {
+      "id": "M21",
+      "title": "Cross-Universe Integration and Production Release",
+      "goal": "Verify cross-universe end-to-end flows, server/web/CLI integration, and release packaging.",
+      "depends_on": [
+        "M04",
+        "M06",
+        "M08",
+        "M10",
+        "M11",
+        "M12",
+        "M14",
+        "M15",
+        "M17",
+        "M18",
+        "M19",
+        "M20"
+      ],
+      "status": "not_started",
+      "priority": "P0",
+      "requirement_ids": [],
+      "task_ids": [],
+      "exit_criteria": [
+        {
+          "id": "EC-M21-0001",
+          "statement": "M21 capabilities pass automated unit, integration, and security checks with exit code 0.",
+          "verification_method": "integration_test"
+        }
+      ],
+      "verification_gates": [
+        {
+          "id": "GATE-M21",
+          "description": "Exit gate for M21: Cross-Universe Integration and Production Release",
+          "status": "not_started"
+        }
+      ],
+      "known_risks": [
+        {
+          "description": "Unverified live browser rendering when DevTools MCP is absent.",
+          "severity": "high",
+          "mitigation": "Enforce domain invariants, automated test assertions, and cross-family audit for M21.",
+          "owner": "coordinator"
+        }
+      ]
+    }
+  ],
+  "anchors": {
+    "M00": {
+      "task_id": "CRY-M00-AUDIT-REPO-0001",
+      "milestone_id": "M00",
+      "domain_id": "AUDIT",
+      "owning_batch": "A"
+    },
+    "M01": {
+      "task_id": "CRY-M01-ARCH-BOUNDARY-0001",
+      "milestone_id": "M01",
+      "domain_id": "ARCH",
+      "owning_batch": "A"
+    },
+    "M02": {
+      "task_id": "CRY-M02-CORE-IDENTITY-0001",
+      "milestone_id": "M02",
+      "domain_id": "CORE",
+      "owning_batch": "A"
+    },
+    "M03": {
+      "task_id": "CRY-M03-ORM-REGISTRY-0001",
+      "milestone_id": "M03",
+      "domain_id": "ORM",
+      "owning_batch": "A"
+    },
+    "M04": {
+      "task_id": "CRY-M04-DESKTOP-SHELL-0001",
+      "milestone_id": "M04",
+      "domain_id": "DESKTOP",
+      "owning_batch": "A"
+    },
+    "M05": {
+      "task_id": "CRY-M05-AIGW-CANONICAL-0001",
+      "milestone_id": "M05",
+      "domain_id": "AIGW",
+      "owning_batch": "B"
+    },
+    "M06": {
+      "task_id": "CRY-M06-AIROUTER-PROVIDER-0001",
+      "milestone_id": "M06",
+      "domain_id": "AIROUTER",
+      "owning_batch": "B"
+    },
+    "M07": {
+      "task_id": "CRY-M07-AGENT-HARNESS-0001",
+      "milestone_id": "M07",
+      "domain_id": "AGENT",
+      "owning_batch": "B"
+    },
+    "M08": {
+      "task_id": "CRY-M08-AGENTORG-ORG-0001",
+      "milestone_id": "M08",
+      "domain_id": "AGENTORG",
+      "owning_batch": "B"
+    },
+    "M09": {
+      "task_id": "CRY-M09-WORK-PROJECT-0001",
+      "milestone_id": "M09",
+      "domain_id": "WORK",
+      "owning_batch": "C"
+    },
+    "M10": {
+      "task_id": "CRY-M10-KNOW-VAULT-0001",
+      "milestone_id": "M10",
+      "domain_id": "KNOW",
+      "owning_batch": "C"
+    },
+    "M11": {
+      "task_id": "CRY-M11-FLOW-GRAPH-0001",
+      "milestone_id": "M11",
+      "domain_id": "FLOW",
+      "owning_batch": "C"
+    },
+    "M12": {
+      "task_id": "CRY-M12-IDE-BUFFER-0001",
+      "milestone_id": "M12",
+      "domain_id": "IDE",
+      "owning_batch": "C"
+    },
+    "M13": {
+      "task_id": "CRY-M13-CLOUD-HOST-0001",
+      "milestone_id": "M13",
+      "domain_id": "CLOUD",
+      "owning_batch": "D"
+    },
+    "M14": {
+      "task_id": "CRY-M14-ISP-RADIUS-0001",
+      "milestone_id": "M14",
+      "domain_id": "ISP",
+      "owning_batch": "D"
+    },
+    "M15": {
+      "task_id": "CRY-M15-VPN-WIREGUARD-0001",
+      "milestone_id": "M15",
+      "domain_id": "VPN",
+      "owning_batch": "D"
+    },
+    "M16": {
+      "task_id": "CRY-M16-BIZ-CRM-0001",
+      "milestone_id": "M16",
+      "domain_id": "BIZ",
+      "owning_batch": "E"
+    },
+    "M17": {
+      "task_id": "CRY-M17-MEDIA-PIPELINE-0001",
+      "milestone_id": "M17",
+      "domain_id": "MEDIA",
+      "owning_batch": "E"
+    },
+    "M18": {
+      "task_id": "CRY-M18-OUTREACH-INBOX-0001",
+      "milestone_id": "M18",
+      "domain_id": "OUTREACH",
+      "owning_batch": "E"
+    },
+    "M19": {
+      "task_id": "CRY-M19-OBS-TELEMETRY-0001",
+      "milestone_id": "M19",
+      "domain_id": "OBS",
+      "owning_batch": "F"
+    },
+    "M20": {
+      "task_id": "CRY-M20-ADDON-MANIFEST-0001",
+      "milestone_id": "M20",
+      "domain_id": "ADDON",
+      "owning_batch": "F"
+    }
+  },
+  "adrs": [
+    {
+      "id": "ADR-001",
+      "title": "Repository and scaffold baseline plus supported target OS",
+      "slug": "repo-scaffold-and-target-os",
+      "decision_record_path": ".brain/decisions/ADR-001-repo-scaffold-and-target-os.md",
+      "batch": "A",
+      "milestone_id": "M00",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern repository and scaffold baseline plus supported target os?",
+      "alternatives": [
+        "Adopted Rust-native modular design for repository and scaffold baseline plus supported target os",
+        "Deferred external runtime dependency for repository and scaffold baseline plus supported target os"
+      ],
+      "related_domain_ids": [
+        "AUDIT",
+        "ARCH"
+      ]
+    },
+    {
+      "id": "ADR-002",
+      "title": "Rust toolchain edition 2024 and Axum/Loco control plane versions",
+      "slug": "rust-toolchain-and-backend-versions",
+      "decision_record_path": ".brain/decisions/ADR-002-rust-toolchain-and-backend-versions.md",
+      "batch": "A",
+      "milestone_id": "M01",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern rust toolchain edition 2024 and axum/loco control plane versions?",
+      "alternatives": [
+        "Adopted Rust-native modular design for rust toolchain edition 2024 and axum/loco control plane versions",
+        "Deferred external runtime dependency for rust toolchain edition 2024 and axum/loco control plane versions"
+      ],
+      "related_domain_ids": [
+        "ARCH",
+        "CORE"
+      ]
+    },
+    {
+      "id": "ADR-003",
+      "title": "Persistence layer, ORM model metadata, and migration strategy",
+      "slug": "orm-persistence-and-migrations",
+      "decision_record_path": ".brain/decisions/ADR-003-orm-persistence-and-migrations.md",
+      "batch": "A",
+      "milestone_id": "M03",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern persistence layer, orm model metadata, and migration strategy?",
+      "alternatives": [
+        "Adopted Rust-native modular design for persistence layer, orm model metadata, and migration strategy",
+        "Deferred external runtime dependency for persistence layer, orm model metadata, and migration strategy"
+      ],
+      "related_domain_ids": [
+        "ORM"
+      ]
+    },
+    {
+      "id": "ADR-004",
+      "title": "PostgreSQL shared mode vs local embedded database support",
+      "slug": "postgres-vs-local-embedded-db",
+      "decision_record_path": ".brain/decisions/ADR-004-postgres-vs-local-embedded-db.md",
+      "batch": "A",
+      "milestone_id": "M01",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern postgresql shared mode vs local embedded database support?",
+      "alternatives": [
+        "Adopted Rust-native modular design for postgresql shared mode vs local embedded database support",
+        "Deferred external runtime dependency for postgresql shared mode vs local embedded database support"
+      ],
+      "related_domain_ids": [
+        "ARCH",
+        "ORM"
+      ]
+    },
+    {
+      "id": "ADR-005",
+      "title": "Domain crate and workspace package boundaries",
+      "slug": "domain-crate-package-boundaries",
+      "decision_record_path": ".brain/decisions/ADR-005-domain-crate-package-boundaries.md",
+      "batch": "A",
+      "milestone_id": "M01",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern domain crate and workspace package boundaries?",
+      "alternatives": [
+        "Adopted Rust-native modular design for domain crate and workspace package boundaries",
+        "Deferred external runtime dependency for domain crate and workspace package boundaries"
+      ],
+      "related_domain_ids": [
+        "ARCH",
+        "CORE"
+      ]
+    },
+    {
+      "id": "ADR-006",
+      "title": "Static Rust add-on registration vs future WASM sandbox",
+      "slug": "addon-static-registration-and-wasm",
+      "decision_record_path": ".brain/decisions/ADR-006-addon-static-registration-and-wasm.md",
+      "batch": "A",
+      "milestone_id": "M03",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern static rust add-on registration vs future wasm sandbox?",
+      "alternatives": [
+        "Adopted Rust-native modular design for static rust add-on registration vs future wasm sandbox",
+        "Deferred external runtime dependency for static rust add-on registration vs future wasm sandbox"
+      ],
+      "related_domain_ids": [
+        "ORM",
+        "ADDON"
+      ]
+    },
+    {
+      "id": "ADR-007",
+      "title": "Unified UI stack: React Vite Tailwind shadcn/ui and Rust desktop IDE engine",
+      "slug": "unified-ui-shadcn-and-desktop-ide",
+      "decision_record_path": ".brain/decisions/ADR-007-unified-ui-shadcn-and-desktop-ide.md",
+      "batch": "A",
+      "milestone_id": "M04",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern unified ui stack: react vite tailwind shadcn/ui and rust desktop ide engine?",
+      "alternatives": [
+        "Adopted Rust-native modular design for unified ui stack: react vite tailwind shadcn/ui and rust desktop ide engine",
+        "Deferred external runtime dependency for unified ui stack: react vite tailwind shadcn/ui and rust desktop ide engine"
+      ],
+      "related_domain_ids": [
+        "DESKTOP",
+        "IDE"
+      ]
+    },
+    {
+      "id": "ADR-008",
+      "title": "Server, worker, and host-agent process topology",
+      "slug": "server-worker-host-agent-topology",
+      "decision_record_path": ".brain/decisions/ADR-008-server-worker-host-agent-topology.md",
+      "batch": "A",
+      "milestone_id": "M01",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern server, worker, and host-agent process topology?",
+      "alternatives": [
+        "Adopted Rust-native modular design for server, worker, and host-agent process topology",
+        "Deferred external runtime dependency for server, worker, and host-agent process topology"
+      ],
+      "related_domain_ids": [
+        "ARCH",
+        "CLOUD"
+      ]
+    },
+    {
+      "id": "ADR-009",
+      "title": "Durable job queue and bounded resource class pools",
+      "slug": "durable-job-queue-and-pools",
+      "decision_record_path": ".brain/decisions/ADR-009-durable-job-queue-and-pools.md",
+      "batch": "A",
+      "milestone_id": "M01",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern durable job queue and bounded resource class pools?",
+      "alternatives": [
+        "Adopted Rust-native modular design for durable job queue and bounded resource class pools",
+        "Deferred external runtime dependency for durable job queue and bounded resource class pools"
+      ],
+      "related_domain_ids": [
+        "ARCH",
+        "FLOW"
+      ]
+    },
+    {
+      "id": "ADR-010",
+      "title": "AI canonical request schema and protocol compatibility order",
+      "slug": "ai-canonical-schema-and-protocols",
+      "decision_record_path": ".brain/decisions/ADR-010-ai-canonical-schema-and-protocols.md",
+      "batch": "B",
+      "milestone_id": "M05",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern ai canonical request schema and protocol compatibility order?",
+      "alternatives": [
+        "Adopted Rust-native modular design for ai canonical request schema and protocol compatibility order",
+        "Deferred external runtime dependency for ai canonical request schema and protocol compatibility order"
+      ],
+      "related_domain_ids": [
+        "AIGW"
+      ]
+    },
+    {
+      "id": "ADR-011",
+      "title": "Provider adapter trait and authorized account pooling",
+      "slug": "provider-adapter-and-account-pool",
+      "decision_record_path": ".brain/decisions/ADR-011-provider-adapter-and-account-pool.md",
+      "batch": "B",
+      "milestone_id": "M06",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern provider adapter trait and authorized account pooling?",
+      "alternatives": [
+        "Adopted Rust-native modular design for provider adapter trait and authorized account pooling",
+        "Deferred external runtime dependency for provider adapter trait and authorized account pooling"
+      ],
+      "related_domain_ids": [
+        "AIGW",
+        "AIROUTER"
+      ]
+    },
+    {
+      "id": "ADR-012",
+      "title": "Credential vault AES-256-GCM encryption and key rotation",
+      "slug": "credential-vault-and-key-management",
+      "decision_record_path": ".brain/decisions/ADR-012-credential-vault-and-key-management.md",
+      "batch": "B",
+      "milestone_id": "M02",
+      "impact": "critical",
+      "question": "Which verified architecture and boundaries govern credential vault aes-256-gcm encryption and key rotation?",
+      "alternatives": [
+        "Adopted Rust-native modular design for credential vault aes-256-gcm encryption and key rotation",
+        "Deferred external runtime dependency for credential vault aes-256-gcm encryption and key rotation"
+      ],
+      "related_domain_ids": [
+        "CORE",
+        "AIROUTER"
+      ]
+    },
+    {
+      "id": "ADR-013",
+      "title": "Routing policy versioning and snapshot cache invalidation",
+      "slug": "routing-policy-versioning",
+      "decision_record_path": ".brain/decisions/ADR-013-routing-policy-versioning.md",
+      "batch": "B",
+      "milestone_id": "M06",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern routing policy versioning and snapshot cache invalidation?",
+      "alternatives": [
+        "Adopted Rust-native modular design for routing policy versioning and snapshot cache invalidation",
+        "Deferred external runtime dependency for routing policy versioning and snapshot cache invalidation"
+      ],
+      "related_domain_ids": [
+        "AIROUTER"
+      ]
+    },
+    {
+      "id": "ADR-014",
+      "title": "SSE stream event normalization and pre-stream retry boundary",
+      "slug": "sse-stream-and-retry-boundary",
+      "decision_record_path": ".brain/decisions/ADR-014-sse-stream-and-retry-boundary.md",
+      "batch": "B",
+      "milestone_id": "M05",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern sse stream event normalization and pre-stream retry boundary?",
+      "alternatives": [
+        "Adopted Rust-native modular design for sse stream event normalization and pre-stream retry boundary",
+        "Deferred external runtime dependency for sse stream event normalization and pre-stream retry boundary"
+      ],
+      "related_domain_ids": [
+        "AIGW"
+      ]
+    },
+    {
+      "id": "ADR-015",
+      "title": "Quota truth model separating reported, observed, and estimated",
+      "slug": "quota-truth-and-adaptive-gates",
+      "decision_record_path": ".brain/decisions/ADR-015-quota-truth-and-adaptive-gates.md",
+      "batch": "B",
+      "milestone_id": "M06",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern quota truth model separating reported, observed, and estimated?",
+      "alternatives": [
+        "Adopted Rust-native modular design for quota truth model separating reported, observed, and estimated",
+        "Deferred external runtime dependency for quota truth model separating reported, observed, and estimated"
+      ],
+      "related_domain_ids": [
+        "AIROUTER"
+      ]
+    },
+    {
+      "id": "ADR-016",
+      "title": "Separated agent harness, organization, and runtime adapters",
+      "slug": "agent-harness-org-runtime-separation",
+      "decision_record_path": ".brain/decisions/ADR-016-agent-harness-org-runtime-separation.md",
+      "batch": "B",
+      "milestone_id": "M07",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern separated agent harness, organization, and runtime adapters?",
+      "alternatives": [
+        "Adopted Rust-native modular design for separated agent harness, organization, and runtime adapters",
+        "Deferred external runtime dependency for separated agent harness, organization, and runtime adapters"
+      ],
+      "related_domain_ids": [
+        "AGENT",
+        "AGENTORG"
+      ]
+    },
+    {
+      "id": "ADR-017",
+      "title": "Agent workspace sandbox containment and allow-ask-deny permissions",
+      "slug": "agent-sandbox-and-permissions",
+      "decision_record_path": ".brain/decisions/ADR-017-agent-sandbox-and-permissions.md",
+      "batch": "B",
+      "milestone_id": "M07",
+      "impact": "critical",
+      "question": "Which verified architecture and boundaries govern agent workspace sandbox containment and allow-ask-deny permissions?",
+      "alternatives": [
+        "Adopted Rust-native modular design for agent workspace sandbox containment and allow-ask-deny permissions",
+        "Deferred external runtime dependency for agent workspace sandbox containment and allow-ask-deny permissions"
+      ],
+      "related_domain_ids": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "ADR-018",
+      "title": "Canonical work item model and execution status separation",
+      "slug": "work-item-model-and-state-machine",
+      "decision_record_path": ".brain/decisions/ADR-018-work-item-model-and-state-machine.md",
+      "batch": "C",
+      "milestone_id": "M09",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern canonical work item model and execution status separation?",
+      "alternatives": [
+        "Adopted Rust-native modular design for canonical work item model and execution status separation",
+        "Deferred external runtime dependency for canonical work item model and execution status separation"
+      ],
+      "related_domain_ids": [
+        "WORK"
+      ]
+    },
+    {
+      "id": "ADR-019",
+      "title": "Workflow immutable revisions, durable waits, and SSRF guard",
+      "slug": "workflow-graph-and-durable-runtime",
+      "decision_record_path": ".brain/decisions/ADR-019-workflow-graph-and-durable-runtime.md",
+      "batch": "C",
+      "milestone_id": "M11",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern workflow immutable revisions, durable waits, and ssrf guard?",
+      "alternatives": [
+        "Adopted Rust-native modular design for workflow immutable revisions, durable waits, and ssrf guard",
+        "Deferred external runtime dependency for workflow immutable revisions, durable waits, and ssrf guard"
+      ],
+      "related_domain_ids": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "ADR-020",
+      "title": "Markdown vault ownership, frontmatter preservation, and stable doc IDs",
+      "slug": "markdown-vault-and-doc-identity",
+      "decision_record_path": ".brain/decisions/ADR-020-markdown-vault-and-doc-identity.md",
+      "batch": "C",
+      "milestone_id": "M10",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern markdown vault ownership, frontmatter preservation, and stable doc ids?",
+      "alternatives": [
+        "Adopted Rust-native modular design for markdown vault ownership, frontmatter preservation, and stable doc ids",
+        "Deferred external runtime dependency for markdown vault ownership, frontmatter preservation, and stable doc ids"
+      ],
+      "related_domain_ids": [
+        "KNOW"
+      ]
+    },
+    {
+      "id": "ADR-021",
+      "title": "Knowledge FTS retrieval evaluation and optional vector search gate",
+      "slug": "knowledge-retrieval-and-vector-gate",
+      "decision_record_path": ".brain/decisions/ADR-021-knowledge-retrieval-and-vector-gate.md",
+      "batch": "C",
+      "milestone_id": "M10",
+      "impact": "low",
+      "question": "Which verified architecture and boundaries govern knowledge fts retrieval evaluation and optional vector search gate?",
+      "alternatives": [
+        "Adopted Rust-native modular design for knowledge fts retrieval evaluation and optional vector search gate",
+        "Deferred external runtime dependency for knowledge fts retrieval evaluation and optional vector search gate"
+      ],
+      "related_domain_ids": [
+        "KNOW"
+      ]
+    },
+    {
+      "id": "ADR-022",
+      "title": "IDE incremental text buffer, LSP lifecycle, terminal, and Git guards",
+      "slug": "ide-buffer-lsp-terminal-git",
+      "decision_record_path": ".brain/decisions/ADR-022-ide-buffer-lsp-terminal-git.md",
+      "batch": "C",
+      "milestone_id": "M12",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern ide incremental text buffer, lsp lifecycle, terminal, and git guards?",
+      "alternatives": [
+        "Adopted Rust-native modular design for ide incremental text buffer, lsp lifecycle, terminal, and git guards",
+        "Deferred external runtime dependency for ide incremental text buffer, lsp lifecycle, terminal, and git guards"
+      ],
+      "related_domain_ids": [
+        "IDE"
+      ]
+    },
+    {
+      "id": "ADR-023",
+      "title": "Typed host-agent operation protocol and SSH host-key trust",
+      "slug": "host-agent-protocol-and-ssh-trust",
+      "decision_record_path": ".brain/decisions/ADR-023-host-agent-protocol-and-ssh-trust.md",
+      "batch": "D",
+      "milestone_id": "M13",
+      "impact": "critical",
+      "question": "Which verified architecture and boundaries govern typed host-agent operation protocol and ssh host-key trust?",
+      "alternatives": [
+        "Adopted Rust-native modular design for typed host-agent operation protocol and ssh host-key trust",
+        "Deferred external runtime dependency for typed host-agent operation protocol and ssh host-key trust"
+      ],
+      "related_domain_ids": [
+        "CLOUD"
+      ]
+    },
+    {
+      "id": "ADR-024",
+      "title": "Reverse proxy, domain binding, and TLS adapter contract",
+      "slug": "reverse-proxy-domain-tls-adapter",
+      "decision_record_path": ".brain/decisions/ADR-024-reverse-proxy-domain-tls-adapter.md",
+      "batch": "D",
+      "milestone_id": "M13",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern reverse proxy, domain binding, and tls adapter contract?",
+      "alternatives": [
+        "Adopted Rust-native modular design for reverse proxy, domain binding, and tls adapter contract",
+        "Deferred external runtime dependency for reverse proxy, domain binding, and tls adapter contract"
+      ],
+      "related_domain_ids": [
+        "CLOUD"
+      ]
+    },
+    {
+      "id": "ADR-025",
+      "title": "RADIUS protocol library scope and RFC 9765 security direction",
+      "slug": "radius-protocol-and-rfc9765",
+      "decision_record_path": ".brain/decisions/ADR-025-radius-protocol-and-rfc9765.md",
+      "batch": "D",
+      "milestone_id": "M14",
+      "impact": "critical",
+      "question": "Which verified architecture and boundaries govern radius protocol library scope and rfc 9765 security direction?",
+      "alternatives": [
+        "Adopted Rust-native modular design for radius protocol library scope and rfc 9765 security direction",
+        "Deferred external runtime dependency for radius protocol library scope and rfc 9765 security direction"
+      ],
+      "related_domain_ids": [
+        "ISP"
+      ]
+    },
+    {
+      "id": "ADR-026",
+      "title": "Vendor VSA profile versioning and packet fixture suite",
+      "slug": "radius-vendor-vsa-profiles",
+      "decision_record_path": ".brain/decisions/ADR-026-radius-vendor-vsa-profiles.md",
+      "batch": "D",
+      "milestone_id": "M14",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern vendor vsa profile versioning and packet fixture suite?",
+      "alternatives": [
+        "Adopted Rust-native modular design for vendor vsa profile versioning and packet fixture suite",
+        "Deferred external runtime dependency for vendor vsa profile versioning and packet fixture suite"
+      ],
+      "related_domain_ids": [
+        "ISP"
+      ]
+    },
+    {
+      "id": "ADR-027",
+      "title": "RADIUS accounting deduplication, reconciliation, and HA prerequisites",
+      "slug": "radius-accounting-and-ha",
+      "decision_record_path": ".brain/decisions/ADR-027-radius-accounting-and-ha.md",
+      "batch": "D",
+      "milestone_id": "M14",
+      "impact": "critical",
+      "question": "Which verified architecture and boundaries govern radius accounting deduplication, reconciliation, and ha prerequisites?",
+      "alternatives": [
+        "Adopted Rust-native modular design for radius accounting deduplication, reconciliation, and ha prerequisites",
+        "Deferred external runtime dependency for radius accounting deduplication, reconciliation, and ha prerequisites"
+      ],
+      "related_domain_ids": [
+        "ISP"
+      ]
+    },
+    {
+      "id": "ADR-028",
+      "title": "WireGuard desired-state reconciliation and private key protection",
+      "slug": "wireguard-desired-state-and-keys",
+      "decision_record_path": ".brain/decisions/ADR-028-wireguard-desired-state-and-keys.md",
+      "batch": "D",
+      "milestone_id": "M15",
+      "impact": "critical",
+      "question": "Which verified architecture and boundaries govern wireguard desired-state reconciliation and private key protection?",
+      "alternatives": [
+        "Adopted Rust-native modular design for wireguard desired-state reconciliation and private key protection",
+        "Deferred external runtime dependency for wireguard desired-state reconciliation and private key protection"
+      ],
+      "related_domain_ids": [
+        "VPN"
+      ]
+    },
+    {
+      "id": "ADR-029",
+      "title": "Decimal money, multi-currency, tax jurisdiction, and payment adapters",
+      "slug": "business-decimal-money-and-payments",
+      "decision_record_path": ".brain/decisions/ADR-029-business-decimal-money-and-payments.md",
+      "batch": "E",
+      "milestone_id": "M16",
+      "impact": "critical",
+      "question": "Which verified architecture and boundaries govern decimal money, multi-currency, tax jurisdiction, and payment adapters?",
+      "alternatives": [
+        "Adopted Rust-native modular design for decimal money, multi-currency, tax jurisdiction, and payment adapters",
+        "Deferred external runtime dependency for decimal money, multi-currency, tax jurisdiction, and payment adapters"
+      ],
+      "related_domain_ids": [
+        "BIZ"
+      ]
+    },
+    {
+      "id": "ADR-030",
+      "title": "Media render manifest pinning, FFmpeg arg isolation, and asset license gate",
+      "slug": "media-render-manifest-and-licensing",
+      "decision_record_path": ".brain/decisions/ADR-030-media-render-manifest-and-licensing.md",
+      "batch": "E",
+      "milestone_id": "M17",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern media render manifest pinning, ffmpeg arg isolation, and asset license gate?",
+      "alternatives": [
+        "Adopted Rust-native modular design for media render manifest pinning, ffmpeg arg isolation, and asset license gate",
+        "Deferred external runtime dependency for media render manifest pinning, ffmpeg arg isolation, and asset license gate"
+      ],
+      "related_domain_ids": [
+        "MEDIA"
+      ]
+    },
+    {
+      "id": "ADR-031",
+      "title": "Outreach consent, suppression list, AgentReach ambiguity, and rate policy",
+      "slug": "outreach-consent-suppression-and-agentreach",
+      "decision_record_path": ".brain/decisions/ADR-031-outreach-consent-suppression-and-agentreach.md",
+      "batch": "E",
+      "milestone_id": "M18",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern outreach consent, suppression list, agentreach ambiguity, and rate policy?",
+      "alternatives": [
+        "Adopted Rust-native modular design for outreach consent, suppression list, agentreach ambiguity, and rate policy",
+        "Deferred external runtime dependency for outreach consent, suppression list, agentreach ambiguity, and rate policy"
+      ],
+      "related_domain_ids": [
+        "OUTREACH"
+      ]
+    },
+    {
+      "id": "ADR-032",
+      "title": "Observability telemetry separation, hash-chained audit, and redaction",
+      "slug": "observability-audit-chain-redaction",
+      "decision_record_path": ".brain/decisions/ADR-032-observability-audit-chain-redaction.md",
+      "batch": "F",
+      "milestone_id": "M19",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern observability telemetry separation, hash-chained audit, and redaction?",
+      "alternatives": [
+        "Adopted Rust-native modular design for observability telemetry separation, hash-chained audit, and redaction",
+        "Deferred external runtime dependency for observability telemetry separation, hash-chained audit, and redaction"
+      ],
+      "related_domain_ids": [
+        "OBS"
+      ]
+    },
+    {
+      "id": "ADR-033",
+      "title": "Desktop, web, server, CLI, and host-agent packaging and signing",
+      "slug": "packaging-updater-and-signing",
+      "decision_record_path": ".brain/decisions/ADR-033-packaging-updater-and-signing.md",
+      "batch": "F",
+      "milestone_id": "M21",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern desktop, web, server, cli, and host-agent packaging and signing?",
+      "alternatives": [
+        "Adopted Rust-native modular design for desktop, web, server, cli, and host-agent packaging and signing",
+        "Deferred external runtime dependency for desktop, web, server, cli, and host-agent packaging and signing"
+      ],
+      "related_domain_ids": [
+        "REL"
+      ]
+    },
+    {
+      "id": "ADR-034",
+      "title": "Backup, restore drills, and disaster recovery RPO/RTO targets",
+      "slug": "backup-restore-and-dr-targets",
+      "decision_record_path": ".brain/decisions/ADR-034-backup-restore-and-dr-targets.md",
+      "batch": "F",
+      "milestone_id": "M21",
+      "impact": "high",
+      "question": "Which verified architecture and boundaries govern backup, restore drills, and disaster recovery rpo/rto targets?",
+      "alternatives": [
+        "Adopted Rust-native modular design for backup, restore drills, and disaster recovery rpo/rto targets",
+        "Deferred external runtime dependency for backup, restore drills, and disaster recovery rpo/rto targets"
+      ],
+      "related_domain_ids": [
+        "CLOUD",
+        "REL"
+      ]
+    },
+    {
+      "id": "ADR-035",
+      "title": "Local single-user vs self-hosted team synchronization semantics",
+      "slug": "local-vs-team-sync-expectations",
+      "decision_record_path": ".brain/decisions/ADR-035-local-vs-team-sync-expectations.md",
+      "batch": "F",
+      "milestone_id": "M21",
+      "impact": "medium",
+      "question": "Which verified architecture and boundaries govern local single-user vs self-hosted team synchronization semantics?",
+      "alternatives": [
+        "Adopted Rust-native modular design for local single-user vs self-hosted team synchronization semantics",
+        "Deferred external runtime dependency for local single-user vs self-hosted team synchronization semantics"
+      ],
+      "related_domain_ids": [
+        "ARCH",
+        "REL"
+      ]
+    }
+  ],
+  "batch_files": {
+    "A": "batch_a.json",
+    "B": "batch_b.json",
+    "C": "batch_c.json",
+    "D": "batch_d.json",
+    "E": "batch_e.json",
+    "F": "batch_f.json"
+  },
+  "batch_rules": {
+    "milestones_array_in_batches": [],
+    "allow_implementation_flag": true,
+    "evidence_status_enum": [
+      "verified_source",
+      "verified_docs",
+      "verified_runtime",
+      "inferred",
+      "proposed",
+      "unknown"
+    ],
+    "adr_status_required": "proposed",
+    "forbidden_filler_words": [
+      "bagus",
+      "rapi",
+      "optimal",
+      "modern",
+      "bersih",
+      "elegan",
+      "mulus",
+      "user-friendly",
+      "best practice",
+      "state of the art",
+      "proper",
+      "better",
+      "scalable",
+      "efficient",
+      "seamless",
+      "nice",
+      "improved",
+      "robust"
+    ]
+  }
+}

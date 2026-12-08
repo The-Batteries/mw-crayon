@@ -1,0 +1,17 @@
+[package]
+name = "crayon-agent"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+crayon-core.workspace = true
+crayon-orm.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+tokio.workspace = true
+async-trait.workspace = true
+rust_decimal.workspace = true

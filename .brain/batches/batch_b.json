@@ -1,0 +1,3397 @@
+{
+  "milestones": [],
+  "requirements": [
+    {
+      "id": "CRY-REQ-AIGW-CANONICAL-0001",
+      "title": "Implement AIGW CANONICAL capability in M05",
+      "universe_id": "U02-AI",
+      "domain_id": "AIGW",
+      "capability_id": "CANONICAL",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AIGW/CANONICAL contract in crates/crayon-ai/src/lib.rs as part of AI Gateway Vertical Slice.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Canonical AI gateway request/response types, protocol adapters, SSE, and usage tracking across U02-AI.",
+      "scope_in": [
+        "AIGW.CANONICAL data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M05"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AIGW-CANONICAL-0001",
+          "statement": "AIGW CANONICAL exposes typed contracts in crates/crayon-ai/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M05-AIGW-CANONICAL-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AIGW-CANONICAL-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AIGW/CANONICAL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M05/AIGW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-010",
+        "ADR-014"
+      ],
+      "task_ids": [
+        "CRY-M05-AIGW-CANONICAL-0001"
+      ],
+      "milestone_id": "M05",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AIGW-PROTOCOL-0001",
+      "title": "Implement AIGW PROTOCOL capability in M05",
+      "universe_id": "U02-AI",
+      "domain_id": "AIGW",
+      "capability_id": "PROTOCOL",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AIGW/PROTOCOL contract in crates/crayon-ai/src/lib.rs as part of AI Gateway Vertical Slice.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Canonical AI gateway request/response types, protocol adapters, SSE, and usage tracking across U02-AI.",
+      "scope_in": [
+        "AIGW.PROTOCOL data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M05"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AIGW-PROTOCOL-0001",
+          "statement": "AIGW PROTOCOL exposes typed contracts in crates/crayon-ai/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M05-AIGW-PROTOCOL-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AIGW-PROTOCOL-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AIGW/PROTOCOL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M05/AIGW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-010",
+        "ADR-014"
+      ],
+      "task_ids": [
+        "CRY-M05-AIGW-PROTOCOL-0001"
+      ],
+      "milestone_id": "M05",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AIGW-STREAM-0001",
+      "title": "Implement AIGW STREAM capability in M05",
+      "universe_id": "U02-AI",
+      "domain_id": "AIGW",
+      "capability_id": "STREAM",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AIGW/STREAM contract in crates/crayon-ai/src/lib.rs as part of AI Gateway Vertical Slice.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Canonical AI gateway request/response types, protocol adapters, SSE, and usage tracking across U02-AI.",
+      "scope_in": [
+        "AIGW.STREAM data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M05"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AIGW-STREAM-0001",
+          "statement": "AIGW STREAM exposes typed contracts in crates/crayon-ai/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M05-AIGW-STREAM-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AIGW-STREAM-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AIGW/STREAM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M05/AIGW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-010",
+        "ADR-014"
+      ],
+      "task_ids": [
+        "CRY-M05-AIGW-STREAM-0001"
+      ],
+      "milestone_id": "M05",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AIGW-USAGE-0001",
+      "title": "Implement AIGW USAGE capability in M05",
+      "universe_id": "U02-AI",
+      "domain_id": "AIGW",
+      "capability_id": "USAGE",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AIGW/USAGE contract in crates/crayon-ai/src/lib.rs as part of AI Gateway Vertical Slice.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Canonical AI gateway request/response types, protocol adapters, SSE, and usage tracking across U02-AI.",
+      "scope_in": [
+        "AIGW.USAGE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M05"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AIGW-USAGE-0001",
+          "statement": "AIGW USAGE exposes typed contracts in crates/crayon-ai/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M05-AIGW-USAGE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AIGW-USAGE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AIGW/USAGE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M05/AIGW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-010",
+        "ADR-014"
+      ],
+      "task_ids": [
+        "CRY-M05-AIGW-USAGE-0001"
+      ],
+      "milestone_id": "M05",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AIROUTER-PROVIDER-0001",
+      "title": "Implement AIROUTER PROVIDER capability in M06",
+      "universe_id": "U02-AI",
+      "domain_id": "AIROUTER",
+      "capability_id": "PROVIDER",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AIROUTER/PROVIDER contract in crates/crayon-ai/src/router.rs as part of Provider Catalog, Account Pool, Routing and Quota.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Encrypted provider pool, adaptive quota gates, and weighted routing across U02-AI.",
+      "scope_in": [
+        "AIROUTER.PROVIDER data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M06"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AIROUTER-PROVIDER-0001",
+          "statement": "AIROUTER PROVIDER exposes typed contracts in crates/crayon-ai/src/router.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M06-AIROUTER-PROVIDER-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AIROUTER-PROVIDER-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AIROUTER/PROVIDER",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M06/AIROUTER",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-011",
+        "ADR-013",
+        "ADR-015"
+      ],
+      "task_ids": [
+        "CRY-M06-AIROUTER-PROVIDER-0001"
+      ],
+      "milestone_id": "M06",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AIROUTER-POOL-0001",
+      "title": "Implement AIROUTER POOL capability in M06",
+      "universe_id": "U02-AI",
+      "domain_id": "AIROUTER",
+      "capability_id": "POOL",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AIROUTER/POOL contract in crates/crayon-ai/src/router.rs as part of Provider Catalog, Account Pool, Routing and Quota.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Encrypted provider pool, adaptive quota gates, and weighted routing across U02-AI.",
+      "scope_in": [
+        "AIROUTER.POOL data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M06"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AIROUTER-POOL-0001",
+          "statement": "AIROUTER POOL exposes typed contracts in crates/crayon-ai/src/router.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M06-AIROUTER-POOL-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AIROUTER-POOL-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AIROUTER/POOL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M06/AIROUTER",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-011",
+        "ADR-013",
+        "ADR-015"
+      ],
+      "task_ids": [
+        "CRY-M06-AIROUTER-POOL-0001"
+      ],
+      "milestone_id": "M06",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AIROUTER-QUOTA-0001",
+      "title": "Implement AIROUTER QUOTA capability in M06",
+      "universe_id": "U02-AI",
+      "domain_id": "AIROUTER",
+      "capability_id": "QUOTA",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AIROUTER/QUOTA contract in crates/crayon-ai/src/router.rs as part of Provider Catalog, Account Pool, Routing and Quota.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Encrypted provider pool, adaptive quota gates, and weighted routing across U02-AI.",
+      "scope_in": [
+        "AIROUTER.QUOTA data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M06"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AIROUTER-QUOTA-0001",
+          "statement": "AIROUTER QUOTA exposes typed contracts in crates/crayon-ai/src/router.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M06-AIROUTER-QUOTA-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AIROUTER-QUOTA-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AIROUTER/QUOTA",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M06/AIROUTER",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-011",
+        "ADR-013",
+        "ADR-015"
+      ],
+      "task_ids": [
+        "CRY-M06-AIROUTER-QUOTA-0001"
+      ],
+      "milestone_id": "M06",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AIROUTER-ROUTE-0001",
+      "title": "Implement AIROUTER ROUTE capability in M06",
+      "universe_id": "U02-AI",
+      "domain_id": "AIROUTER",
+      "capability_id": "ROUTE",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AIROUTER/ROUTE contract in crates/crayon-ai/src/router.rs as part of Provider Catalog, Account Pool, Routing and Quota.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Encrypted provider pool, adaptive quota gates, and weighted routing across U02-AI.",
+      "scope_in": [
+        "AIROUTER.ROUTE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M06"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AIROUTER-ROUTE-0001",
+          "statement": "AIROUTER ROUTE exposes typed contracts in crates/crayon-ai/src/router.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M06-AIROUTER-ROUTE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AIROUTER-ROUTE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AIROUTER/ROUTE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M06/AIROUTER",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-011",
+        "ADR-013",
+        "ADR-015"
+      ],
+      "task_ids": [
+        "CRY-M06-AIROUTER-ROUTE-0001"
+      ],
+      "milestone_id": "M06",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AGENT-HARNESS-0001",
+      "title": "Implement AGENT HARNESS capability in M07",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENT",
+      "capability_id": "HARNESS",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AGENT/HARNESS contract in crates/crayon-agent/src/lib.rs as part of Native Agent Harness and Tool Runtime.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Native agent harness loop, tool permissions, sandbox boundary, and checkpoints across U03-AGENT.",
+      "scope_in": [
+        "AGENT.HARNESS data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M07"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AGENT-HARNESS-0001",
+          "statement": "AGENT HARNESS exposes typed contracts in crates/crayon-agent/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M07-AGENT-HARNESS-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AGENT-HARNESS-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AGENT/HARNESS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M07/AGENT",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-016",
+        "ADR-017"
+      ],
+      "task_ids": [
+        "CRY-M07-AGENT-HARNESS-0001"
+      ],
+      "milestone_id": "M07",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AGENT-TOOLPERM-0001",
+      "title": "Implement AGENT TOOLPERM capability in M07",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENT",
+      "capability_id": "TOOLPERM",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AGENT/TOOLPERM contract in crates/crayon-agent/src/lib.rs as part of Native Agent Harness and Tool Runtime.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Native agent harness loop, tool permissions, sandbox boundary, and checkpoints across U03-AGENT.",
+      "scope_in": [
+        "AGENT.TOOLPERM data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M07"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AGENT-TOOLPERM-0001",
+          "statement": "AGENT TOOLPERM exposes typed contracts in crates/crayon-agent/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M07-AGENT-TOOLPERM-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AGENT-TOOLPERM-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AGENT/TOOLPERM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M07/AGENT",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-016",
+        "ADR-017"
+      ],
+      "task_ids": [
+        "CRY-M07-AGENT-TOOLPERM-0001"
+      ],
+      "milestone_id": "M07",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AGENT-SANDBOX-0001",
+      "title": "Implement AGENT SANDBOX capability in M07",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENT",
+      "capability_id": "SANDBOX",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AGENT/SANDBOX contract in crates/crayon-agent/src/lib.rs as part of Native Agent Harness and Tool Runtime.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Native agent harness loop, tool permissions, sandbox boundary, and checkpoints across U03-AGENT.",
+      "scope_in": [
+        "AGENT.SANDBOX data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M07"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AGENT-SANDBOX-0001",
+          "statement": "AGENT SANDBOX exposes typed contracts in crates/crayon-agent/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M07-AGENT-SANDBOX-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AGENT-SANDBOX-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AGENT/SANDBOX",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M07/AGENT",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-016",
+        "ADR-017"
+      ],
+      "task_ids": [
+        "CRY-M07-AGENT-SANDBOX-0001"
+      ],
+      "milestone_id": "M07",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AGENT-CHECKPOINT-0001",
+      "title": "Implement AGENT CHECKPOINT capability in M07",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENT",
+      "capability_id": "CHECKPOINT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AGENT/CHECKPOINT contract in crates/crayon-agent/src/lib.rs as part of Native Agent Harness and Tool Runtime.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Native agent harness loop, tool permissions, sandbox boundary, and checkpoints across U03-AGENT.",
+      "scope_in": [
+        "AGENT.CHECKPOINT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M07"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AGENT-CHECKPOINT-0001",
+          "statement": "AGENT CHECKPOINT exposes typed contracts in crates/crayon-agent/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M07-AGENT-CHECKPOINT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AGENT-CHECKPOINT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AGENT/CHECKPOINT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M07/AGENT",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-016",
+        "ADR-017"
+      ],
+      "task_ids": [
+        "CRY-M07-AGENT-CHECKPOINT-0001"
+      ],
+      "milestone_id": "M07",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AGENTORG-ORG-0001",
+      "title": "Implement AGENTORG ORG capability in M08",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENTORG",
+      "capability_id": "ORG",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AGENTORG/ORG contract in crates/crayon-agent/src/org.rs as part of Agent Organization, Delegation and Remote Execution.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Agent organization roster, exclusive task leases, heartbeats, and remote adapters across U03-AGENT.",
+      "scope_in": [
+        "AGENTORG.ORG data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M08"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AGENTORG-ORG-0001",
+          "statement": "AGENTORG ORG exposes typed contracts in crates/crayon-agent/src/org.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M08-AGENTORG-ORG-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AGENTORG-ORG-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AGENTORG/ORG",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M08/AGENTORG",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [],
+      "task_ids": [
+        "CRY-M08-AGENTORG-ORG-0001"
+      ],
+      "milestone_id": "M08",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AGENTORG-LEASE-0001",
+      "title": "Implement AGENTORG LEASE capability in M08",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENTORG",
+      "capability_id": "LEASE",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AGENTORG/LEASE contract in crates/crayon-agent/src/org.rs as part of Agent Organization, Delegation and Remote Execution.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Agent organization roster, exclusive task leases, heartbeats, and remote adapters across U03-AGENT.",
+      "scope_in": [
+        "AGENTORG.LEASE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M08"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AGENTORG-LEASE-0001",
+          "statement": "AGENTORG LEASE exposes typed contracts in crates/crayon-agent/src/org.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M08-AGENTORG-LEASE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AGENTORG-LEASE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AGENTORG/LEASE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M08/AGENTORG",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [],
+      "task_ids": [
+        "CRY-M08-AGENTORG-LEASE-0001"
+      ],
+      "milestone_id": "M08",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AGENTORG-HEARTBEAT-0001",
+      "title": "Implement AGENTORG HEARTBEAT capability in M08",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENTORG",
+      "capability_id": "HEARTBEAT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AGENTORG/HEARTBEAT contract in crates/crayon-agent/src/org.rs as part of Agent Organization, Delegation and Remote Execution.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Agent organization roster, exclusive task leases, heartbeats, and remote adapters across U03-AGENT.",
+      "scope_in": [
+        "AGENTORG.HEARTBEAT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M08"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AGENTORG-HEARTBEAT-0001",
+          "statement": "AGENTORG HEARTBEAT exposes typed contracts in crates/crayon-agent/src/org.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M08-AGENTORG-HEARTBEAT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AGENTORG-HEARTBEAT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AGENTORG/HEARTBEAT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M08/AGENTORG",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [],
+      "task_ids": [
+        "CRY-M08-AGENTORG-HEARTBEAT-0001"
+      ],
+      "milestone_id": "M08",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AGENTORG-REMOTE-0001",
+      "title": "Implement AGENTORG REMOTE capability in M08",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENTORG",
+      "capability_id": "REMOTE",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AGENTORG/REMOTE contract in crates/crayon-agent/src/org.rs as part of Agent Organization, Delegation and Remote Execution.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Agent organization roster, exclusive task leases, heartbeats, and remote adapters across U03-AGENT.",
+      "scope_in": [
+        "AGENTORG.REMOTE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M08"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AGENTORG-REMOTE-0001",
+          "statement": "AGENTORG REMOTE exposes typed contracts in crates/crayon-agent/src/org.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M08-AGENTORG-REMOTE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AGENTORG-REMOTE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AGENTORG/REMOTE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M08/AGENTORG",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [],
+      "task_ids": [
+        "CRY-M08-AGENTORG-REMOTE-0001"
+      ],
+      "milestone_id": "M08",
+      "not_applicable_reason": null
+    }
+  ],
+  "epics": [
+    {
+      "id": "CRY-EPIC-AIGW-0001",
+      "milestone_id": "M05",
+      "domain_id": "AIGW",
+      "title": "AIGW Domain Execution (M05)",
+      "outcome": "Deliver all 4 verified capabilities for AIGW under AI Gateway Vertical Slice.",
+      "requirement_ids": [
+        "CRY-REQ-AIGW-CANONICAL-0001",
+        "CRY-REQ-AIGW-PROTOCOL-0001",
+        "CRY-REQ-AIGW-STREAM-0001",
+        "CRY-REQ-AIGW-USAGE-0001"
+      ],
+      "task_ids": [
+        "CRY-M05-AIGW-CANONICAL-0001",
+        "CRY-M05-AIGW-PROTOCOL-0001",
+        "CRY-M05-AIGW-STREAM-0001",
+        "CRY-M05-AIGW-USAGE-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-AIGW-0001",
+          "statement": "All requirements in AIGW compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M05-AIGW-CANONICAL-0001",
+            "TST-CRY-M05-AIGW-PROTOCOL-0001",
+            "TST-CRY-M05-AIGW-STREAM-0001",
+            "TST-CRY-M05-AIGW-USAGE-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-AIROUTER-0001",
+      "milestone_id": "M06",
+      "domain_id": "AIROUTER",
+      "title": "AIROUTER Domain Execution (M06)",
+      "outcome": "Deliver all 4 verified capabilities for AIROUTER under Provider Catalog, Account Pool, Routing and Quota.",
+      "requirement_ids": [
+        "CRY-REQ-AIROUTER-PROVIDER-0001",
+        "CRY-REQ-AIROUTER-POOL-0001",
+        "CRY-REQ-AIROUTER-QUOTA-0001",
+        "CRY-REQ-AIROUTER-ROUTE-0001"
+      ],
+      "task_ids": [
+        "CRY-M06-AIROUTER-PROVIDER-0001",
+        "CRY-M06-AIROUTER-POOL-0001",
+        "CRY-M06-AIROUTER-QUOTA-0001",
+        "CRY-M06-AIROUTER-ROUTE-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-AIROUTER-0001",
+          "statement": "All requirements in AIROUTER compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M06-AIROUTER-PROVIDER-0001",
+            "TST-CRY-M06-AIROUTER-POOL-0001",
+            "TST-CRY-M06-AIROUTER-QUOTA-0001",
+            "TST-CRY-M06-AIROUTER-ROUTE-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-AGENT-0001",
+      "milestone_id": "M07",
+      "domain_id": "AGENT",
+      "title": "AGENT Domain Execution (M07)",
+      "outcome": "Deliver all 4 verified capabilities for AGENT under Native Agent Harness and Tool Runtime.",
+      "requirement_ids": [
+        "CRY-REQ-AGENT-HARNESS-0001",
+        "CRY-REQ-AGENT-TOOLPERM-0001",
+        "CRY-REQ-AGENT-SANDBOX-0001",
+        "CRY-REQ-AGENT-CHECKPOINT-0001"
+      ],
+      "task_ids": [
+        "CRY-M07-AGENT-HARNESS-0001",
+        "CRY-M07-AGENT-TOOLPERM-0001",
+        "CRY-M07-AGENT-SANDBOX-0001",
+        "CRY-M07-AGENT-CHECKPOINT-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-AGENT-0001",
+          "statement": "All requirements in AGENT compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M07-AGENT-HARNESS-0001",
+            "TST-CRY-M07-AGENT-TOOLPERM-0001",
+            "TST-CRY-M07-AGENT-SANDBOX-0001",
+            "TST-CRY-M07-AGENT-CHECKPOINT-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-AGENTORG-0001",
+      "milestone_id": "M08",
+      "domain_id": "AGENTORG",
+      "title": "AGENTORG Domain Execution (M08)",
+      "outcome": "Deliver all 4 verified capabilities for AGENTORG under Agent Organization, Delegation and Remote Execution.",
+      "requirement_ids": [
+        "CRY-REQ-AGENTORG-ORG-0001",
+        "CRY-REQ-AGENTORG-LEASE-0001",
+        "CRY-REQ-AGENTORG-HEARTBEAT-0001",
+        "CRY-REQ-AGENTORG-REMOTE-0001"
+      ],
+      "task_ids": [
+        "CRY-M08-AGENTORG-ORG-0001",
+        "CRY-M08-AGENTORG-LEASE-0001",
+        "CRY-M08-AGENTORG-HEARTBEAT-0001",
+        "CRY-M08-AGENTORG-REMOTE-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-AGENTORG-0001",
+          "statement": "All requirements in AGENTORG compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M08-AGENTORG-ORG-0001",
+            "TST-CRY-M08-AGENTORG-LEASE-0001",
+            "TST-CRY-M08-AGENTORG-HEARTBEAT-0001",
+            "TST-CRY-M08-AGENTORG-REMOTE-0001"
+          ]
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "CRY-M05-AIGW-CANONICAL-0001",
+      "title": "Build and verify AIGW CANONICAL module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M05",
+      "universe_id": "U02-AI",
+      "domain_id": "AIGW",
+      "capability_id": "CANONICAL",
+      "requirement_ids": [
+        "CRY-REQ-AIGW-CANONICAL-0001"
+      ],
+      "epic_id": "CRY-EPIC-AIGW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AIGW capability CANONICAL inside crates/crayon-ai/src/lib.rs (AI Gateway Vertical Slice).",
+      "problem_statement": "Workspace lacks verified end-to-end AIGW/CANONICAL behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M05-AIGW-CANONICAL-0001: Normalize chat messages, tools, sampling, and responses into lossless canonical DTOs.",
+      "scope": {
+        "in": [
+          "AIGW.CANONICAL API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-ai/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M05-AIGW-CANONICAL-0001",
+          "statement": "Module AIGW/CANONICAL compiles with zero errors and passes cargo test -p crayon-ai.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M05-AIGW-CANONICAL-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AIGW CANONICAL types and handlers",
+        "Add deterministic unit tests for CANONICAL",
+        "Run `cargo test -p crayon-ai`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-ai",
+            "status": "verified",
+            "purpose": "Verify AIGW CANONICAL compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M05-AIGW-CANONICAL-0001",
+            "kind": "unit",
+            "name": "test_aigw_canonical",
+            "status": "existing_verified",
+            "expected_result": "AIGW CANONICAL contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AIGW-CANONICAL-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-ai/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-ai/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-ai/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AIGW CANONICAL module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AIGW/CANONICAL capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AIGW/CANONICAL without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `aigw.canonical` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AIGW/CANONICAL feature changes in crates/crayon-ai/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M05-AIGW-CANONICAL-0001",
+          "kind": "adr",
+          "label": "Context for AIGW/CANONICAL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M05",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M05-AIGW-CANONICAL-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-ai/src/lib.rs",
+          "uri": "crates/crayon-ai/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-aigw",
+      "labels": [
+        "b",
+        "m05",
+        "aigw"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M05-AIGW-PROTOCOL-0001",
+      "title": "Build and verify AIGW PROTOCOL module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M05",
+      "universe_id": "U02-AI",
+      "domain_id": "AIGW",
+      "capability_id": "PROTOCOL",
+      "requirement_ids": [
+        "CRY-REQ-AIGW-PROTOCOL-0001"
+      ],
+      "epic_id": "CRY-EPIC-AIGW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M05-AIGW-CANONICAL-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AIGW capability PROTOCOL inside crates/crayon-ai/src/lib.rs (AI Gateway Vertical Slice).",
+      "problem_statement": "Workspace lacks verified end-to-end AIGW/PROTOCOL behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M05-AIGW-PROTOCOL-0001: Translate OpenAI Chat Completions and Anthropic Messages inbound and outbound payloads.",
+      "scope": {
+        "in": [
+          "AIGW.PROTOCOL API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-ai/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M05-AIGW-PROTOCOL-0001",
+          "statement": "Module AIGW/PROTOCOL compiles with zero errors and passes cargo test -p crayon-ai.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M05-AIGW-PROTOCOL-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AIGW PROTOCOL types and handlers",
+        "Add deterministic unit tests for PROTOCOL",
+        "Run `cargo test -p crayon-ai`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-ai",
+            "status": "verified",
+            "purpose": "Verify AIGW PROTOCOL compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M05-AIGW-PROTOCOL-0001",
+            "kind": "unit",
+            "name": "test_aigw_protocol",
+            "status": "existing_verified",
+            "expected_result": "AIGW PROTOCOL contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AIGW-PROTOCOL-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-ai/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-ai/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-ai/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AIGW PROTOCOL module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AIGW/PROTOCOL capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AIGW/PROTOCOL without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `aigw.protocol` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AIGW/PROTOCOL feature changes in crates/crayon-ai/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M05-AIGW-PROTOCOL-0001",
+          "kind": "adr",
+          "label": "Context for AIGW/PROTOCOL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M05",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M05-AIGW-PROTOCOL-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-ai/src/lib.rs",
+          "uri": "crates/crayon-ai/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-aigw",
+      "labels": [
+        "b",
+        "m05",
+        "aigw"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M05-AIGW-STREAM-0001",
+      "title": "Build and verify AIGW STREAM module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M05",
+      "universe_id": "U02-AI",
+      "domain_id": "AIGW",
+      "capability_id": "STREAM",
+      "requirement_ids": [
+        "CRY-REQ-AIGW-STREAM-0001"
+      ],
+      "epic_id": "CRY-EPIC-AIGW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M05-AIGW-PROTOCOL-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AIGW capability STREAM inside crates/crayon-ai/src/lib.rs (AI Gateway Vertical Slice).",
+      "problem_statement": "Workspace lacks verified end-to-end AIGW/STREAM behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M05-AIGW-STREAM-0001: Normalize server-sent event deltas, tool-call chunks, and finish reasons incrementally.",
+      "scope": {
+        "in": [
+          "AIGW.STREAM API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-ai/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M05-AIGW-STREAM-0001",
+          "statement": "Module AIGW/STREAM compiles with zero errors and passes cargo test -p crayon-ai.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M05-AIGW-STREAM-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AIGW STREAM types and handlers",
+        "Add deterministic unit tests for STREAM",
+        "Run `cargo test -p crayon-ai`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-ai",
+            "status": "verified",
+            "purpose": "Verify AIGW STREAM compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M05-AIGW-STREAM-0001",
+            "kind": "unit",
+            "name": "test_aigw_stream",
+            "status": "existing_verified",
+            "expected_result": "AIGW STREAM contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AIGW-STREAM-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-ai/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-ai/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-ai/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AIGW STREAM module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AIGW/STREAM capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AIGW/STREAM without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `aigw.stream` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AIGW/STREAM feature changes in crates/crayon-ai/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M05-AIGW-STREAM-0001",
+          "kind": "adr",
+          "label": "Context for AIGW/STREAM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M05",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M05-AIGW-STREAM-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-ai/src/lib.rs",
+          "uri": "crates/crayon-ai/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-aigw",
+      "labels": [
+        "b",
+        "m05",
+        "aigw"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M05-AIGW-USAGE-0001",
+      "title": "Build and verify AIGW USAGE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M05",
+      "universe_id": "U02-AI",
+      "domain_id": "AIGW",
+      "capability_id": "USAGE",
+      "requirement_ids": [
+        "CRY-REQ-AIGW-USAGE-0001"
+      ],
+      "epic_id": "CRY-EPIC-AIGW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M05-AIGW-STREAM-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AIGW capability USAGE inside crates/crayon-ai/src/lib.rs (AI Gateway Vertical Slice).",
+      "problem_statement": "Workspace lacks verified end-to-end AIGW/USAGE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M05-AIGW-USAGE-0001: Record input, output, cached, and reasoning token counts per canonical completion.",
+      "scope": {
+        "in": [
+          "AIGW.USAGE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-ai/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M05-AIGW-USAGE-0001",
+          "statement": "Module AIGW/USAGE compiles with zero errors and passes cargo test -p crayon-ai.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M05-AIGW-USAGE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AIGW USAGE types and handlers",
+        "Add deterministic unit tests for USAGE",
+        "Run `cargo test -p crayon-ai`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-ai",
+            "status": "verified",
+            "purpose": "Verify AIGW USAGE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M05-AIGW-USAGE-0001",
+            "kind": "unit",
+            "name": "test_aigw_usage",
+            "status": "existing_verified",
+            "expected_result": "AIGW USAGE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AIGW-USAGE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-ai/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-ai/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-ai/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AIGW USAGE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AIGW/USAGE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AIGW/USAGE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `aigw.usage` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AIGW/USAGE feature changes in crates/crayon-ai/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M05-AIGW-USAGE-0001",
+          "kind": "adr",
+          "label": "Context for AIGW/USAGE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M05",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M05-AIGW-USAGE-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-ai/src/lib.rs",
+          "uri": "crates/crayon-ai/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-aigw",
+      "labels": [
+        "b",
+        "m05",
+        "aigw"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M06-AIROUTER-PROVIDER-0001",
+      "title": "Build and verify AIROUTER PROVIDER module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M06",
+      "universe_id": "U02-AI",
+      "domain_id": "AIROUTER",
+      "capability_id": "PROVIDER",
+      "requirement_ids": [
+        "CRY-REQ-AIROUTER-PROVIDER-0001"
+      ],
+      "epic_id": "CRY-EPIC-AIROUTER-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M05-AIGW-CANONICAL-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AIROUTER capability PROVIDER inside crates/crayon-ai/src/router.rs (Provider Catalog, Account Pool, Routing and Quota).",
+      "problem_statement": "Workspace lacks verified end-to-end AIROUTER/PROVIDER behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M06-AIROUTER-PROVIDER-0001: Configure provider endpoint definitions, model capabilities, and protocol bindings.",
+      "scope": {
+        "in": [
+          "AIROUTER.PROVIDER API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M05 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-ai/src/router.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M06-AIROUTER-PROVIDER-0001",
+          "statement": "Module AIROUTER/PROVIDER compiles with zero errors and passes cargo test -p crayon-ai.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M06-AIROUTER-PROVIDER-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AIROUTER PROVIDER types and handlers",
+        "Add deterministic unit tests for PROVIDER",
+        "Run `cargo test -p crayon-ai`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-ai",
+            "status": "verified",
+            "purpose": "Verify AIROUTER PROVIDER compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M06-AIROUTER-PROVIDER-0001",
+            "kind": "unit",
+            "name": "test_airouter_provider",
+            "status": "existing_verified",
+            "expected_result": "AIROUTER PROVIDER contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AIROUTER-PROVIDER-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-ai/src/router.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-ai/src/router.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-ai/src/router.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary AIROUTER PROVIDER module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AIROUTER/PROVIDER capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AIROUTER/PROVIDER without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `airouter.provider` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AIROUTER/PROVIDER feature changes in crates/crayon-ai/src/router.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M06-AIROUTER-PROVIDER-0001",
+          "kind": "adr",
+          "label": "Context for AIROUTER/PROVIDER",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M06",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M06-AIROUTER-PROVIDER-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-ai/src/router.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-airouter",
+      "labels": [
+        "b",
+        "m06",
+        "airouter"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M06-AIROUTER-POOL-0001",
+      "title": "Build and verify AIROUTER POOL module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M06",
+      "universe_id": "U02-AI",
+      "domain_id": "AIROUTER",
+      "capability_id": "POOL",
+      "requirement_ids": [
+        "CRY-REQ-AIROUTER-POOL-0001"
+      ],
+      "epic_id": "CRY-EPIC-AIROUTER-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M06-AIROUTER-PROVIDER-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AIROUTER capability POOL inside crates/crayon-ai/src/router.rs (Provider Catalog, Account Pool, Routing and Quota).",
+      "problem_statement": "Workspace lacks verified end-to-end AIROUTER/POOL behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M06-AIROUTER-POOL-0001: Rotate encrypted multi-account credentials with health weights and cooldown states.",
+      "scope": {
+        "in": [
+          "AIROUTER.POOL API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M05 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-ai/src/router.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M06-AIROUTER-POOL-0001",
+          "statement": "Module AIROUTER/POOL compiles with zero errors and passes cargo test -p crayon-ai.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M06-AIROUTER-POOL-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AIROUTER POOL types and handlers",
+        "Add deterministic unit tests for POOL",
+        "Run `cargo test -p crayon-ai`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-ai",
+            "status": "verified",
+            "purpose": "Verify AIROUTER POOL compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M06-AIROUTER-POOL-0001",
+            "kind": "unit",
+            "name": "test_airouter_pool",
+            "status": "existing_verified",
+            "expected_result": "AIROUTER POOL contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AIROUTER-POOL-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-ai/src/router.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-ai/src/router.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-ai/src/router.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary AIROUTER POOL module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AIROUTER/POOL capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AIROUTER/POOL without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `airouter.pool` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AIROUTER/POOL feature changes in crates/crayon-ai/src/router.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M06-AIROUTER-POOL-0001",
+          "kind": "adr",
+          "label": "Context for AIROUTER/POOL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M06",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M06-AIROUTER-POOL-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-ai/src/router.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-airouter",
+      "labels": [
+        "b",
+        "m06",
+        "airouter"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M06-AIROUTER-QUOTA-0001",
+      "title": "Build and verify AIROUTER QUOTA module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M06",
+      "universe_id": "U02-AI",
+      "domain_id": "AIROUTER",
+      "capability_id": "QUOTA",
+      "requirement_ids": [
+        "CRY-REQ-AIROUTER-QUOTA-0001"
+      ],
+      "epic_id": "CRY-EPIC-AIROUTER-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M06-AIROUTER-POOL-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AIROUTER capability QUOTA inside crates/crayon-ai/src/router.rs (Provider Catalog, Account Pool, Routing and Quota).",
+      "problem_statement": "Workspace lacks verified end-to-end AIROUTER/QUOTA behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M06-AIROUTER-QUOTA-0001: Track token/request rate limits and trip adaptive circuit gates on HTTP 429.",
+      "scope": {
+        "in": [
+          "AIROUTER.QUOTA API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M05 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-ai/src/router.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M06-AIROUTER-QUOTA-0001",
+          "statement": "Module AIROUTER/QUOTA compiles with zero errors and passes cargo test -p crayon-ai.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M06-AIROUTER-QUOTA-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AIROUTER QUOTA types and handlers",
+        "Add deterministic unit tests for QUOTA",
+        "Run `cargo test -p crayon-ai`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-ai",
+            "status": "verified",
+            "purpose": "Verify AIROUTER QUOTA compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M06-AIROUTER-QUOTA-0001",
+            "kind": "unit",
+            "name": "test_airouter_quota",
+            "status": "existing_verified",
+            "expected_result": "AIROUTER QUOTA contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AIROUTER-QUOTA-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-ai/src/router.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-ai/src/router.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-ai/src/router.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary AIROUTER QUOTA module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AIROUTER/QUOTA capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AIROUTER/QUOTA without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `airouter.quota` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AIROUTER/QUOTA feature changes in crates/crayon-ai/src/router.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M06-AIROUTER-QUOTA-0001",
+          "kind": "adr",
+          "label": "Context for AIROUTER/QUOTA",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M06",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M06-AIROUTER-QUOTA-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-ai/src/router.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-airouter",
+      "labels": [
+        "b",
+        "m06",
+        "airouter"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M06-AIROUTER-ROUTE-0001",
+      "title": "Build and verify AIROUTER ROUTE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M06",
+      "universe_id": "U02-AI",
+      "domain_id": "AIROUTER",
+      "capability_id": "ROUTE",
+      "requirement_ids": [
+        "CRY-REQ-AIROUTER-ROUTE-0001"
+      ],
+      "epic_id": "CRY-EPIC-AIROUTER-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M06-AIROUTER-QUOTA-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AIROUTER capability ROUTE inside crates/crayon-ai/src/router.rs (Provider Catalog, Account Pool, Routing and Quota).",
+      "problem_statement": "Workspace lacks verified end-to-end AIROUTER/ROUTE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M06-AIROUTER-ROUTE-0001: Compute allowed-IP CIDR tables across hub-and-spoke plus full-mesh overlays.",
+      "scope": {
+        "in": [
+          "AIROUTER.ROUTE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M05 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-ai/src/router.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M06-AIROUTER-ROUTE-0001",
+          "statement": "Module AIROUTER/ROUTE compiles with zero errors and passes cargo test -p crayon-ai.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M06-AIROUTER-ROUTE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AIROUTER ROUTE types and handlers",
+        "Add deterministic unit tests for ROUTE",
+        "Run `cargo test -p crayon-ai`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-ai",
+            "status": "verified",
+            "purpose": "Verify AIROUTER ROUTE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M06-AIROUTER-ROUTE-0001",
+            "kind": "unit",
+            "name": "test_airouter_route",
+            "status": "existing_verified",
+            "expected_result": "AIROUTER ROUTE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AIROUTER-ROUTE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-ai/src/router.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-ai/src/router.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-ai/src/router.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary AIROUTER ROUTE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AIROUTER/ROUTE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AIROUTER/ROUTE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `airouter.route` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AIROUTER/ROUTE feature changes in crates/crayon-ai/src/router.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M06-AIROUTER-ROUTE-0001",
+          "kind": "adr",
+          "label": "Context for AIROUTER/ROUTE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M06",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M06-AIROUTER-ROUTE-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-ai/src/router.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-airouter",
+      "labels": [
+        "b",
+        "m06",
+        "airouter"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M07-AGENT-HARNESS-0001",
+      "title": "Build and verify AGENT HARNESS module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M07",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENT",
+      "capability_id": "HARNESS",
+      "requirement_ids": [
+        "CRY-REQ-AGENT-HARNESS-0001"
+      ],
+      "epic_id": "CRY-EPIC-AGENT-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M02-CORE-IDENTITY-0001",
+        "CRY-M05-AIGW-CANONICAL-0001",
+        "CRY-M06-AIROUTER-PROVIDER-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AGENT capability HARNESS inside crates/crayon-agent/src/lib.rs (Native Agent Harness and Tool Runtime).",
+      "problem_statement": "Workspace lacks verified end-to-end AGENT/HARNESS behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M07-AGENT-HARNESS-0001: Execute iterative plan-act-observe agent turns within max step and token budgets.",
+      "scope": {
+        "in": [
+          "AGENT.HARNESS API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available",
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M06 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-agent/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M07-AGENT-HARNESS-0001",
+          "statement": "Module AGENT/HARNESS compiles with zero errors and passes cargo test -p crayon-agent.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M07-AGENT-HARNESS-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AGENT HARNESS types and handlers",
+        "Add deterministic unit tests for HARNESS",
+        "Run `cargo test -p crayon-agent`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-agent",
+            "status": "verified",
+            "purpose": "Verify AGENT HARNESS compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M07-AGENT-HARNESS-0001",
+            "kind": "unit",
+            "name": "test_agent_harness",
+            "status": "existing_verified",
+            "expected_result": "AGENT HARNESS contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AGENT-HARNESS-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-agent/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-agent/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-agent/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AGENT HARNESS module"
+        },
+        {
+          "path": "apps/worker/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M07"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AGENT/HARNESS capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AGENT/HARNESS without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `agent.harness` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AGENT/HARNESS feature changes in crates/crayon-agent/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M07-AGENT-HARNESS-0001",
+          "kind": "adr",
+          "label": "Context for AGENT/HARNESS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M07",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M07-AGENT-HARNESS-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-agent/src/lib.rs",
+          "uri": "crates/crayon-agent/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-agent",
+      "labels": [
+        "b",
+        "m07",
+        "agent"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M07-AGENT-TOOLPERM-0001",
+      "title": "Build and verify AGENT TOOLPERM module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M07",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENT",
+      "capability_id": "TOOLPERM",
+      "requirement_ids": [
+        "CRY-REQ-AGENT-TOOLPERM-0001"
+      ],
+      "epic_id": "CRY-EPIC-AGENT-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M07-AGENT-HARNESS-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AGENT capability TOOLPERM inside crates/crayon-agent/src/lib.rs (Native Agent Harness and Tool Runtime).",
+      "problem_statement": "Workspace lacks verified end-to-end AGENT/TOOLPERM behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M07-AGENT-TOOLPERM-0001: Gate shell, file, and network tool invocations against explicit allow/deny policies.",
+      "scope": {
+        "in": [
+          "AGENT.TOOLPERM API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available",
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M06 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-agent/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M07-AGENT-TOOLPERM-0001",
+          "statement": "Module AGENT/TOOLPERM compiles with zero errors and passes cargo test -p crayon-agent.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M07-AGENT-TOOLPERM-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AGENT TOOLPERM types and handlers",
+        "Add deterministic unit tests for TOOLPERM",
+        "Run `cargo test -p crayon-agent`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-agent",
+            "status": "verified",
+            "purpose": "Verify AGENT TOOLPERM compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M07-AGENT-TOOLPERM-0001",
+            "kind": "unit",
+            "name": "test_agent_toolperm",
+            "status": "existing_verified",
+            "expected_result": "AGENT TOOLPERM contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AGENT-TOOLPERM-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-agent/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-agent/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-agent/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AGENT TOOLPERM module"
+        },
+        {
+          "path": "apps/worker/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M07"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AGENT/TOOLPERM capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AGENT/TOOLPERM without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `agent.toolperm` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AGENT/TOOLPERM feature changes in crates/crayon-agent/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M07-AGENT-TOOLPERM-0001",
+          "kind": "adr",
+          "label": "Context for AGENT/TOOLPERM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M07",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M07-AGENT-TOOLPERM-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-agent/src/lib.rs",
+          "uri": "crates/crayon-agent/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-agent",
+      "labels": [
+        "b",
+        "m07",
+        "agent"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M07-AGENT-SANDBOX-0001",
+      "title": "Build and verify AGENT SANDBOX module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M07",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENT",
+      "capability_id": "SANDBOX",
+      "requirement_ids": [
+        "CRY-REQ-AGENT-SANDBOX-0001"
+      ],
+      "epic_id": "CRY-EPIC-AGENT-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M07-AGENT-TOOLPERM-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AGENT capability SANDBOX inside crates/crayon-agent/src/lib.rs (Native Agent Harness and Tool Runtime).",
+      "problem_statement": "Workspace lacks verified end-to-end AGENT/SANDBOX behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M07-AGENT-SANDBOX-0001: Restrict installed add-on execution strictly to declared permissions and hooks.",
+      "scope": {
+        "in": [
+          "AGENT.SANDBOX API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available",
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M06 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-agent/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M07-AGENT-SANDBOX-0001",
+          "statement": "Module AGENT/SANDBOX compiles with zero errors and passes cargo test -p crayon-agent.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M07-AGENT-SANDBOX-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AGENT SANDBOX types and handlers",
+        "Add deterministic unit tests for SANDBOX",
+        "Run `cargo test -p crayon-agent`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-agent",
+            "status": "verified",
+            "purpose": "Verify AGENT SANDBOX compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M07-AGENT-SANDBOX-0001",
+            "kind": "unit",
+            "name": "test_agent_sandbox",
+            "status": "existing_verified",
+            "expected_result": "AGENT SANDBOX contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AGENT-SANDBOX-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-agent/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-agent/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-agent/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AGENT SANDBOX module"
+        },
+        {
+          "path": "apps/worker/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M07"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AGENT/SANDBOX capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AGENT/SANDBOX without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `agent.sandbox` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AGENT/SANDBOX feature changes in crates/crayon-agent/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M07-AGENT-SANDBOX-0001",
+          "kind": "adr",
+          "label": "Context for AGENT/SANDBOX",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M07",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M07-AGENT-SANDBOX-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-agent/src/lib.rs",
+          "uri": "crates/crayon-agent/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-agent",
+      "labels": [
+        "b",
+        "m07",
+        "agent"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M07-AGENT-CHECKPOINT-0001",
+      "title": "Build and verify AGENT CHECKPOINT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M07",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENT",
+      "capability_id": "CHECKPOINT",
+      "requirement_ids": [
+        "CRY-REQ-AGENT-CHECKPOINT-0001"
+      ],
+      "epic_id": "CRY-EPIC-AGENT-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M07-AGENT-SANDBOX-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AGENT capability CHECKPOINT inside crates/crayon-agent/src/lib.rs (Native Agent Harness and Tool Runtime).",
+      "problem_statement": "Workspace lacks verified end-to-end AGENT/CHECKPOINT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M07-AGENT-CHECKPOINT-0001: Persist turn state snapshots so interrupted agent runs resume without duplicate side effects.",
+      "scope": {
+        "in": [
+          "AGENT.CHECKPOINT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available",
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M06 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-agent/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M07-AGENT-CHECKPOINT-0001",
+          "statement": "Module AGENT/CHECKPOINT compiles with zero errors and passes cargo test -p crayon-agent.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M07-AGENT-CHECKPOINT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AGENT CHECKPOINT types and handlers",
+        "Add deterministic unit tests for CHECKPOINT",
+        "Run `cargo test -p crayon-agent`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-agent",
+            "status": "verified",
+            "purpose": "Verify AGENT CHECKPOINT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M07-AGENT-CHECKPOINT-0001",
+            "kind": "unit",
+            "name": "test_agent_checkpoint",
+            "status": "existing_verified",
+            "expected_result": "AGENT CHECKPOINT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AGENT-CHECKPOINT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-agent/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-agent/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-agent/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AGENT CHECKPOINT module"
+        },
+        {
+          "path": "apps/worker/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M07"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AGENT/CHECKPOINT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AGENT/CHECKPOINT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `agent.checkpoint` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AGENT/CHECKPOINT feature changes in crates/crayon-agent/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M07-AGENT-CHECKPOINT-0001",
+          "kind": "adr",
+          "label": "Context for AGENT/CHECKPOINT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M07",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M07-AGENT-CHECKPOINT-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-agent/src/lib.rs",
+          "uri": "crates/crayon-agent/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-agent",
+      "labels": [
+        "b",
+        "m07",
+        "agent"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M08-AGENTORG-ORG-0001",
+      "title": "Build and verify AGENTORG ORG module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M08",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENTORG",
+      "capability_id": "ORG",
+      "requirement_ids": [
+        "CRY-REQ-AGENTORG-ORG-0001"
+      ],
+      "epic_id": "CRY-EPIC-AGENTORG-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M07-AGENT-HARNESS-0001",
+        "CRY-M09-WORK-PROJECT-0001",
+        "CRY-M13-CLOUD-HOST-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AGENTORG capability ORG inside crates/crayon-agent/src/org.rs (Agent Organization, Delegation and Remote Execution).",
+      "problem_statement": "Workspace lacks verified end-to-end AGENTORG/ORG behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M08-AGENTORG-ORG-0001: Define agent roles, reporting hierarchy, and team roster assignments.",
+      "scope": {
+        "in": [
+          "AGENTORG.ORG API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-agent/src/org.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M08-AGENTORG-ORG-0001",
+          "statement": "Module AGENTORG/ORG compiles with zero errors and passes cargo test -p crayon-agent.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M08-AGENTORG-ORG-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AGENTORG ORG types and handlers",
+        "Add deterministic unit tests for ORG",
+        "Run `cargo test -p crayon-agent`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-agent",
+            "status": "verified",
+            "purpose": "Verify AGENTORG ORG compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M08-AGENTORG-ORG-0001",
+            "kind": "unit",
+            "name": "test_agentorg_org",
+            "status": "existing_verified",
+            "expected_result": "AGENTORG ORG contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AGENTORG-ORG-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-agent/src/org.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-agent/src/org.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-agent/src/org.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary AGENTORG ORG module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AGENTORG/ORG capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AGENTORG/ORG without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `agentorg.org` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AGENTORG/ORG feature changes in crates/crayon-agent/src/org.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M08-AGENTORG-ORG-0001",
+          "kind": "official_docs",
+          "label": "Context for AGENTORG/ORG",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M08",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M08-AGENTORG-ORG-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-agent/src/org.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-agentorg",
+      "labels": [
+        "b",
+        "m08",
+        "agentorg"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M08-AGENTORG-LEASE-0001",
+      "title": "Build and verify AGENTORG LEASE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M08",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENTORG",
+      "capability_id": "LEASE",
+      "requirement_ids": [
+        "CRY-REQ-AGENTORG-LEASE-0001"
+      ],
+      "epic_id": "CRY-EPIC-AGENTORG-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M08-AGENTORG-ORG-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AGENTORG capability LEASE inside crates/crayon-agent/src/org.rs (Agent Organization, Delegation and Remote Execution).",
+      "problem_statement": "Workspace lacks verified end-to-end AGENTORG/LEASE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M08-AGENTORG-LEASE-0001: Grant single-holder timed task leases preventing concurrent split-brain edits.",
+      "scope": {
+        "in": [
+          "AGENTORG.LEASE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-agent/src/org.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M08-AGENTORG-LEASE-0001",
+          "statement": "Module AGENTORG/LEASE compiles with zero errors and passes cargo test -p crayon-agent.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M08-AGENTORG-LEASE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AGENTORG LEASE types and handlers",
+        "Add deterministic unit tests for LEASE",
+        "Run `cargo test -p crayon-agent`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-agent",
+            "status": "verified",
+            "purpose": "Verify AGENTORG LEASE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M08-AGENTORG-LEASE-0001",
+            "kind": "unit",
+            "name": "test_agentorg_lease",
+            "status": "existing_verified",
+            "expected_result": "AGENTORG LEASE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AGENTORG-LEASE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-agent/src/org.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-agent/src/org.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-agent/src/org.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary AGENTORG LEASE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AGENTORG/LEASE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AGENTORG/LEASE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `agentorg.lease` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AGENTORG/LEASE feature changes in crates/crayon-agent/src/org.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M08-AGENTORG-LEASE-0001",
+          "kind": "official_docs",
+          "label": "Context for AGENTORG/LEASE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M08",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M08-AGENTORG-LEASE-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-agent/src/org.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-agentorg",
+      "labels": [
+        "b",
+        "m08",
+        "agentorg"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M08-AGENTORG-HEARTBEAT-0001",
+      "title": "Build and verify AGENTORG HEARTBEAT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M08",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENTORG",
+      "capability_id": "HEARTBEAT",
+      "requirement_ids": [
+        "CRY-REQ-AGENTORG-HEARTBEAT-0001"
+      ],
+      "epic_id": "CRY-EPIC-AGENTORG-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M08-AGENTORG-LEASE-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AGENTORG capability HEARTBEAT inside crates/crayon-agent/src/org.rs (Agent Organization, Delegation and Remote Execution).",
+      "problem_statement": "Workspace lacks verified end-to-end AGENTORG/HEARTBEAT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M08-AGENTORG-HEARTBEAT-0001: Renew active worker liveness and reclaim expired stale leases automatically.",
+      "scope": {
+        "in": [
+          "AGENTORG.HEARTBEAT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-agent/src/org.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M08-AGENTORG-HEARTBEAT-0001",
+          "statement": "Module AGENTORG/HEARTBEAT compiles with zero errors and passes cargo test -p crayon-agent.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M08-AGENTORG-HEARTBEAT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AGENTORG HEARTBEAT types and handlers",
+        "Add deterministic unit tests for HEARTBEAT",
+        "Run `cargo test -p crayon-agent`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-agent",
+            "status": "verified",
+            "purpose": "Verify AGENTORG HEARTBEAT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M08-AGENTORG-HEARTBEAT-0001",
+            "kind": "unit",
+            "name": "test_agentorg_heartbeat",
+            "status": "existing_verified",
+            "expected_result": "AGENTORG HEARTBEAT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AGENTORG-HEARTBEAT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-agent/src/org.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-agent/src/org.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-agent/src/org.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary AGENTORG HEARTBEAT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AGENTORG/HEARTBEAT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AGENTORG/HEARTBEAT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `agentorg.heartbeat` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AGENTORG/HEARTBEAT feature changes in crates/crayon-agent/src/org.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M08-AGENTORG-HEARTBEAT-0001",
+          "kind": "official_docs",
+          "label": "Context for AGENTORG/HEARTBEAT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M08",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M08-AGENTORG-HEARTBEAT-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-agent/src/org.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-agentorg",
+      "labels": [
+        "b",
+        "m08",
+        "agentorg"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M08-AGENTORG-REMOTE-0001",
+      "title": "Build and verify AGENTORG REMOTE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M08",
+      "universe_id": "U03-AGENT",
+      "domain_id": "AGENTORG",
+      "capability_id": "REMOTE",
+      "requirement_ids": [
+        "CRY-REQ-AGENTORG-REMOTE-0001"
+      ],
+      "epic_id": "CRY-EPIC-AGENTORG-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M08-AGENTORG-HEARTBEAT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AGENTORG capability REMOTE inside crates/crayon-agent/src/org.rs (Agent Organization, Delegation and Remote Execution).",
+      "problem_statement": "Workspace lacks verified end-to-end AGENTORG/REMOTE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M08-AGENTORG-REMOTE-0001: Dispatch delegated execution packets safely to remote runners with bounded transcripts.",
+      "scope": {
+        "in": [
+          "AGENTORG.REMOTE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-agent/src/org.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M08-AGENTORG-REMOTE-0001",
+          "statement": "Module AGENTORG/REMOTE compiles with zero errors and passes cargo test -p crayon-agent.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M08-AGENTORG-REMOTE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AGENTORG REMOTE types and handlers",
+        "Add deterministic unit tests for REMOTE",
+        "Run `cargo test -p crayon-agent`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-agent",
+            "status": "verified",
+            "purpose": "Verify AGENTORG REMOTE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M08-AGENTORG-REMOTE-0001",
+            "kind": "unit",
+            "name": "test_agentorg_remote",
+            "status": "existing_verified",
+            "expected_result": "AGENTORG REMOTE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AGENTORG-REMOTE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-agent/src/org.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-agent/src/org.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-agent/src/org.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary AGENTORG REMOTE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AGENTORG/REMOTE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AGENTORG/REMOTE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `agentorg.remote` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AGENTORG/REMOTE feature changes in crates/crayon-agent/src/org.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M08-AGENTORG-REMOTE-0001",
+          "kind": "official_docs",
+          "label": "Context for AGENTORG/REMOTE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M08",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M08-AGENTORG-REMOTE-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-agent/src/org.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-b-agentorg",
+      "labels": [
+        "b",
+        "m08",
+        "agentorg"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    }
+  ],
+  "decisions_required": [
+    {
+      "id": "ADR-010",
+      "title": "AI canonical request schema and protocol compatibility order",
+      "question": "Which verified architecture and boundaries govern ai canonical request schema and protocol compatibility order?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for ai canonical request schema and protocol compatibility order",
+        "Deferred external runtime dependency for ai canonical request schema and protocol compatibility order"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-AIGW-CANONICAL-0001",
+        "CRY-REQ-AIGW-PROTOCOL-0001",
+        "CRY-REQ-AIGW-STREAM-0001",
+        "CRY-REQ-AIGW-USAGE-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M05-AIGW-CANONICAL-0001",
+        "CRY-M05-AIGW-PROTOCOL-0001",
+        "CRY-M05-AIGW-STREAM-0001",
+        "CRY-M05-AIGW-USAGE-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-010-ai-canonical-schema-and-protocols.md"
+    },
+    {
+      "id": "ADR-011",
+      "title": "Provider adapter trait and authorized account pooling",
+      "question": "Which verified architecture and boundaries govern provider adapter trait and authorized account pooling?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for provider adapter trait and authorized account pooling",
+        "Deferred external runtime dependency for provider adapter trait and authorized account pooling"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-AIROUTER-POOL-0001",
+        "CRY-REQ-AIROUTER-PROVIDER-0001",
+        "CRY-REQ-AIROUTER-QUOTA-0001",
+        "CRY-REQ-AIROUTER-ROUTE-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M06-AIROUTER-POOL-0001",
+        "CRY-M06-AIROUTER-PROVIDER-0001",
+        "CRY-M06-AIROUTER-QUOTA-0001",
+        "CRY-M06-AIROUTER-ROUTE-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-011-provider-adapter-and-account-pool.md"
+    },
+    {
+      "id": "ADR-012",
+      "title": "Credential vault AES-256-GCM encryption and key rotation",
+      "question": "Which verified architecture and boundaries govern credential vault aes-256-gcm encryption and key rotation?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for credential vault aes-256-gcm encryption and key rotation",
+        "Deferred external runtime dependency for credential vault aes-256-gcm encryption and key rotation"
+      ],
+      "impact": "critical",
+      "related_requirement_ids": [
+        "CRY-REQ-CORE-AUDIT-0001",
+        "CRY-REQ-CORE-AUTHZ-0001",
+        "CRY-REQ-CORE-IDENTITY-0001",
+        "CRY-REQ-CORE-SECRET-0001",
+        "CRY-REQ-CORE-SESSION-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M02-CORE-AUDIT-0001",
+        "CRY-M02-CORE-AUTHZ-0001",
+        "CRY-M02-CORE-IDENTITY-0001",
+        "CRY-M02-CORE-SECRET-0001",
+        "CRY-M02-CORE-SESSION-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-012-credential-vault-and-key-management.md"
+    },
+    {
+      "id": "ADR-013",
+      "title": "Routing policy versioning and snapshot cache invalidation",
+      "question": "Which verified architecture and boundaries govern routing policy versioning and snapshot cache invalidation?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for routing policy versioning and snapshot cache invalidation",
+        "Deferred external runtime dependency for routing policy versioning and snapshot cache invalidation"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-AIROUTER-POOL-0001",
+        "CRY-REQ-AIROUTER-PROVIDER-0001",
+        "CRY-REQ-AIROUTER-QUOTA-0001",
+        "CRY-REQ-AIROUTER-ROUTE-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M06-AIROUTER-POOL-0001",
+        "CRY-M06-AIROUTER-PROVIDER-0001",
+        "CRY-M06-AIROUTER-QUOTA-0001",
+        "CRY-M06-AIROUTER-ROUTE-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-013-routing-policy-versioning.md"
+    },
+    {
+      "id": "ADR-014",
+      "title": "SSE stream event normalization and pre-stream retry boundary",
+      "question": "Which verified architecture and boundaries govern sse stream event normalization and pre-stream retry boundary?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for sse stream event normalization and pre-stream retry boundary",
+        "Deferred external runtime dependency for sse stream event normalization and pre-stream retry boundary"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-AIGW-CANONICAL-0001",
+        "CRY-REQ-AIGW-PROTOCOL-0001",
+        "CRY-REQ-AIGW-STREAM-0001",
+        "CRY-REQ-AIGW-USAGE-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M05-AIGW-CANONICAL-0001",
+        "CRY-M05-AIGW-PROTOCOL-0001",
+        "CRY-M05-AIGW-STREAM-0001",
+        "CRY-M05-AIGW-USAGE-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-014-sse-stream-and-retry-boundary.md"
+    },
+    {
+      "id": "ADR-015",
+      "title": "Quota truth model separating reported, observed, and estimated",
+      "question": "Which verified architecture and boundaries govern quota truth model separating reported, observed, and estimated?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for quota truth model separating reported, observed, and estimated",
+        "Deferred external runtime dependency for quota truth model separating reported, observed, and estimated"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-AIROUTER-POOL-0001",
+        "CRY-REQ-AIROUTER-PROVIDER-0001",
+        "CRY-REQ-AIROUTER-QUOTA-0001",
+        "CRY-REQ-AIROUTER-ROUTE-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M06-AIROUTER-POOL-0001",
+        "CRY-M06-AIROUTER-PROVIDER-0001",
+        "CRY-M06-AIROUTER-QUOTA-0001",
+        "CRY-M06-AIROUTER-ROUTE-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-015-quota-truth-and-adaptive-gates.md"
+    },
+    {
+      "id": "ADR-016",
+      "title": "Separated agent harness, organization, and runtime adapters",
+      "question": "Which verified architecture and boundaries govern separated agent harness, organization, and runtime adapters?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for separated agent harness, organization, and runtime adapters",
+        "Deferred external runtime dependency for separated agent harness, organization, and runtime adapters"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-AGENT-CHECKPOINT-0001",
+        "CRY-REQ-AGENT-HARNESS-0001",
+        "CRY-REQ-AGENT-SANDBOX-0001",
+        "CRY-REQ-AGENT-TOOLPERM-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M07-AGENT-CHECKPOINT-0001",
+        "CRY-M07-AGENT-HARNESS-0001",
+        "CRY-M07-AGENT-SANDBOX-0001",
+        "CRY-M07-AGENT-TOOLPERM-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-016-agent-harness-org-runtime-separation.md"
+    },
+    {
+      "id": "ADR-017",
+      "title": "Agent workspace sandbox containment and allow-ask-deny permissions",
+      "question": "Which verified architecture and boundaries govern agent workspace sandbox containment and allow-ask-deny permissions?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for agent workspace sandbox containment and allow-ask-deny permissions",
+        "Deferred external runtime dependency for agent workspace sandbox containment and allow-ask-deny permissions"
+      ],
+      "impact": "critical",
+      "related_requirement_ids": [
+        "CRY-REQ-AGENT-CHECKPOINT-0001",
+        "CRY-REQ-AGENT-HARNESS-0001",
+        "CRY-REQ-AGENT-SANDBOX-0001",
+        "CRY-REQ-AGENT-TOOLPERM-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M07-AGENT-CHECKPOINT-0001",
+        "CRY-M07-AGENT-HARNESS-0001",
+        "CRY-M07-AGENT-SANDBOX-0001",
+        "CRY-M07-AGENT-TOOLPERM-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-017-agent-sandbox-and-permissions.md"
+    }
+  ],
+  "global_gates": [],
+  "deferred_items": [],
+  "assumptions": [],
+  "unresolved_questions": []
+}

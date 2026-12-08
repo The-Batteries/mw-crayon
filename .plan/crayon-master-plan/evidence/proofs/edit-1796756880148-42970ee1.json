@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\.brain\\audit\\public_release_checklist.md",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "86a6d0fca6e8c25642e817c0ffe11f5282e35841570da7dd5273d5ef708e320c",
+    "length": 806
+  },
+  "timestamp": "2026-12-08T19:08:00.147Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W14/T73"
+}

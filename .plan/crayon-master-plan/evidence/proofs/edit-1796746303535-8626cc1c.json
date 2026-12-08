@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\.brain\\audit\\refs_part1.json",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "3146d7c7c84a6abee3eb504d082d177e43188d8cedfe7afc6a693d8274fbec66",
+    "length": 18067
+  },
+  "timestamp": "2026-12-08T16:11:43.534Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W0/T04"
+}

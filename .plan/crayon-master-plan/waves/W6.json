@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W6",
+  "title": "Deep Crates Batch 1 (AI, Knowledge, Workflow, Cloud)",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W6/T40",
+      "code": "T40",
+      "kind": "task",
+      "title": "Deepen crayon-ai multi-module gateway, SSE, pool, and router",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-ai/src/lib.rs",
+          "crates/crayon-ai/src/canonical.rs",
+          "crates/crayon-ai/src/openai.rs"
+        ],
+        "owner_globs": [
+          "crates/crayon-ai/src/anthropic.rs",
+          "crates/crayon-ai/src/sse.rs",
+          "crates/crayon-ai/src/pool.rs",
+          "crates/crayon-ai/src/quota.rs",
+          "crates/crayon-ai/src/router.rs",
+          "crates/crayon-ai/tests/ai_gateway_tests.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W6.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-ai --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "crayon-ai modular architecture compiles and ai_gateway_tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T40",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T40.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W6/T41",
+      "code": "T41",
+      "kind": "task",
+      "title": "Deepen crayon-knowledge vault, markdown, FTS index, and retrieval",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-knowledge/src/lib.rs",
+          "crates/crayon-knowledge/src/vault.rs",
+          "crates/crayon-knowledge/src/markdown.rs"
+        ],
+        "owner_globs": [
+          "crates/crayon-knowledge/src/index.rs",
+          "crates/crayon-knowledge/src/links.rs",
+          "crates/crayon-knowledge/src/retrieval.rs",
+          "crates/crayon-knowledge/tests/knowledge_vault_tests.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W6.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-knowledge --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "crayon-knowledge multi-module implementation compiles and knowledge_vault_tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T41",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T41.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W6/T42",
+      "code": "T42",
+      "kind": "task",
+      "title": "Deepen crayon-workflow DAG, revisions, SSRF guard, and executor",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-workflow/src/lib.rs",
+          "crates/crayon-workflow/src/graph.rs",
+          "crates/crayon-workflow/src/revision.rs"
+        ],
+        "owner_globs": [
+          "crates/crayon-workflow/src/ssrf.rs",
+          "crates/crayon-workflow/src/executor.rs",
+          "crates/crayon-workflow/src/approval.rs",
+          "crates/crayon-workflow/tests/workflow_durable_tests.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W6.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-workflow --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "crayon-workflow multi-module implementation compiles and workflow_durable_tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T42",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T42.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W6/T43",
+      "code": "T43",
+      "kind": "task",
+      "title": "Deepen crayon-cloud host trust, deploy, proxy, and backup modules",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-cloud/src/lib.rs",
+          "crates/crayon-cloud/src/host.rs",
+          "crates/crayon-cloud/src/deploy.rs"
+        ],
+        "owner_globs": [
+          "crates/crayon-cloud/src/proxy.rs",
+          "crates/crayon-cloud/src/backup.rs",
+          "crates/crayon-cloud/tests/cloud_ops_tests.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W6.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-cloud --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "crayon-cloud multi-module implementation compiles and cloud_ops_tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T43",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T43.proof.json"
+      }
+    }
+  ]
+}

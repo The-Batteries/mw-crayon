@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W0/T04",
+  "code": "T04",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python .brain/scripts/test_validator.py",
+      "exit_code": 0,
+      "duration_ms": 505,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "test_validator.py passes all positive and negative unit tests with exit code 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "coordinator",
+  "verified_at": "2026-12-08T16:17:42.127Z",
+  "envelope_sha256": "df6048a0d06f6d4dce3a77b8dc9ee4251dcf38cb2fe4c97bf50621f58ccfb4dc"
+}

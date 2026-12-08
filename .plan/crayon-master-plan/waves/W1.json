@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W1",
+  "title": "Contract Freeze and Proposed ADRs",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W1/T05",
+      "code": "T05",
+      "kind": "task",
+      "title": "Merge reference ledger and freeze cross-batch contract",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "deep",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/reference_ledger.json",
+          ".brain/audit/reference_ledger.md",
+          ".brain/batches/contract.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W1.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"import json; c=json.load(open('.brain/batches/contract.json',encoding='utf-8')); assert len(c['milestones'])==22 and len(c['adrs'])==35\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "reference_ledger.json and contract.json define 22 milestones, 35 ADRs, and cross-batch anchors"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T05",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T05.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W1/T06",
+      "code": "T06",
+      "kind": "task",
+      "title": "Draft proposed ADR-001 through ADR-018",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/decisions/"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W1.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"import glob; files=glob.glob('.brain/decisions/ADR-*.md'); assert sum(1 for f in files if any(f'ADR-{i:03d}' in f for i in range(1,19)))==18\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "18 proposed ADR markdown files exist for ADR-001 through ADR-018"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T06",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T06.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W1/T07",
+      "code": "T07",
+      "kind": "task",
+      "title": "Draft proposed ADR-019 through ADR-035 and index README",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/decisions/README.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W1.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"import glob; files=glob.glob('.brain/decisions/ADR-*.md'); assert len(files)==35\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "ADR-019 through ADR-035 and README.md exist with Status proposed"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T07",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T07.proof.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W8/T51",
+  "code": "T51",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-desktop --offline",
+      "exit_code": 0,
+      "duration_ms": 1331,
+      "stdout_sha256": "708fe543a225d7259afad65e9ae7c483ba9754a0e0928b9ef23929550f7cac33",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 8 tests\ntest buffer::tests::utf8_insert_delete_undo_redo ... ok\ntest lsp::tests::lsp_frame_roundtrip_and_diagnostic_serde ... ok\ntest tests::test_buffer_line_col_conversion ... ok\ntest git::tests::parses_multi_file_unified_diff ... ok\ntest tests::test_lsp_missing_content_length ... ok\ntest tests::test_git_empty_diff ... ok\ntest tests::desktop_initializes_work_and_knowledge_state ... ok\nte"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "apps/desktop buffer/LSP/git modules compile and perf/unit tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:43:24.677Z",
+  "envelope_sha256": "58ca10845df66509ff39defec428d70addf1ef3c0f8a08be6b61101ee2e3af0a"
+}

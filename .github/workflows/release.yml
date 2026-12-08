@@ -1,0 +1,40 @@
+name: CRAYON Production Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    name: Build Release Binary & Web Dist
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: oven-sh/setup-bun@v2
+      - uses: Swatinem/rust-cache@v2
+      - name: Build Web Bundle
+        working-directory: apps/web
+        run: |
+          bun install --frozen-lockfile || bun install
+          bun run build
+      - name: Build Rust Release Server & CLI
+        run: |
+          CARGO_INCREMENTAL=0 cargo build --release -p crayon-server -p crayon-cli --locked
+      - name: Package Release Archive
+        run: |
+          mkdir -p release-bundle/apps/web
+          cp target/release/crayon-server release-bundle/
+          cp target/release/crayon-cli release-bundle/
+          cp -r apps/web/dist release-bundle/apps/web/dist
+          cp .env.example Dockerfile release-bundle/
+          tar -czf crayon-linux-amd64.tar.gz -C release-bundle .
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: crayon-linux-amd64.tar.gz
+          generate_release_notes: true

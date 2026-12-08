@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\.brain\\audit\\phase2_hostile_audit.md",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "2450b305a1ee7ac2b514f330a058975c6d4a46a36bf94cbb572397a851677de1",
+    "length": 4425
+  },
+  "timestamp": "2026-12-08T18:00:28.882Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W10/T55"
+}

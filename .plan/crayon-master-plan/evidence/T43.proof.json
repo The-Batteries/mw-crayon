@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W6/T43",
+  "code": "T43",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-cloud --offline",
+      "exit_code": 0,
+      "duration_ms": 505,
+      "stdout_sha256": "cb7bce566328abbae68daf93edfd8f115f1a131111fd893da112f8df1eae8810",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 6 tests\ntest crate_name ... ok\ntest backup_record_and_sha256_verification ... ok\ntest host_enrollment_and_key_pinning ... ok\ntest proxy_route_registry_tls ... ok\ntest deploy_to_revoked_host_fails ... ok\ntest deploy_lifecycle_with_rollback ... ok\n\ntest result: ok. 6 passed; 0 fa"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "crayon-cloud multi-module implementation compiles and cloud_ops_tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:43:38.274Z",
+  "envelope_sha256": "1a43a743e1bea114e73dc4b5cf8cc6ada05a4ccd8d0d3710b1f450c234406b59"
+}

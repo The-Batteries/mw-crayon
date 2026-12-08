@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W0/T03",
+  "code": "T03",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python -c \"import json; d=json.load(open('.brain/audit/refs_part2.json',encoding='utf-8')); assert len(d['references'])>=10\"",
+      "exit_code": 0,
+      "duration_ms": 212,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "refs_part2.json parses and covers Refs 11 through 20 plus RADIUS RFC status",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "coordinator",
+  "verified_at": "2026-12-08T16:14:19.597Z",
+  "envelope_sha256": "3b31975ffc653ec0af9820e45c66ee11b4fb9c5b9642c81cbaa2052bb7fbd3c7"
+}

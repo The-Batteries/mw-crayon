@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W5/T38",
+  "code": "T38",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-orm --offline",
+      "exit_code": 0,
+      "duration_ms": 613,
+      "stdout_sha256": "5c717effa4a8db431f0e8e568e8602a46be15227d7d1f6f2792c49fd5324fff5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 1 test\ntest tests::addon_id_and_version_validation ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 2 tests\ntest model_registry_relations_and_ready_check ... ok\ntest addon_manifest_dependency_graph_and_lifecycle ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 te"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "Unused Cargo.toml dependencies removed and crayon-orm integration tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:25:24.789Z",
+  "envelope_sha256": "679761a31f25cc4774e6f4304c96653d8720a5f8343234ed139f3d910328ef76"
+}

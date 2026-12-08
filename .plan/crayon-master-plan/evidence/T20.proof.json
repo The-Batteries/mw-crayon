@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W4/T20",
+  "code": "T20",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-work",
+      "exit_code": 0,
+      "duration_ms": 525,
+      "stdout_sha256": "aa62ef50248b508881061d4ebc57a2bde1dc7b3c3f9514a2e1532386b229953e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 21 tests\ntest dependency::tests::mutual_duplicates_are_rejected ... ok\ntest hierarchy::tests::cycle_overlap_only_within_same_project ... ok\ntest dependency::tests::follows_is_ordering_and_participates_in_cycle_detection ... ok\ntest dependency::tests::blocking_cycle_is_rejected_with_path ... ok\ntest dependency::tests::parent_child_is_single_parent_and_acyclic ... ok\ntest dependency::tests:"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "cargo test -p crayon-work passes with exit code 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:00:51.661Z",
+  "envelope_sha256": "8576939de892302426f547d6fa3622c2db2cae099d6c9e628bb250e5d9349428"
+}

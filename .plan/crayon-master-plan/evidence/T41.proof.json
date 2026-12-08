@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W6/T41",
+  "code": "T41",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-knowledge --offline",
+      "exit_code": 0,
+      "duration_ms": 430,
+      "stdout_sha256": "9c555efb992845c9560a20e225dc9edb3c1fcd45a368b146cbbc31086bf711d2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 6 tests\ntest crate_metadata ... ok\ntest retrieval_context_assembler_budget ... ok\ntest inverted_index_bm25_and_counts ... ok\ntest wikilinks_and_backlink_graph ... ok\ntest traversal_rejected_and_rename_preserves_doc_id ... ok\ntest markdown_frontmatter_and_headings_parsing ... ok"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "crayon-knowledge multi-module implementation compiles and knowledge_vault_tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:38:15.403Z",
+  "envelope_sha256": "b42af368de83a9e78399c11255bb1166ed2a738cf835ddbf20c1d1a6e58e8c27"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W4/T26",
+  "code": "T26",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-observability",
+      "exit_code": 0,
+      "duration_ms": 373,
+      "stdout_sha256": "5809c90f7c5cbc57387415e405e6364ae385f59e0a93cf47cf76cdca9e7a47f5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 1 test\ntest tests::secret_redaction_and_tamper_evident_chain ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "cargo test -p crayon-observability passes with exit code 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:04:36.663Z",
+  "envelope_sha256": "9d6a8f707fbdddf8a12627d64e92e971a0b7ae13775916eb4838662caf3e6e5f"
+}

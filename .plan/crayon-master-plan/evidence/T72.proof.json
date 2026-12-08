@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T72",
+  "code": "T72",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python -c \"assert all(__import__('os').path.isfile(p) for p in ['.gitignore','.dockerignore','.env.example','Dockerfile','.github/workflows/ci.yml','.github/workflows/release.yml'])\"",
+      "exit_code": 0,
+      "duration_ms": 287,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T72 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:57:02.735Z",
+  "envelope_sha256": "142d144ef1b97a38264049535fb245d89cec98e18051d418a9776f1b370b98ba"
+}

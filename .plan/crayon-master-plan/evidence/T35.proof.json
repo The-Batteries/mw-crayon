@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W4/T35",
+  "code": "T35",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "dir README.md",
+      "exit_code": 0,
+      "duration_ms": 209,
+      "stdout_sha256": "842c7ce6c1a38457c0d5309f37fa3483870e0bf6517798212d35a8d53cb3205e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\r\n\r\n    Directory: Z:\\RZ\\repository\\experiments\\mw-crayon\r\n\r\n\r\nMode                 LastWriteTime         Length Name                                                                 \r\n----                 -------------         ------ ----                                                                 \r\n-a----         12/8/2026  11:51 PM           8520 README.md                                    "
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "README.md and docs/NARRATIVE.md exist with MoonWitness narrative and asset links",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T16:51:29.210Z",
+  "envelope_sha256": "3747ade88d0c0df439ade5109d7ba2bd0b41d0152309556373e81eae6c7c3541"
+}

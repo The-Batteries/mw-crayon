@@ -1,0 +1,1273 @@
+﻿=== PYTHON VALIDATOR SUITE ===
+python : test_batch_mode_valid_and_invalid (__main__.TestMasterTaskValidator.test_batch_mode_valid_and_invalid) ... ok
+At line:1 char:403
++ ... E ==="; $out += (python .brain/scripts/test_validator.py 2>&1); $out  ...
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_batch_mode...invalid) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_merge_batches_and_export_reports_end_to_end 
+(__main__.TestMasterTaskValidator.test_merge_batches_and_export_reports_end_to_end) ... ok
+test_negative_accepted_adr (__main__.TestMasterTaskValidator.test_negative_accepted_adr) ... ok
+test_negative_additional_properties (__main__.TestMasterTaskValidator.test_negative_additional_properties) ... ok
+test_negative_dangling_depends_on (__main__.TestMasterTaskValidator.test_negative_dangling_depends_on) ... ok
+test_negative_dependency_cycle (__main__.TestMasterTaskValidator.test_negative_dependency_cycle) ... ok
+test_negative_duplicate_id (__main__.TestMasterTaskValidator.test_negative_duplicate_id) ... ok
+test_negative_duplicate_outcome (__main__.TestMasterTaskValidator.test_negative_duplicate_outcome) ... ok
+test_negative_forbidden_filler_words (__main__.TestMasterTaskValidator.test_negative_forbidden_filler_words) ... ok
+test_negative_milestone_inversion (__main__.TestMasterTaskValidator.test_negative_milestone_inversion) ... ok
+test_negative_missing_verified_existing_path 
+(__main__.TestMasterTaskValidator.test_negative_missing_verified_existing_path) ... ok
+test_negative_non_unique_string_array (__main__.TestMasterTaskValidator.test_negative_non_unique_string_array) ... ok
+test_negative_premature_implementation_and_migration_task 
+(__main__.TestMasterTaskValidator.test_negative_premature_implementation_and_migration_task) ... ok
+test_negative_self_dependency (__main__.TestMasterTaskValidator.test_negative_self_dependency) ... ok
+test_negative_strict_json_rejects_nan (__main__.TestMasterTaskValidator.test_negative_strict_json_rejects_nan) ... ok
+test_negative_wrong_enum_verified_source_hyphen 
+(__main__.TestMasterTaskValidator.test_negative_wrong_enum_verified_source_hyphen) ... ok
+test_positive_valid_fixture (__main__.TestMasterTaskValidator.test_positive_valid_fixture) ... ok
+test_write_validation_flag (__main__.TestMasterTaskValidator.test_write_validation_flag) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.339s
+
+OK
+PASS: .brain\master_task.json valid (tasks=87, requirements=87, errors=0).
+=== WEB DASHBOARD ===
+bun : $ tsc --noEmit
+At line:1 char:625
++ ... ==="; Push-Location apps\web; $out += (bun run typecheck 2>&1); $out  ...
++                                            ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ($ tsc --noEmit:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+bun test v1.4.5 (a7733435c)
+bun : 
+At line:1 char:659
++ ... web; $out += (bun run typecheck 2>&1); $out += (bun test 2>&1); $out  ...
++                                                     ~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+src\__tests__\App.test.tsx:
+(pass) CRAYON unified shell > renders ARIA landmarks for navigation and main content [14.69ms]
+(pass) CRAYON unified shell > exposes all 12 universe navigation targets [2.93ms]
+(pass) CRAYON unified shell > renders the command palette trigger with dialog semantics [2.23ms]
+(pass) CRAYON unified shell > renders a theme toggle and server readiness badge [2.11ms]
+(pass) CRAYON unified shell > offline mode renders a clean alert banner [6.25ms]
+
+ 5 pass
+ 0 fail
+ 35 expect() calls
+Ran 5 tests across 1 file. [154.00ms]
+bun : $ vite build
+At line:1 char:684
++ ... k 2>&1); $out += (bun test 2>&1); $out += (bun run build 2>&1); Pop-L ...
++                                                ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ($ vite build:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[36mvite v6.4.6 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 61 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                 [39m[1m[2m  0.53 kB[22m[1m[22m[2m │ gzip:  0.34 kB[22m
+[2mdist/[22m[35massets/index-aesf4smk.css  [39m[1m[2m 44.93 kB[22m[1m[22m[2m │ gzip:  7.82 kB[22m
+[2mdist/[22m[36massets/index-DH3DiE3B.js   [39m[1m[2m252.34 kB[22m[1m[22m[2m │ gzip: 77.99 kB[22m
+[32m✓ built in 500ms[39m
+=== RUST TEST & CLIPPY ===
+cargo : warning: unused dependency `crayon-ai`
+At line:1 char:766
++ ... & CLIPPY ==="; $out += (cargo test --workspace --offline 2>&1); $out  ...
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: unused dependency `crayon-ai`:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  --> crates\crayon-agent\Cargo.toml:10:1
+   |
+10 | crayon-ai.workspace = true
+   | ^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-ai`
+warning: `crayon-agent` (manifest) generated 1 warning
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-ai\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `futures-util`
+  --> crates\crayon-ai\Cargo.toml:17:1
+   |
+17 | futures-util.workspace = true
+   | ^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `futures-util`
+warning: unused dependency `tokio-stream`
+  --> crates\crayon-ai\Cargo.toml:16:1
+   |
+16 | tokio-stream.workspace = true
+   | ^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `tokio-stream`
+warning: unused dependency `url`
+  --> crates\crayon-ai\Cargo.toml:22:1
+   |
+22 | url.workspace = true
+   | ^^^
+   |
+help: consider removing the dependency on `url`
+warning: `crayon-ai` (manifest) generated 4 warnings
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-business\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: `crayon-business` (manifest) generated 1 warning
+warning: unused dependency `tracing-subscriber`
+  --> apps\cli\Cargo.toml:16:1
+   |
+16 | tracing-subscriber.workspace = true
+   | ^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `tracing-subscriber`
+warning: `crayon-cli` (manifest) generated 1 warning
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-cloud\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: `crayon-cloud` (manifest) generated 1 warning
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-knowledge\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `url`
+  --> crates\crayon-knowledge\Cargo.toml:19:1
+   |
+19 | url.workspace = true
+   | ^^^
+   |
+help: consider removing the dependency on `url`
+warning: `crayon-knowledge` (manifest) generated 2 warnings
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-network\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `dashmap`
+  --> crates\crayon-network\Cargo.toml:25:1
+   |
+25 | dashmap = "5"
+   | ^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `dashmap`
+warning: unused dependency `ulid`
+  --> crates\crayon-network\Cargo.toml:26:1
+   |
+26 | ulid = "1"
+   | ^^^^^^^^^^
+   |
+help: consider removing the dependency on `ulid`
+warning: `crayon-network` (manifest) generated 3 warnings
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-observability\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `hmac`
+  --> crates\crayon-observability\Cargo.toml:20:1
+   |
+20 | hmac.workspace = true
+   | ^^^^
+   |
+help: consider removing the dependency on `hmac`
+warning: unused dependency `tracing-subscriber`
+  --> crates\crayon-observability\Cargo.toml:18:1
+   |
+18 | tracing-subscriber.workspace = true
+   | ^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `tracing-subscriber`
+warning: `crayon-observability` (manifest) generated 3 warnings
+warning: unused dependency `async-trait`
+  --> crates\crayon-orm\Cargo.toml:16:1
+   |
+16 | async-trait.workspace = true
+   | ^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `async-trait`
+warning: unused dependency `tokio`
+  --> crates\crayon-orm\Cargo.toml:15:1
+   |
+15 | tokio.workspace = true
+   | ^^^^^
+   |
+help: consider removing the dependency on `tokio`
+warning: unused dependency `tracing`
+  --> crates\crayon-orm\Cargo.toml:17:1
+   |
+17 | tracing.workspace = true
+   | ^^^^^^^
+   |
+help: consider removing the dependency on `tracing`
+warning: `crayon-orm` (manifest) generated 3 warnings
+warning: unused dependency `crayon-agent`
+  --> apps\server\Cargo.toml:11:1
+   |
+11 | crayon-agent.workspace = true
+   | ^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-agent`
+warning: unused dependency `crayon-business`
+  --> apps\server\Cargo.toml:17:1
+   |
+17 | crayon-business.workspace = true
+   | ^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-business`
+warning: unused dependency `crayon-cloud`
+  --> apps\server\Cargo.toml:15:1
+   |
+15 | crayon-cloud.workspace = true
+   | ^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-cloud`
+warning: unused dependency `crayon-knowledge`
+  --> apps\server\Cargo.toml:13:1
+   |
+13 | crayon-knowledge.workspace = true
+   | ^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-knowledge`
+warning: unused dependency `crayon-network`
+  --> apps\server\Cargo.toml:16:1
+   |
+16 | crayon-network.workspace = true
+   | ^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-network`
+warning: unused dependency `crayon-work`
+  --> apps\server\Cargo.toml:12:1
+   |
+12 | crayon-work.workspace = true
+   | ^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-work`
+warning: unused dependency `crayon-workflow`
+  --> apps\server\Cargo.toml:14:1
+   |
+14 | crayon-workflow.workspace = true
+   | ^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-workflow`
+warning: unused dependency `tower-http`
+  --> apps\server\Cargo.toml:21:1
+   |
+21 | tower-http.workspace = true
+   | ^^^^^^^^^^
+   |
+help: consider removing the dependency on `tower-http`
+warning: `crayon-server` (manifest) generated 8 warnings
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-work\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: `crayon-work` (manifest) generated 1 warning
+warning: unused dependency `crayon-agent`
+  --> apps\worker\Cargo.toml:11:1
+   |
+11 | crayon-agent.workspace = true
+   | ^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-agent`
+warning: `crayon-worker` (manifest) generated 1 warning
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-workflow\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `hmac`
+  --> crates\crayon-workflow\Cargo.toml:20:1
+   |
+20 | hmac.workspace = true
+   | ^^^^
+   |
+help: consider removing the dependency on `hmac`
+warning: unused dependency `regex`
+  --> crates\crayon-workflow\Cargo.toml:18:1
+   |
+18 | regex.workspace = true
+   | ^^^^^
+   |
+help: consider removing the dependency on `regex`
+warning: `crayon-workflow` (manifest) generated 3 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.19s
+     Running unittests src\lib.rs 
+(target\debug\build\crayon-agent/6e2f186d59d1ac70\out\crayon_agent-6e2f186d59d1ac70.exe)
+
+running 1 test
+test hash::tests::sha256_matches_nist_vectors ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\agent_security_and_unit.rs 
+(target\debug\build\crayon-agent/27c258ea6e2e4488\out\agent_security_and_unit-27c258ea6e2e4488.exe)
+
+running 9 tests
+test remote_host_trust_enrollment_key_change_rejection_and_revocation ... ok
+test organization_reporting_hierarchy_rejects_cycles ... ok
+test agent_cannot_self_grant_permissions_and_policy_precedence_enforced ... ok
+test duplicate_heartbeat_idempotency_and_stale_lease_recovery_and_budget_exhaustion ... ok
+test harness_session_run_context_compaction_and_checkpoint_resume ... ok
+test workspace_sandbox_blocks_shell_injection_and_non_allowlisted_executables ... ok
+test harness_authorize_tool_call_enforces_profile_sandbox_and_audit ... ok
+test workspace_sandbox_blocks_traversal_and_escaping_symlinks ... ok
+test local_runtime_adapter_executes_truncates_and_cancels_subprocess ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running unittests src\lib.rs (target\debug\build\crayon-ai/56228d1cd4d73fd5\out\crayon_ai-56228d1cd4d73fd5.exe)
+
+running 2 tests
+test tests::adaptive_cooldown_fails_over_and_recovers ... ok
+test tests::open_ai_normalization_and_no_silent_drop ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs 
+(target\debug\build\crayon-business/e1c6c73eed0dabee\out\crayon_business-e1c6c73eed0dabee.exe)
+
+running 1 test
+test tests::billing_ledger_webhook_hmac_and_outreach_suppression ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (target\debug\build\crayon-cli/dfdcdaa3e389b004\out\crayon_cli-dfdcdaa3e389b004.exe)
+
+running 1 test
+test tests::cli_parses_and_validates_addon_ids ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs 
+(target\debug\build\crayon-cloud/ab1e8c138eb9bf9b\out\crayon_cloud-ab1e8c138eb9bf9b.exe)
+
+running 1 test
+test tests::key_pinning_and_failed_deploy_auto_rollback ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs 
+(target\debug\build\crayon-core/4575dead4032a570\out\crayon_core-4575dead4032a570.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\kernel_security_tests.rs 
+(target\debug\build\crayon-core/23bb433aa19f3f3b\out\kernel_security_tests-23bb433aa19f3f3b.exe)
+
+running 10 tests
+test all_fourteen_error_taxonomy_classes_and_retryability ... ok
+test config_registry_precedence_and_sensitive_redaction ... ok
+test money_decimal_arithmetic_and_currency_mismatch_rejection ... ok
+test cross_workspace_and_cross_org_access_denied_by_default ... ok
+test abac_policy_deny_mfa_and_human_approval_gate ... ok
+test ai_agent_cannot_exceed_assigned_scope_or_self_grant_permissions ... ok
+test all_eight_actor_types_roundtrip_snake_case ... ok
+test event_envelope_correlation_causation_propagation_and_serialization ... ok
+test revoked_and_expired_sessions_and_api_tokens_fail_verification ... ok
+test secret_never_leaks_in_debug_display_json_or_audit_and_vault_encrypts_at_rest ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs 
+(target\debug\build\crayon-desktop/9ec1e33b97a103be\out\crayon_desktop-9ec1e33b97a103be.exe)
+
+running 1 test
+test tests::desktop_initializes_work_and_knowledge_state ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs 
+(target\debug\build\crayon-host-agent/cd8ede021b10d015\out\crayon_host_agent-cd8ede021b10d015.exe)
+
+running 1 test
+test tests::host_agent_verifies_key_pinning_and_mesh ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs 
+(target\debug\build\crayon-knowledge/05eaa48d98308b2e\out\crayon_knowledge-05eaa48d98308b2e.exe)
+
+running 1 test
+test tests::traversal_rejected_and_rename_preserves_doc_id ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs 
+(target\debug\build\crayon-network/c5aecfcfe189f279\out\crayon_network-c5aecfcfe189f279.exe)
+
+running 1 test
+test tests::radius_ipam_accounting_and_wireguard_drift ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs 
+(target\debug\build\crayon-observability/bd42e63763190d79\out\crayon_observability-bd42e63763190d79.exe)
+
+running 1 test
+test tests::secret_redaction_and_tamper_evident_chain ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\debug\build\crayon-orm/1963e3c6624ab115\out\crayon_orm-1963e3c6624ab115.exe)
+
+running 1 test
+test tests::addon_id_and_version_validation ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs 
+(target\debug\build\crayon-server/d218e389e9e42ca8\out\crayon_server-d218e389e9e42ca8.exe)
+
+running 1 test
+test tests::health_ready_and_normalize_endpoints ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs 
+(target\debug\build\crayon-work/348d08d26a156455\out\crayon_work-348d08d26a156455.exe)
+
+running 21 tests
+test dependency::tests::mutual_duplicates_are_rejected ... ok
+test dependency::tests::self_dependency_and_duplicates_are_rejected ... ok
+test dependency::tests::parent_child_is_single_parent_and_acyclic ... ok
+test dependency::tests::follows_is_ordering_and_participates_in_cycle_detection ... ok
+test dependency::tests::relates_to_and_duplicates_never_create_cycles ... ok
+test dependency::tests::blocking_cycle_is_rejected_with_path ... ok
+test hierarchy::tests::cycle_overlap_only_within_same_project ... ok
+test dependency::tests::removing_the_breaking_edge_allows_the_cycle_edge ... ok
+test dependency::tests::topological_order_and_mermaid_rendering ... ok
+test hierarchy::tests::goal_progress_is_mean_of_key_results_in_basis_points ... ok
+test hierarchy::tests::project_key_validation ... ok
+test dependency::tests::why_not_ready_explains_direct_blockers ... ok
+test ids::tests::id_prefixes_are_unique_per_type ... ok
+test ids::tests::ids_generate_with_prefix_serialize_transparent_and_roundtrip ... ok
+test tests::default_transition_table_non_empty ... ok
+test work_item::tests::done_status_requires_completed_at_and_vice_versa ... ok
+test work_item::tests::new_item_starts_in_inbox_at_version_one_and_validates ... ok
+test work_item::tests::side_state_requires_matching_reason ... ok
+test work_item::tests::subtask_requires_parent_and_cannot_parent_itself ... ok
+test work_item::tests::version_check_detects_stale_writes ... ok
+test work_item::tests::roundtrips_through_json_with_snake_case_enums ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs 
+(target\debug\build\crayon-worker/891ae3836ffce2fd\out\crayon_worker-891ae3836ffce2fd.exe)
+
+running 1 test
+test tests::worker_executes_durable_run_and_audits ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs 
+(target\debug\build\crayon-workflow/216eab31fc1967a6\out\crayon_workflow-216eab31fc1967a6.exe)
+
+running 1 test
+test tests::ssrf_blocks_metadata_and_dag_rejects_cycles ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_agent
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_ai
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_business
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_cloud
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_knowledge
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_network
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_observability
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_orm
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_work
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests crayon_workflow
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+CARGO_TEST_RC=0
+cargo :     Checking cfg-if v1.0.5
+At line:1 char:854
++ ... "; $out += (cargo clippy --workspace --all-targets --offline 2>&1); $ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (    Checking cfg-if v1.0.5:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    Checking windows-link v0.2.1
+    Checking typenum v1.20.1
+    Checking itoa v1.0.19
+    Checking smallvec v1.16.6
+    Checking pin-project-lite v0.2.19
+    Checking serde_core v1.0.229
+    Checking subtle v2.6.1
+    Checking once_cell v1.21.4
+    Checking memchr v2.8.4
+    Checking zerocopy v0.8.66
+    Checking scopeguard v1.2.0
+    Checking windows-sys v0.61.2
+    Checking getrandom v0.2.17
+    Checking cpufeatures v0.2.17
+    Checking log v0.4.35
+    Checking lock_api v0.4.14
+    Checking zmij v1.0.23
+    Checking rand_core v0.6.4
+    Checking parking_lot_core v0.9.12
+    Checking opaque-debug v0.3.1
+    Checking tracing-core v0.1.36
+    Checking num-traits v0.2.19
+    Checking getrandom v0.4.3
+    Checking arrayvec v0.7.9
+    Checking thiserror v2.0.21
+    Checking zeroize v1.9.2
+    Checking hashbrown v0.17.2
+    Checking parking_lot v0.12.5
+    Checking equivalent v1.0.3
+    Checking tracing v0.1.44
+    Checking base64 v0.22.1
+    Checking hex v0.4.3
+    Checking toml_write v0.1.2
+    Checking winnow v0.7.15
+    Checking generic-array v0.14.7
+    Checking zerofrom v0.1.8
+    Checking stable_deref_trait v1.2.1
+    Checking writeable v0.6.4
+    Checking utf_types v1.0.0
+    Checking litemap v0.8.3
+    Checking yoke v0.8.4
+    Checking icu_normalizer_data v2.4.0
+    Checking icu_properties_data v2.4.0
+    Checking percent-encoding v2.3.2
+    Checking aho-corasick v1.1.5
+    Checking indexmap v2.14.2
+    Checking zerovec v0.11.9
+    Checking zerotrie v0.2.5
+    Checking regex-syntax v0.8.12
+    Checking utf8_iter v1.1.0
+    Checking form_urlencoded v1.2.3
+    Checking futures-core v0.3.34
+    Checking crypto-common v0.1.7
+    Checking inout v0.1.4
+    Checking block-buffer v0.10.4
+    Checking universal-hash v0.5.1
+    Checking aead v0.5.2
+    Checking cipher v0.4.4
+    Checking digest v0.10.7
+    Checking polyval v0.6.2
+    Checking slab v0.4.12
+    Checking ctr v0.9.2
+    Checking aes v0.8.4
+    Checking sha2 v0.10.9
+    Checking ghash v0.5.1
+    Checking tinystr v0.8.5
+    Checking potential_utf v0.1.6
+    Checking hmac v0.12.1
+    Checking futures-task v0.3.34
+    Checking icu_collections v2.4.0
+    Checking icu_locale_core v2.4.0
+    Checking lazy_static v1.5.1
+    Checking tracing-log v0.2.0
+    Checking thread_local v1.1.10
+    Checking sharded-slab v0.1.7
+    Checking futures-util v0.3.34
+    Checking anyhow v1.0.105
+    Checking aes-gcm v0.10.3
+    Checking getrandom v0.3.4
+    Checking serde v1.0.229
+    Checking serde_json v1.0.157
+    Checking uuid v1.29.3
+    Checking rand_core v0.9.5
+    Checking windows-link v0.101.0
+    Checking tower-service v0.3.3
+    Checking mio v1.2.5
+    Checking socket2 v0.6.5
+    Checking nu-ansi-term v0.50.3
+    Checking windows-sys v0.101.0
+    Checking hashbrown v0.14.5
+    Checking tower-layer v0.3.3
+    Checking icu_provider v2.4.0
+    Checking bytes v1.12.2
+    Checking rust_decimal v1.43.0
+    Checking chrono v0.4.45
+    Checking serde_spanned v0.6.9
+    Checking toml_datetime v0.6.11
+    Checking regex-automata v0.4.19
+    Checking tracing-serde v0.2.0
+    Checking icu_normalizer v2.4.0
+    Checking toml_edit v0.22.27
+    Checking icu_properties v2.4.0
+    Checking ipnet v2.12.3
+    Checking dashmap v5.5.3
+    Checking once_cell_polyfill v1.70.2
+    Checking tokio v1.54.1
+    Checking http v1.6.0
+    Checking utf8parse v0.2.2
+    Checking anstyle v1.0.15
+    Checking anstyle-query v1.1.6
+    Checking httparse v1.10.1
+    Checking anstyle-parse v1.0.1
+    Checking httpdate v1.0.3
+    Checking anstyle-wincon v3.0.12
+    Checking colorchoice v1.0.6
+    Checking atomic-waker v1.1.2
+    Checking sync_wrapper v1.0.3
+    Checking is_terminal_polyfill v1.70.2
+    Checking mime v0.3.18
+    Checking ryu v1.0.23
+    Checking clap_lex v1.1.2
+    Checking strsim v0.11.1
+    Checking serde_path_to_error v0.1.20
+    Checking anstream v1.0.1
+    Checking serde_urlencoded v0.7.1
+    Checking matchit v0.8.4
+    Checking bitflags v2.13.2
+    Checking ppv-lite86 v0.2.21
+    Checking http-body v1.1.0
+    Checking clap_builder v4.6.10
+    Checking http-body-util v0.1.5
+    Checking tower-http v0.6.11
+    Checking idna_adapter v1.2.2
+    Checking rand_chacha v0.3.1
+    Checking rand_chacha v0.9.0
+    Checking idna v1.1.0
+    Checking axum-core v0.5.6
+    Checking toml v0.8.23
+    Checking rand v0.9.5
+    Checking rand v0.8.8
+    Checking url v2.5.9
+    Checking ulid v1.2.1
+    Checking crayon-core v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-core)
+    Checking matchers v0.2.0
+    Checking regex v1.13.2
+    Checking tracing-subscriber v0.3.23
+    Checking clap v4.6.10
+warning: consider using `sort_by_key`
+   --> crates\crayon-core\src\authz.rs:280:9
+    |
+280 |         self.policies.sort_by(|a, b| b.priority.cmp(&a.priority));
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#unnecessary_sort_by
+    = note: `#[warn(clippy::unnecessary_sort_by)]` on by default
+help: try
+    |
+280 -         self.policies.sort_by(|a, b| b.priority.cmp(&a.priority));
+280 +         self.policies.sort_by_key(|a| std::cmp::Reverse(a.priority));
+    |
+
+warning: this function has too many arguments (9/7)
+   --> crates\crayon-core\src\events.rs:268:5
+    |
+268 | /     pub fn from_authz_decision(
+269 | |         correlation: &CorrelationContext,
+270 | |         organization_id: impl Into<String>,
+271 | |         workspace_id: Option<String>,
+...   |
+277 | |         decision: &AuthzDecision,
+278 | |     ) -> Self {
+    | |_____________^
+    |
+    = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#too_many_arguments
+    = note: `#[warn(clippy::too_many_arguments)]` on by default
+
+warning: `crayon-core` (lib test) generated 2 warnings
+warning: `crayon-core` (lib) generated 2 warnings (2 duplicates)
+    Checking crayon-orm v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-orm)
+    Checking tokio-stream v0.1.19
+    Checking hyper v1.13.0
+    Checking tower v0.5.3
+    Checking hyper-util v0.1.21
+warning: this `if` statement can be collapsed
+   --> crates\crayon-orm\src\lifecycle.rs:158:13
+    |
+158 | /             if let Some(prev) = previous_to {
+159 | |                 if step.from != prev {
+160 | |                     return Err(OrmError::InvalidMigrationPlan(format!(
+161 | |                         "migration steps for `{addon_id}` must be contiguous: step `{}` starts at {} but 
+previous ends at {prev}",
+...   |
+165 | |             }
+    | |_____________^
+    |
+    = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#collapsible_if
+    = note: `#[warn(clippy::collapsible_if)]` on by default
+help: collapse nested if block
+    |
+158 ~             if let Some(prev) = previous_to
+159 ~                 && step.from != prev {
+160 |                     return Err(OrmError::InvalidMigrationPlan(format!(
+...
+163 |                     )));
+164 ~                 }
+    |
+
+warning: this `if` statement can be collapsed
+  --> crates\crayon-orm\src\version.rs:35:9
+   |
+35 | /         if let Some(build) = build.as_deref() {
+36 | |             if build.is_empty() || !build.chars().all(is_identifier_char) {
+37 | |                 return Err(OrmError::InvalidVersion(format!(
+38 | |                     "invalid build metadata in version '{raw}'"
+...  |
+41 | |         }
+   | |_________^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#collapsible_if
+help: collapse nested if block
+   |
+35 ~         if let Some(build) = build.as_deref()
+36 ~             && (build.is_empty() || !build.chars().all(is_identifier_char)) {
+37 |                 return Err(OrmError::InvalidVersion(format!(
+38 |                     "invalid build metadata in version '{raw}'"
+39 |                 )));
+40 ~             }
+   |
+
+warning: this `if` statement can be collapsed
+  --> crates\crayon-orm\src\version.rs:47:9
+   |
+47 | /         if let Some(pre) = pre_release.as_deref() {
+48 | |             if pre.is_empty() || !pre.chars().all(is_identifier_char) {
+49 | |                 return Err(OrmError::InvalidVersion(format!(
+50 | |                     "invalid pre-release in version '{raw}'"
+...  |
+53 | |         }
+   | |_________^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#collapsible_if
+help: collapse nested if block
+   |
+47 ~         if let Some(pre) = pre_release.as_deref()
+48 ~             && (pre.is_empty() || !pre.chars().all(is_identifier_char)) {
+49 |                 return Err(OrmError::InvalidVersion(format!(
+50 |                     "invalid pre-release in version '{raw}'"
+51 |                 )));
+52 ~             }
+   |
+
+warning: `crayon-orm` (lib test) generated 3 warnings (3 duplicates)
+warning: `crayon-orm` (lib) generated 3 warnings (run `cargo clippy --fix --lib -p crayon-orm -- ` to apply 3 
+suggestions)
+    Checking crayon-ai v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-ai)
+    Checking crayon-observability v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-observability)
+    Checking crayon-workflow v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-workflow)
+    Checking crayon-knowledge v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-knowledge)
+    Checking crayon-network v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-network)
+    Checking crayon-work v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-work)
+    Checking crayon-cloud v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-cloud)
+    Checking crayon-business v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-business)
+    Checking axum v0.8.9
+warning: this `if` statement can be collapsed
+   --> crates\crayon-workflow\src\lib.rs:164:5
+    |
+164 | /     if let Ok(ip) = host.parse::<IpAddr>() {
+165 | |         if is_private_or_reserved_ip(ip) {
+166 | |             return Err(CrayonError::authorization(format!(
+167 | |                 "SSRF guard blocked reserved IP address `{ip}`"
+...   |
+170 | |     }
+    | |_____^
+    |
+    = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#collapsible_if
+    = note: `#[warn(clippy::collapsible_if)]` on by default
+help: collapse nested if block
+    |
+164 ~     if let Ok(ip) = host.parse::<IpAddr>()
+165 ~         && is_private_or_reserved_ip(ip) {
+166 |             return Err(CrayonError::authorization(format!(
+167 |                 "SSRF guard blocked reserved IP address `{ip}`"
+168 |             )));
+169 ~         }
+    |
+
+warning: this `if` statement can be collapsed
+  --> crates\crayon-cloud\src\lib.rs:79:9
+   |
+79 | /         if let Some(existing) = self.hosts.get(host_id) {
+80 | |             if existing.ssh_fingerprint_sha256 != ssh_fingerprint_sha256 {
+81 | |                 return Err(CrayonError::Authorization {
+82 | |                     message: format!("SSH key mismatch for enrolled host `{host_id}`"),
+...  |
+86 | |         }
+   | |_________^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#collapsible_if
+   = note: `#[warn(clippy::collapsible_if)]` on by default
+help: collapse nested if block
+   |
+79 ~         if let Some(existing) = self.hosts.get(host_id)
+80 ~             && existing.ssh_fingerprint_sha256 != ssh_fingerprint_sha256 {
+81 |                 return Err(CrayonError::Authorization {
+...
+84 |                 });
+85 ~             }
+   |
+
+warning: `crayon-workflow` (lib) generated 1 warning (run `cargo clippy --fix --lib -p crayon-workflow -- ` to apply 1 
+suggestion)
+warning: `crayon-cloud` (lib) generated 1 warning (run `cargo clippy --fix --lib -p crayon-cloud -- ` to apply 1 
+suggestion)
+    Checking crayon-cli v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\apps\cli)
+    Checking crayon-host-agent v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\apps\host-agent)
+warning: `crayon-cloud` (lib test) generated 1 warning (1 duplicate)
+warning: `crayon-workflow` (lib test) generated 1 warning (1 duplicate)
+    Checking crayon-agent v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\crates\crayon-agent)
+warning: this `if` can be collapsed into the outer `match`
+   --> crates\crayon-work\src\dependency.rs:187:17
+    |
+187 | /                 if self
+188 | |                     .outgoing
+189 | |                     .get(&dep.to_id)
+190 | |                     .is_some_and(|set| set.contains(&(dep.from_id.clone(), DependencyType::Duplicates)))
+191 | |                 {
+192 | |                     return Err(DependencyRejection::MutualDuplicate);
+193 | |                 }
+    | |_________________^
+    |
+    = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#collapsible_match
+    = note: `#[warn(clippy::collapsible_match)]` on by default
+help: collapse nested if block
+    |
+186 ~             DependencyType::Duplicates
+187 |                 if self
+...
+190 |                     .is_some_and(|set| set.contains(&(dep.from_id.clone(), DependencyType::Duplicates)))
+191 ~                 => {
+192 |                     return Err(DependencyRejection::MutualDuplicate);
+193 ~                 }
+    |
+
+warning: `crayon-work` (lib) generated 1 warning (run `cargo clippy --fix --lib -p crayon-work -- ` to apply 1 
+suggestion)
+    Checking crayon-desktop v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\apps\desktop)
+warning: `crayon-work` (lib test) generated 1 warning (1 duplicate)
+warning: this function has too many arguments (9/7)
+    --> crates\crayon-agent\src\harness.rs:1585:5
+     |
+1585 | /     pub fn compute_state_hash(
+1586 | |         session_id: &str,
+1587 | |         run_id: &str,
+1588 | |         turn_number: u32,
+...    |
+1594 | |         constraints: &[String],
+1595 | |     ) -> CrayonResult<String> {
+     | |_____________________________^
+     |
+     = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#too_many_arguments
+     = note: `#[warn(clippy::too_many_arguments)]` on by default
+
+warning: this function has too many arguments (9/7)
+    --> crates\crayon-agent\src\harness.rs:1806:5
+     |
+1806 | /     pub fn create_checkpoint(
+1807 | |         &self,
+1808 | |         session: &AgentSession,
+1809 | |         run: &AgentRun,
+...    |
+1815 | |         pending_tool_calls: Vec<ToolCall>,
+1816 | |     ) -> CrayonResult<Checkpoint> {
+     | |_________________________________^
+     |
+     = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#too_many_arguments
+
+warning: using `chunks_exact` with a constant chunk size
+  --> crates\crayon-agent\src\hash.rs:33:25
+   |
+33 |     for block in padded.chunks_exact(64) {
+   |                         ^^^^^^^^^^^^^^^^ help: consider using `as_chunks` instead: `as_chunks::<64>().0`
+   |
+   = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#chunks_exact_to_as_chunks
+   = note: `#[warn(clippy::chunks_exact_to_as_chunks)]` on by default
+
+warning: the loop variable `i` is used to index `w`
+  --> crates\crayon-agent\src\hash.rs:35:18
+   |
+35 |         for i in 0..16 {
+   |                  ^^^^^
+   |
+note: for this index operation
+  --> crates\crayon-agent\src\hash.rs:37:13
+   |
+37 |             w[i] = u32::from_be_bytes([block[j], block[j + 1], block[j + 2], block[j + 3]]);
+   |             ^^^^
+   = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#needless_range_loop
+   = note: `#[warn(clippy::needless_range_loop)]` on by default
+help: consider using an iterator and `.enumerate()`
+   |
+35 -         for i in 0..16 {
+35 +         for (i, <item>) in w.iter_mut().enumerate().take(16) {
+   |
+
+warning: this function has too many arguments (10/7)
+   --> crates\crayon-agent\src\organization.rs:167:5
+    |
+167 | /     pub fn new(
+168 | |         agent_id: impl Into<String>,
+169 | |         organization_id: impl Into<String>,
+170 | |         currency: Currency,
+...   |
+177 | |         period_max_tokens: u64,
+178 | |     ) -> CrayonResult<Self> {
+    | |___________________________^
+    |
+    = help: for further information visit 
+https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#too_many_arguments
+
+warning: `crayon-agent` (lib) generated 5 warnings (run `cargo clippy --fix --lib -p crayon-agent -- ` to apply 1 
+suggestion)
+    Checking crayon-worker v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\apps\worker)
+warning: `crayon-agent` (lib test) generated 5 warnings (5 duplicates)
+    Checking crayon-server v0.1.0 (Z:\RZ\repository\experiments\mw-crayon\apps\server)
+warning: unused dependency `crayon-ai`
+  --> crates\crayon-agent\Cargo.toml:10:1
+   |
+10 | crayon-ai.workspace = true
+   | ^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-ai`
+warning: `crayon-agent` (manifest) generated 1 warning
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-ai\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `futures-util`
+  --> crates\crayon-ai\Cargo.toml:17:1
+   |
+17 | futures-util.workspace = true
+   | ^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `futures-util`
+warning: unused dependency `tokio-stream`
+  --> crates\crayon-ai\Cargo.toml:16:1
+   |
+16 | tokio-stream.workspace = true
+   | ^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `tokio-stream`
+warning: unused dependency `url`
+  --> crates\crayon-ai\Cargo.toml:22:1
+   |
+22 | url.workspace = true
+   | ^^^
+   |
+help: consider removing the dependency on `url`
+warning: `crayon-ai` (manifest) generated 4 warnings
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-business\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: `crayon-business` (manifest) generated 1 warning
+warning: unused dependency `tracing-subscriber`
+  --> apps\cli\Cargo.toml:16:1
+   |
+16 | tracing-subscriber.workspace = true
+   | ^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `tracing-subscriber`
+warning: `crayon-cli` (manifest) generated 1 warning
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-cloud\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: `crayon-cloud` (manifest) generated 1 warning
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-knowledge\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `url`
+  --> crates\crayon-knowledge\Cargo.toml:19:1
+   |
+19 | url.workspace = true
+   | ^^^
+   |
+help: consider removing the dependency on `url`
+warning: `crayon-knowledge` (manifest) generated 2 warnings
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-network\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `dashmap`
+  --> crates\crayon-network\Cargo.toml:25:1
+   |
+25 | dashmap = "5"
+   | ^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `dashmap`
+warning: unused dependency `ulid`
+  --> crates\crayon-network\Cargo.toml:26:1
+   |
+26 | ulid = "1"
+   | ^^^^^^^^^^
+   |
+help: consider removing the dependency on `ulid`
+warning: `crayon-network` (manifest) generated 3 warnings
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-observability\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `hmac`
+  --> crates\crayon-observability\Cargo.toml:20:1
+   |
+20 | hmac.workspace = true
+   | ^^^^
+   |
+help: consider removing the dependency on `hmac`
+warning: unused dependency `tracing-subscriber`
+  --> crates\crayon-observability\Cargo.toml:18:1
+   |
+18 | tracing-subscriber.workspace = true
+   | ^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `tracing-subscriber`
+warning: `crayon-observability` (manifest) generated 3 warnings
+warning: unused dependency `async-trait`
+  --> crates\crayon-orm\Cargo.toml:16:1
+   |
+16 | async-trait.workspace = true
+   | ^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `async-trait`
+warning: unused dependency `tokio`
+  --> crates\crayon-orm\Cargo.toml:15:1
+   |
+15 | tokio.workspace = true
+   | ^^^^^
+   |
+help: consider removing the dependency on `tokio`
+warning: unused dependency `tracing`
+  --> crates\crayon-orm\Cargo.toml:17:1
+   |
+17 | tracing.workspace = true
+   | ^^^^^^^
+   |
+help: consider removing the dependency on `tracing`
+warning: `crayon-orm` (manifest) generated 3 warnings
+warning: unused dependency `crayon-agent`
+  --> apps\server\Cargo.toml:11:1
+   |
+11 | crayon-agent.workspace = true
+   | ^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-agent`
+warning: unused dependency `crayon-business`
+  --> apps\server\Cargo.toml:17:1
+   |
+17 | crayon-business.workspace = true
+   | ^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-business`
+warning: unused dependency `crayon-cloud`
+  --> apps\server\Cargo.toml:15:1
+   |
+15 | crayon-cloud.workspace = true
+   | ^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-cloud`
+warning: unused dependency `crayon-knowledge`
+  --> apps\server\Cargo.toml:13:1
+   |
+13 | crayon-knowledge.workspace = true
+   | ^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-knowledge`
+warning: unused dependency `crayon-network`
+  --> apps\server\Cargo.toml:16:1
+   |
+16 | crayon-network.workspace = true
+   | ^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-network`
+warning: unused dependency `crayon-work`
+  --> apps\server\Cargo.toml:12:1
+   |
+12 | crayon-work.workspace = true
+   | ^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-work`
+warning: unused dependency `crayon-workflow`
+  --> apps\server\Cargo.toml:14:1
+   |
+14 | crayon-workflow.workspace = true
+   | ^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `crayon-workflow`
+warning: unused dependency `tower-http`
+  --> apps\server\Cargo.toml:21:1
+   |
+21 | tower-http.workspace = true
+   | ^^^^^^^^^^
+   |
+help: consider removing the dependency on `tower-http`
+warning: `crayon-server` (manifest) generated 8 warnings
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-work\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: `crayon-work` (manifest) generated 1 warning
+warning: unused dependency `crayon-agent`
+  --> apps\worker\Cargo.toml:11:1
+   |
+11 | crayon-agent.workspace = true
+   | ^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-agent`
+warning: `crayon-worker` (manifest) generated 1 warning
+warning: unused dependency `crayon-orm`
+ --> crates\crayon-workflow\Cargo.toml:9:1
+  |
+9 | crayon-orm.workspace = true
+  | ^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crayon-orm`
+warning: unused dependency `hmac`
+  --> crates\crayon-workflow\Cargo.toml:20:1
+   |
+20 | hmac.workspace = true
+   | ^^^^
+   |
+help: consider removing the dependency on `hmac`
+warning: unused dependency `regex`
+  --> crates\crayon-workflow\Cargo.toml:18:1
+   |
+18 | regex.workspace = true
+   | ^^^^^
+   |
+help: consider removing the dependency on `regex`
+warning: `crayon-workflow` (manifest) generated 3 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 12.35s
+CARGO_CLIPPY_RC=0

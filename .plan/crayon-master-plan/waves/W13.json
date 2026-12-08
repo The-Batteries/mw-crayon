@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W13",
+  "title": "Agent-Reach Multi-Channel Bridge, CLI Doctor, and ref-10b Closure",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W13/T65",
+      "code": "T65",
+      "kind": "task",
+      "title": "Implement crayon_business::reach channel registry, JSON envelope, doctor, and inbox attribution",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-business/src/reach.rs",
+          "crates/crayon-business/src/lib.rs",
+          "crates/crayon-business/tests/business_ops_tests.rs"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W13.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-business --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T65 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T65",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T65.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W13/T66",
+      "code": "T66",
+      "kind": "task",
+      "title": "Add crayon reach doctor and channels CLI commands in apps/cli",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/cli/src/main.rs"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W13.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-cli --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T66 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T66",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T66.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W13/T67",
+      "code": "T67",
+      "kind": "task",
+      "title": "Expose /api/v1/reach/doctor, /channels, and /inbox/ingest in apps/server",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/server/src/state.rs",
+          "apps/server/src/routes.rs",
+          "apps/server/src/main.rs"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W13.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-server --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T67 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T67",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T67.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W13/T68",
+      "code": "T68",
+      "kind": "task",
+      "title": "Close ref-10b in BLUEPRINT sec 38, batch_e.json, master_task.json (87/87), and verify workspace",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/BLUEPRINT.md",
+          ".brain/audit/blueprint_reconciliation.md",
+          ".brain/batches/batch_e.json"
+        ],
+        "owner_globs": [
+          ".brain/master_task.json",
+          ".brain/master_task_generation_report.md",
+          ".brain/requirement_coverage.csv",
+          ".brain/audit/capability_tree.md"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W13.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test --workspace --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T68 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T68",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T68.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W13/T66b",
+      "code": "T66b",
+      "kind": "task",
+      "title": "Add crayon-business dependency to apps/cli/Cargo.toml",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/cli/Cargo.toml"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W13.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo check -p crayon-cli --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T66b verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T66b",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T66b.proof.json"
+      }
+    }
+  ]
+}

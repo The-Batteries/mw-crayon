@@ -1,0 +1,22 @@
+[package]
+name = "crayon-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+crayon-core.workspace = true
+crayon-orm.workspace = true
+crayon-ai.workspace = true
+crayon-knowledge.workspace = true
+crayon-cloud.workspace = true
+crayon-business.workspace = true
+crayon-observability.workspace = true
+axum.workspace = true
+tower.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W14",
+  "title": "Production Readiness Hardening, Live UI Data, CI/CD, and Public GitHub Release",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T69",
+      "code": "T69",
+      "kind": "task",
+      "title": "Write local-evidence production readiness audit report",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/production_readiness_audit.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W14.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"assert 'Verdict:' in open('.brain/audit/production_readiness_audit.md', encoding='utf-8').read()\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T69 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T69",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T69.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T70",
+      "code": "T70",
+      "kind": "task",
+      "title": "Harden crayon-server env config, graceful shutdown, zero non-test unwrap, and durable state persistence",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/server/src/main.rs",
+          "apps/server/src/state.rs",
+          "apps/server/src/routes.rs"
+        ],
+        "owner_globs": [
+          "apps/server/src/middleware.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W14.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-server --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T70 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T70",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T70.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T71",
+      "code": "T71",
+      "kind": "task",
+      "title": "Wire live backend metrics and Reach/Outreach/Audit views in apps/web replacing demo-only rendering",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/web/src/features/UniverseViews.tsx",
+          "apps/web/src/lib/api.ts",
+          "apps/web/src/__tests__/App.test.tsx"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W14.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "bun run --cwd apps/web build",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T71 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T71",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T71.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T72",
+      "code": "T72",
+      "kind": "task",
+      "title": "Add production Dockerfile, .dockerignore, .env.example, .gitignore, and GitHub Actions CI/CD release workflows",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".gitignore",
+          ".dockerignore",
+          ".env.example"
+        ],
+        "owner_globs": [
+          "Dockerfile",
+          ".github/workflows/ci.yml",
+          ".github/workflows/release.yml"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W14.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"assert all(__import__('os').path.isfile(p) for p in ['.gitignore','.dockerignore','.env.example','Dockerfile','.github/workflows/ci.yml','.github/workflows/release.yml'])\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T72 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T72",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T72.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T73",
+      "code": "T73",
+      "kind": "task",
+      "title": "Initialize Git, sanitize secrets, and publish public GitHub repository",
+      "lifecycle": {
+        "status": "todo",
+        "delivery_stage": "local",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/public_release_checklist.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W14.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "git status --short",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T73 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T73"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T74",
+      "code": "T74",
+      "kind": "task",
+      "title": "Run final production verification across Rust, Web, and CI/CD artifacts",
+      "lifecycle": {
+        "status": "todo",
+        "delivery_stage": "local",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/production_verification.txt"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W14.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test --workspace --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T74 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T74"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T72b",
+      "code": "T72b",
+      "kind": "task",
+      "title": "Fix semicolon split in W14.json verify cmd for T72",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".plan/crayon-master-plan/waves/W14.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W14.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "plan-taskos lint crayon-master-plan",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T72b verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T72b",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T72b.proof.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W11/T58",
+  "code": "T58",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-workflow -p crayon-worker --offline",
+      "exit_code": 0,
+      "duration_ms": 640,
+      "stdout_sha256": "9d8d84791736e792c250472b14122bffeffb003d83c96dffd9babd47c02f0d5e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 6 tests\ntest tests::config_parses_cli_flags_and_rejects_invalid ... ok\ntest tests::approval_token_gate_is_single_use_on_resume ... ok\ntest tests::approval_rejection_records_dlq_and_actor ... ok\ntest tests::graceful_drain_waits_for_inflight_workers ... ok\ntest tests::retry_exhaustion_routes_to_dlq_with_secret_redaction ... ok\ntest tests::bounded_concurrency_dispatches_parallel_runs ... ok\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T58 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:13:34.200Z",
+  "envelope_sha256": "76d0f3fac811a2fa048b2f17879fd2d8ff5bf726ca87f56fda7f80fa11e62f8b"
+}

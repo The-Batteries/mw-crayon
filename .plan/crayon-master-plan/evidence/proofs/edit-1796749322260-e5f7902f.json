@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\crates\\crayon-workflow\\src\\lib.rs",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "69ebc2439682ab1c40940dc024317fe0307c42c83af4318e6398011f47f2ded1",
+    "length": 8606
+  },
+  "timestamp": "2026-12-08T17:02:02.259Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W4/T26"
+}

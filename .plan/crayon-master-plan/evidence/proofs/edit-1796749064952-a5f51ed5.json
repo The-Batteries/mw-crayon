@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\apps\\web\\src\\bun-test.d.ts",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "956a4b2e00b341ca7263aec7568ad326d8ccc406bb1061a84fb7827ea3ca3854",
+    "length": 633
+  },
+  "timestamp": "2026-12-08T16:57:44.952Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W4/T33"
+}

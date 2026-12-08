@@ -1,0 +1,16 @@
+[package]
+name = "crayon-host-agent"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+crayon-core.workspace = true
+crayon-cloud.workspace = true
+crayon-network.workspace = true
+crayon-observability.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true

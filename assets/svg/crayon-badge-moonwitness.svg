@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 72" width="480" height="72" role="img" aria-label="MoonWitness — Verified Inside The Lines">
+  <title>MoonWitness · Verified Inside The Lines</title>
+  <rect x="0.75" y="0.75" width="478.5" height="70.5" rx="35.25" fill="#09090B" stroke="#E2E8F0" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- crescent seal -->
+  <g transform="translate(12 14) scale(0.6875)">
+    <path fill="#E2E8F0" fill-rule="evenodd" d="M24 12a14 14 0 1 0 0 28 14 14 0 1 0 0-28Zm6 1a12.5 12.5 0 1 1 0 25 12.5 12.5 0 1 1 0-25Z"/>
+    <path d="M11.5 26.5a13 13 0 0 0 9.5 11" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="21" cy="37.5" r="2" fill="#22D3EE"/>
+  </g>
+  <text x="62" y="31" fill="#E2E8F0" font-family="'Space Grotesk', Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="2">MOONWITNESS</text>
+  <text x="62" y="50" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.7">VERIFIED INSIDE THE LINES</text>
+  <!-- separator -->
+  <path d="M377 18v36" stroke="#E2E8F0" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- verification glyph: hex seal with proof check -->
+  <path d="M412 18l16 9v18l-16 9-16-9V27l16-9Z" fill="none" stroke="#10B981" stroke-width="1.8"/>
+  <path d="M404.5 36l5 5 10-11" fill="none" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="456" cy="36" r="2.2" fill="#8B5CF6"/>
+  <circle cx="464" cy="36" r="2.2" fill="#EC4899"/>
+  <circle cx="448" cy="36" r="2.2" fill="#22D3EE"/>
+</svg>

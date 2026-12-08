@@ -1,0 +1,975 @@
+{
+  "inspection_date": "2026-12-08",
+  "total_references": 21,
+  "total_radius_rfcs": 8,
+  "unresolved_references": [
+    "ref-10b-agentreach-outreach"
+  ],
+  "references": [
+    {
+      "id": "ref-01-loco-rs",
+      "name": "Loco.rs",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/loco-rs/loco",
+      "upstream_org_repo": "loco-rs/loco",
+      "fork_parent_and_lineage": "original_upstream (fork: false, parent: null)",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "master",
+      "inspection_date": "2026-12-08",
+      "license": "Apache-2.0",
+      "license_caveats": "Permissive Apache-2.0; requires NOTICE/license preservation on redistribution.",
+      "runtime_languages": [
+        "Rust"
+      ],
+      "key_modules_and_interfaces": [
+        "Axum-based HTTP router and controllers",
+        "SeaORM database layer and migrations",
+        "Background workers and schedulers",
+        "CLI scaffolding and environment config"
+      ],
+      "documented_vs_verified_behavior": "Verified via GitHub API and docs as a Rust full-stack web framework (master branch, Apache-2.0). Latest release tag unverified due to GitHub API rate limit.",
+      "security_concerns": [
+        "Default session/JWT secrets must be overridden in production",
+        "CORS and middleware hardening required for local/remote daemon exposure"
+      ],
+      "concepts_to_adopt": [
+        "Structured Rust backend layout (controllers, workers, config)",
+        "Background job queue and migration conventions"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Full web-app scaffolding/templating not needed for local desktop daemon",
+        "Heavy ORM coupling if SQLite direct/sqlx suffices"
+      ],
+      "classification": "protocol_or_library",
+      "evidence_status": "verified_source",
+      "source_urls": [
+        "https://github.com/loco-rs/loco",
+        "https://loco.rs/docs/"
+      ]
+    },
+    {
+      "id": "ref-02-dioxus-desktop",
+      "name": "Dioxus Desktop",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/DioxusLabs/dioxus",
+      "upstream_org_repo": "DioxusLabs/dioxus",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "0.7.x",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT OR Apache-2.0",
+      "license_caveats": "Dual-licensed under MIT or Apache-2.0; user may choose either.",
+      "runtime_languages": [
+        "Rust"
+      ],
+      "key_modules_and_interfaces": [
+        "dioxus-desktop (WebView/WRY + Tao windowing)",
+        "RSX declarative UI macro and reactive signals",
+        "Cross-platform desktop/web/mobile renderer"
+      ],
+      "documented_vs_verified_behavior": "Verified via docs and GitHub references as dual-licensed MIT/Apache-2.0 Rust UI framework with 0.7 desktop guide. Exact patch tag unverified.",
+      "security_concerns": [
+        "Embedded WebView (WRY) inherits OS WebView security surface",
+        "IPC bridge between Rust backend and WebView must enforce strict origin/command boundaries"
+      ],
+      "concepts_to_adopt": [
+        "Native Rust desktop shell with reactive state signals",
+        "Single-binary desktop distribution without Electron bloat"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Mobile/SSR targets deferred for initial desktop-first build"
+      ],
+      "classification": "protocol_or_library",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/DioxusLabs/dioxus",
+        "https://dioxuslabs.com/learn/0.7/guides/platforms/desktop/"
+      ]
+    },
+    {
+      "id": "ref-03-bifrost",
+      "name": "Bifrost",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/maximhq/bifrost",
+      "upstream_org_repo": "maximhq/bifrost",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "Apache-2.0",
+      "license_caveats": "Permissive Apache-2.0; requires license/notice retention.",
+      "runtime_languages": [
+        "Go"
+      ],
+      "key_modules_and_interfaces": [
+        "Multi-provider LLM routing and failover",
+        "Load balancing and semantic caching",
+        "MCP (Model Context Protocol) gateway integration"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as Go-based Apache-2.0 AI/LLM/MCP gateway by maximhq. Exact release tag and commit unverified.",
+      "security_concerns": [
+        "Centralized API key storage requires encrypted vault/keychain",
+        "Semantic caching can leak cross-tenant or cross-session prompt data if not isolated"
+      ],
+      "concepts_to_adopt": [
+        "Provider failover and load-balancing architecture",
+        "Unified MCP gateway mediation pattern"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Go runtime dependency for core Rust daemon (adopt architecture, build native or optional external)"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/maximhq/bifrost"
+      ]
+    },
+    {
+      "id": "ref-04-omniroute",
+      "name": "OmniRoute",
+      "reference_status": "partially_verified",
+      "canonical_url": "https://github.com/artzy/OmniRoute",
+      "upstream_org_repo": "artzy/OmniRoute",
+      "fork_parent_and_lineage": "lineage_ambiguous: associated with community forks/releases (e.g., cheaper-inference/OmniRoute, originally created by Diego Souza); exact fork parent of artzy/OmniRoute unverified due to GitHub API rate limit",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "MIT license verified on OmniRoute documentation; exact LICENSE file in artzy/OmniRoute fork unverified.",
+      "runtime_languages": [
+        "unknown"
+      ],
+      "key_modules_and_interfaces": [
+        "OpenAI-compatible unified API endpoint",
+        "Multi-provider LLM routing, load balancing, and auto-fallback",
+        "Coding agent integration (Claude Code, Cursor, Cline, Codex)"
+      ],
+      "documented_vs_verified_behavior": "Documented as MIT-licensed OpenAI-compatible multi-provider router. Exact artzy/OmniRoute fork lineage, primary language, and latest tag unverified.",
+      "security_concerns": [
+        "Fork provenance ambiguity across multiple GitHub orgs",
+        "Routing through free/third-party tiers risks prompt data exposure and ToS violations"
+      ],
+      "concepts_to_adopt": [
+        "Single OpenAI-compatible local proxy endpoint with automatic fallback chains"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Direct dependency on unverified community fork",
+        "Unvetted free-tier scraping/aggregation"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/artzy/OmniRoute"
+      ]
+    },
+    {
+      "id": "ref-05-magpie",
+      "name": "Magpie",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/yetone/magpie",
+      "upstream_org_repo": "yetone/magpie",
+      "fork_parent_and_lineage": "original_upstream (companion release repo: yetone/magpie-releases)",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": [
+        "Go",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "key_modules_and_interfaces": [
+        "Go backend core logic",
+        "CLI/TUI and web/desktop UI",
+        "Cross-platform release pipeline (yetone/magpie-releases)"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed Go + JS/TS project by yetone with automated cross-platform releases. Exact latest tag unverified.",
+      "security_concerns": [
+        "External binary distribution requires checksum/signature verification"
+      ],
+      "concepts_to_adopt": [
+        "Cross-platform CLI/TUI + UI distribution workflow"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Direct runtime coupling to Go/JS stack where native Rust is targeted"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/yetone/magpie"
+      ]
+    },
+    {
+      "id": "ref-06-freellmapi",
+      "name": "FreeLLMAPI",
+      "reference_status": "partially_verified",
+      "canonical_url": "https://github.com/valorisa/FreeLLMAPI",
+      "upstream_org_repo": "valorisa/FreeLLMAPI (candidate 1); Pendia/FreeLLMAPI (candidate 2); upstream lineage: tashfeenahmed/freellmapi",
+      "fork_parent_and_lineage": "fork_lineage_ambiguous: original project attributed to tashfeenahmed/freellmapi (Tashfeen Ahmed); both valorisa/FreeLLMAPI and Pendia/FreeLLMAPI appear as forks/mirrors/derivatives. Direct parent-child graph unverified due to GitHub API rate limit.",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "MIT License requires retaining original copyright notice (Tashfeen Ahmed / original authors) across forks.",
+      "runtime_languages": [
+        "unknown"
+      ],
+      "key_modules_and_interfaces": [
+        "Free-tier LLM API aggregation/directory/proxy"
+      ],
+      "documented_vs_verified_behavior": "Verified MIT license and original author attribution (tashfeenahmed/freellmapi). Divergence between valorisa/FreeLLMAPI and Pendia/FreeLLMAPI forks could not be diffed live.",
+      "security_concerns": [
+        "Fork ambiguity and supply-chain risk across unverified mirrors",
+        "Free-tier LLM providers often log prompts for training and impose unstable rate limits"
+      ],
+      "concepts_to_adopt": [
+        "Provider capability/tier metadata cataloging"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Bundling unverified fork code or relying on unstable free-tier endpoints for core workflows"
+      ],
+      "classification": "deferred",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/valorisa/FreeLLMAPI",
+        "https://github.com/Pendia/FreeLLMAPI"
+      ]
+    },
+    {
+      "id": "ref-07-9router",
+      "name": "9router",
+      "reference_status": "partially_verified",
+      "canonical_url": "https://github.com/decolua/9router",
+      "upstream_org_repo": "decolua/9router",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": [
+        "unknown"
+      ],
+      "key_modules_and_interfaces": [
+        "AI routing gateway and token-saving proxy"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed open-source AI routing gateway and token saver at decolua/9router. Exact language, modules, and release tag unverified.",
+      "security_concerns": [
+        "Proxy sits in the path of all LLM prompts and credentials; requires local-only binding and audit"
+      ],
+      "concepts_to_adopt": [
+        "Token-budget / cost-aware routing heuristics"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Direct runtime dependency until source code and language stack are audited"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/decolua/9router"
+      ]
+    },
+    {
+      "id": "ref-08-opencode",
+      "name": "OpenCode",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/anomalyco/opencode",
+      "upstream_org_repo": "anomalyco/opencode",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": [
+        "TypeScript",
+        "Rust"
+      ],
+      "key_modules_and_interfaces": [
+        "Open-source AI coding agent",
+        "Terminal (TUI), desktop, and mobile client surfaces",
+        "Rust components (e.g., opencode-rune)"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed TypeScript (+ Rust components) AI coding agent by anomalyco. Exact latest release tag unverified.",
+      "security_concerns": [
+        "Autonomous code execution and filesystem access require sandboxing and explicit approval gates"
+      ],
+      "concepts_to_adopt": [
+        "Multi-surface coding agent UX (TUI + desktop)",
+        "Hybrid TypeScript/Rust performance boundary patterns"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Mobile client surface deferred"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/anomalyco/opencode",
+        "https://opencode.ai"
+      ]
+    },
+    {
+      "id": "ref-09-paperclip",
+      "name": "Paperclip",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/paperclipai/paperclip",
+      "upstream_org_repo": "paperclipai/paperclip",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": [
+        "unknown"
+      ],
+      "key_modules_and_interfaces": [
+        "Orchestration platform for managing AI agent teams",
+        "Commit-driven calendar-based release pipeline (YYYY.MDD.P)"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed AI agent team orchestration platform at paperclipai/paperclip with CalVer-style SemVer releases. Exact language stack and latest tag unverified.",
+      "security_concerns": [
+        "Multi-agent orchestration requires strict per-agent permission scoping and audit trails"
+      ],
+      "concepts_to_adopt": [
+        "Agent team orchestration and lifecycle tracking concepts"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Replacing native Crayon/TaskOS orchestration with an external platform"
+      ],
+      "classification": "deferred",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/paperclipai/paperclip"
+      ]
+    },
+    {
+      "id": "ref-10a-agentreach-remote-coding",
+      "name": "AgentReach (Remote Coding Candidate)",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/bojieli/agentreach",
+      "upstream_org_repo": "bojieli/agentreach",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": [
+        "Go"
+      ],
+      "key_modules_and_interfaces": [
+        "cmd/reach CLI binary",
+        "SSH-accessible remote execution bridge without placing local agent binary or API keys on remote server"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed Go tool (bojieli/agentreach) for pointing coding agents at SSH-accessible boxes while keeping API keys local. Exact latest tag unverified.",
+      "security_concerns": [
+        "SSH tunneling and remote command execution require strict host-key verification and least-privilege remote accounts"
+      ],
+      "concepts_to_adopt": [
+        "Keep API keys and agent binaries local while executing commands over SSH on remote hosts"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Conflating with social/outreach Agent-Reach tools (kept strictly separate per BLUEPRINT §2.2 & §20.1)"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/bojieli/agentreach"
+      ]
+    },
+    {
+      "id": "ref-10b-agentreach-outreach",
+      "name": "AgentReach (Outreach Candidate)",
+      "reference_status": "unresolved",
+      "canonical_url": "unknown",
+      "upstream_org_repo": "unresolved (candidate: Panniantong/Agent-Reach is a social/internet-access CLI skill, not a confirmed canonical outreach automation upstream; agentreacher/skills also exists)",
+      "fork_parent_and_lineage": "unresolved",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "unknown",
+      "license_caveats": "Cannot verify license until canonical upstream repository is unambiguously confirmed.",
+      "runtime_languages": [
+        "unknown"
+      ],
+      "key_modules_and_interfaces": [
+        "unresolved (Panniantong/Agent-Reach provides multi-platform social/web reading CLI for agents, not confirmed as canonical outreach target)"
+      ],
+      "documented_vs_verified_behavior": "Canonical upstream for an 'AgentReach' outreach tool could not be unambiguously verified; search surfaced Panniantong/Agent-Reach (social/web reading CLI) and agentreacher/skills. Marked unresolved per BLUEPRINT §2.2.",
+      "security_concerns": [
+        "Unverified upstream provenance; social/outreach automation carries account-ban, scraping-ToS, and credential-exposure risks"
+      ],
+      "concepts_to_adopt": [],
+      "concepts_to_reject_or_defer": [
+        "Do not integrate or depend on unverified outreach candidate until canonical upstream is resolved"
+      ],
+      "classification": "deferred",
+      "evidence_status": "unknown",
+      "source_urls": [
+        "https://github.com/Panniantong/Agent-Reach"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "n8n",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/n8n-io/n8n",
+      "upstream_org_repo": "n8n-io/n8n",
+      "fork_parent_and_lineage": "original_upstream (fair-code workflow automation platform; transitioned from Apache-2.0 with Commons Clause to Sustainable Use License v1.0 in March 2022)",
+      "latest_tag_or_release": "continuous_delivery_releases (exact latest tag not pinned in web search summary; inspect https://github.com/n8n-io/n8n/releases)",
+      "commit_or_branch_inspected": "master (docs and license metadata via live web search)",
+      "inspection_date": "2026-12-08",
+      "license": "Sustainable Use License v1.0 (SUL) + n8n Enterprise License for .ee files",
+      "license_caveats": "NOT OSI-approved open source (fair-code). Permits internal business use, modification, and consulting/workflow services, but prohibits hosting n8n as a commercial managed SaaS where external users pay for or directly build/configure workflows, and prohibits white-labeling or forking into a competing automation platform. Files containing '.ee.' in filename or path require a paid Enterprise License.",
+      "runtime_languages": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "key_modules_and_interfaces": [
+        "Node-based visual workflow DAG engine",
+        "Webhook and trigger execution runtime",
+        "Credential vault and connector node SDK",
+        "Enterprise (.ee) gated modules"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: SUL v1.0 restrictions and .ee path exclusion confirmed via n8n license docs and GitHub repository metadata. Exact latest release tag and internal source tree were not directly cloned.",
+      "security_concerns": [
+        "Self-hosted workflow engines execute arbitrary user-defined webhooks, scripts, and third-party credentials; requires strict secret isolation and egress controls.",
+        "Licensing boundary risk if exposing workflow-building UI to external multi-tenant customers."
+      ],
+      "concepts_to_adopt": [
+        "Declarative node/trigger DAG execution model",
+        "Typed credential/connection abstraction per integration",
+        "Visual workflow inspection and replay patterns"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Direct embedding or white-labeling of n8n codebase (blocked by SUL v1.0 commercial SaaS restriction)",
+        "Copying .ee enterprise-licensed modules"
+      ],
+      "classification": "reference_architecture_only (do_not_vendor_due_to_SUL)",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/n8n-io/n8n",
+        "https://github.com/n8n-io/n8n/releases"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Plane",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/makeplane/plane",
+      "upstream_org_repo": "makeplane/plane",
+      "fork_parent_and_lineage": "original_upstream (open-core project management platform; Community Edition on GitHub with separate Commercial/Enterprise editions)",
+      "latest_tag_or_release": "1.0+ GA line (exact latest patch tag not pinned in web search summary; inspect https://github.com/makeplane/plane/releases)",
+      "commit_or_branch_inspected": "default branch (docs and license metadata via live web search)",
+      "inspection_date": "2026-12-08",
+      "license": "AGPL-3.0 (Community Edition) + Commercial/Enterprise proprietary license",
+      "license_caveats": "Strong network copyleft (AGPL-3.0): any modification distributed or exposed as a network service requires releasing modified source under AGPL-3.0. Commercial and Airgapped editions carry separate proprietary licensing and release cycles outside the public CE tag tree.",
+      "runtime_languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "key_modules_and_interfaces": [
+        "Workspaces, Projects, Cycles, Modules, and Issue views",
+        "Self-hosted Community Edition (CE) stack",
+        "Commercial/Enterprise gated controls"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: AGPL-3.0 CE license and open-core Commercial/Enterprise split confirmed via GitHub and Plane documentation. Exact latest tag not pinned.",
+      "security_concerns": [
+        "AGPL-3.0 network copyleft compliance risk if vendored or modified into a hosted proprietary SaaS without open-sourcing derivatives."
+      ],
+      "concepts_to_adopt": [
+        "Project/Cycle/Module/Issue hierarchy and multi-view board/list/roadmap UX",
+        "Clean separation between workspace-level and project-level entities"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Direct vendoring of AGPL-3.0 code into proprietary services",
+        "Enterprise-only commercial features"
+      ],
+      "classification": "reference_architecture_only (AGPL_copyleft_boundary)",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/makeplane/plane",
+        "https://github.com/makeplane/plane/releases"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "GitHub Projects",
+      "reference_status": "verified",
+      "canonical_url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects",
+      "upstream_org_repo": "proprietary_hosted_service (GitHub, Inc.)",
+      "fork_parent_and_lineage": "proprietary_saas (Projects v2 superseding classic Projects)",
+      "latest_tag_or_release": "SaaS_continuous (Projects v2 GraphQL API)",
+      "commit_or_branch_inspected": "live_docs (docs.github.com)",
+      "inspection_date": "2026-12-08",
+      "license": "Proprietary (GitHub Terms of Service)",
+      "license_caveats": "Closed-source hosted service; programmatic integration is governed by GitHub Terms of Service and API rate limits.",
+      "runtime_languages": [
+        "GraphQL (API interface)"
+      ],
+      "key_modules_and_interfaces": [
+        "ProjectV2 GraphQL object",
+        "ProjectV2Item (Issue, PullRequest, DraftIssue)",
+        "ProjectV2Field / ProjectV2SingleSelectField custom fields",
+        "Mutations: createProjectV2, addProjectV2ItemById, updateProjectV2ItemFieldValue",
+        "OAuth/PAT scopes: read:project, project"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: GraphQL-first API model, scopes (read:project, project), and core schema types (ProjectV2, ProjectV2Item, ProjectV2Field) confirmed via official GitHub Docs.",
+      "security_concerns": [
+        "Token scope hygiene: distinguish read:project from write project scope; prefer fine-grained PATs or GitHub App installation tokens.",
+        "External SaaS dependency and rate-limit exposure for automation syncs."
+      ],
+      "concepts_to_adopt": [
+        "Typed custom fields (Status, Priority, Date, Iteration) decoupled from core issue schema",
+        "Polymorphic project items referencing issues, PRs, or draft items",
+        "Multi-view projections (table, board, roadmap) over a single item set"
+      ],
+      "concepts_to_reject_or_defer": [
+        "GraphQL-only mutation requirement without REST/RPC ergonomics",
+        "Tight coupling to GitHub-hosted repositories as the sole source of truth"
+      ],
+      "classification": "external_integration_and_ux_reference",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://docs.github.com/en/issues/planning-and-tracking-with-projects",
+        "https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-api-to-manage-projects",
+        "https://docs.github.com/en/graphql/reference/objects#projectv2"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Obsidian",
+      "reference_status": "verified",
+      "canonical_url": "https://obsidian.md/help/",
+      "upstream_org_repo": "proprietary_closed_source (Dynalist Inc.); public API docs at docs.obsidian.md",
+      "fork_parent_and_lineage": "proprietary_desktop_mobile_app (open local Markdown vault format + open TypeScript plugin API)",
+      "latest_tag_or_release": "unknown (closed-source desktop/mobile release cadence; not pinned in search)",
+      "commit_or_branch_inspected": "live_docs (help.obsidian.md and docs.obsidian.md)",
+      "inspection_date": "2026-12-08",
+      "license": "Proprietary (free for personal and internal business use; core app closed-source)",
+      "license_caveats": "Core application is closed-source and copyrighted by Dynalist Inc.; cannot be forked or redistributed. User data remains local standard Markdown. Community plugins use the public TypeScript Plugin API and are mostly MIT, though closed-source community plugins are permitted if explicitly labeled '(Closed source)' in manifest.json and reviewed.",
+      "runtime_languages": [
+        "TypeScript (Plugin API)"
+      ],
+      "key_modules_and_interfaces": [
+        "Local-first Markdown vault storage",
+        "Public TypeScript Plugin API (docs.obsidian.md)",
+        "Plugin manifest.json and community plugin review pipeline"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: Closed-source core status, local Markdown data model, and public TypeScript Plugin API / closed-source plugin manifest rules confirmed via official Obsidian docs.",
+      "security_concerns": [
+        "Community plugins execute with full local app/vault privileges; untrusted or closed-source plugins pose local data exfiltration risks."
+      ],
+      "concepts_to_adopt": [
+        "Local-first plain-text Markdown knowledge base as non-proprietary storage",
+        "Typed TypeScript extension/plugin API with explicit manifest metadata"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Closed-source core runtime dependency",
+        "Unrestricted plugin execution without capability sandboxing"
+      ],
+      "classification": "ux_and_storage_pattern_reference",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://help.obsidian.md/",
+        "https://docs.obsidian.md/",
+        "https://help.obsidian.md/Licenses+and+Payment/License+overview"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Odoo",
+      "reference_status": "verified",
+      "canonical_url": "https://www.odoo.com/documentation/18.0/developer/reference/backend/orm.html",
+      "upstream_org_repo": "odoo/odoo (Community) + odoo/enterprise (private Enterprise)",
+      "fork_parent_and_lineage": "original_upstream (evolved from TinyERP / OpenERP; dual Community LGPLv3 + Enterprise proprietary split)",
+      "latest_tag_or_release": "18.0 (branch inspected in docs)",
+      "commit_or_branch_inspected": "18.0 documentation",
+      "inspection_date": "2026-12-08",
+      "license": "LGPLv3 (Odoo Community Edition / odoo/odoo) + Odoo Enterprise Edition License v1.0 (proprietary)",
+      "license_caveats": "Community core server framework, ORM, and standard community modules are LGPLv3. Enterprise modules live in a separate private repository (odoo/enterprise) under a proprietary paid subscription license. LGPLv3 requires preserving license terms and relinking/source disclosure for modifications to LGPLv3 libraries.",
+      "runtime_languages": [
+        "Python",
+        "PostgreSQL"
+      ],
+      "key_modules_and_interfaces": [
+        "ORM Models (models.Model, models.TransientModel, models.AbstractModel)",
+        "Declarative Fields (Char, Many2one, One2many, Many2many with compute/inverse/search/ondelete)",
+        "Immutable Recordsets (.filtered, .mapped) and Environment (self.env)",
+        "CRUD & query methods (.create, .write, .unlink, .search, .browse, .read)",
+        "Decorators (@api.depends, @api.onchange, @api.constrains, @api.depends_context)"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: LGPLv3 vs Enterprise split and Odoo 18.0 ORM model/field/recordset/decorator architecture confirmed via official Odoo 18.0 documentation.",
+      "security_concerns": [
+        "ORM record-rule and environment (self.env) sudo() misuse can bypass multi-tenant/ACL boundaries if not strictly audited.",
+        "License contamination risk if mixing proprietary Enterprise modules with open-source distributions."
+      ],
+      "concepts_to_adopt": [
+        "Declarative model/field metadata with computed dependency tracking (@api.depends)",
+        "Explicit request/execution environment context (env carrying cursor, user, tenant/company)"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Monolithic ERP framework coupling",
+        "Proprietary Enterprise module dependencies"
+      ],
+      "classification": "reference_architecture_only (ORM_and_ERP_pattern_reference)",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/odoo/odoo",
+        "https://www.odoo.com/documentation/18.0/developer/reference/backend/orm.html"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Zed",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/zed-industries/zed",
+      "upstream_org_repo": "zed-industries/zed",
+      "fork_parent_and_lineage": "original_upstream (Rust GPU-accelerated multiplayer editor; mixed crate-level licensing)",
+      "latest_tag_or_release": "unknown (frequent rolling releases; exact latest tag not pinned in search)",
+      "commit_or_branch_inspected": "main (docs, software-overview, and crate license metadata via live web search)",
+      "inspection_date": "2026-12-08",
+      "license": "Mixed crate-level/file-level: GPL-3.0-or-later (core editor & collab server), Apache-2.0 (GPUI & extension APIs), historical AGPLv3 references on server modules",
+      "license_caveats": "CRITICAL FILE/CRATE-LEVEL CAVEAT: Each crate in crates/* declares its own license (LICENSE-GPL or LICENSE-APACHE in Cargo.toml). Core editor crates (e.g., crates/editor, workspace, terminal) and multiplayer server (crates/collab) are GPLv3 (with early/historical AGPLv3 references for network server components). Reusable UI framework (crates/gpui) and extension APIs are Apache-2.0. Downstream apps linking GPUI must audit transitive dependencies carefully to avoid pulling in GPLv3 crates, which would bind the compiled binary to GPLv3. Official Zed-hosted cloud services (AI inference, Zed Pro/Business) are governed separately by Zed Industries Terms of Service.",
+      "runtime_languages": [
+        "Rust"
+      ],
+      "key_modules_and_interfaces": [
+        "crates/gpui (Apache-2.0 GPU-accelerated UI framework)",
+        "crates/editor and crates/sum_tree (GPLv3 core text/syntax engine)",
+        "crates/collab (multiplayer collaboration server)",
+        "Extension APIs (Apache-2.0)",
+        "cargo-about CI license attribution auditing"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: Mixed GPLv3 / Apache-2.0 crate-level split, historical AGPLv3 server notes, GPUI Apache-2.0 boundary, and cargo-about license auditing confirmed via Zed docs and repository metadata.",
+      "security_concerns": [
+        "Transitive GPLv3/AGPLv3 license contamination if importing non-Apache crates from the monorepo.",
+        "Cloud AI/collab service Terms of Service boundary vs self-built binaries."
+      ],
+      "concepts_to_adopt": [
+        "Automated CI license auditing (cargo-about) with in-app dependency attribution",
+        "Strict crate-level separation between reusable UI/SDK primitives and application logic",
+        "High-performance CRDT/sum_tree data structure concepts for collaborative editing"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Linking GPLv3 editor/collab crates into non-GPL binaries",
+        "Dependence on Zed-hosted proprietary cloud services"
+      ],
+      "classification": "selective_library_and_architecture_reference (strict_crate_license_audit_required)",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/zed-industries/zed",
+        "https://zed.dev/software-overview"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Coolify",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/coollabsio/coolify",
+      "upstream_org_repo": "coollabsio/coolify",
+      "fork_parent_and_lineage": "original_upstream (self-hostable PaaS / Heroku-Vercel alternative; v4 architecture)",
+      "latest_tag_or_release": "v4.7.x line (exact latest patch tag not pinned in search; inspect https://github.com/coollabsio/coolify/releases)",
+      "commit_or_branch_inspected": "v4.x (docs and repository metadata via live web search)",
+      "inspection_date": "2026-12-08",
+      "license": "Apache-2.0",
+      "license_caveats": "Permissive Apache-2.0 for source code, but Coolify trademark and logo are protected and cannot be used for commercial hosted derivatives without permission.",
+      "runtime_languages": [
+        "PHP (Laravel 11)",
+        "JavaScript (Livewire, Alpine.js, Tailwind CSS)"
+      ],
+      "key_modules_and_interfaces": [
+        "Laravel 11 backend with PostgreSQL, Redis, Laravel Reverb (WebSockets)",
+        "Docker container & Docker Compose orchestration",
+        "Traefik dynamic reverse proxy & automated SSL",
+        "GitHub Connector and Service Catalog deployment flows"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: Apache-2.0 license, trademark restriction, Laravel 11 + Docker + Traefik stack, and v4 release line confirmed via Coolify repo and docs.",
+      "security_concerns": [
+        "Control plane holds Docker socket / SSH deployment credentials to target servers; compromise of Coolify grants host-level container control.",
+        "Trademark compliance required if customizing UI."
+      ],
+      "concepts_to_adopt": [
+        "Git-connected automated container deployment and service catalog workflows",
+        "Traefik-based dynamic routing and automated TLS provisioning"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Re-implementing PaaS orchestration from scratch when Coolify is already the designated deployment plane"
+      ],
+      "classification": "approved_deployment_platform_and_reference",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/coollabsio/coolify",
+        "https://coolify.io"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "ToughRADIUS",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/talkincode/toughradius",
+      "upstream_org_repo": "talkincode/toughradius",
+      "fork_parent_and_lineage": "original_upstream (modern Go v9+ rewrite; legacy historical versions were Python and GPL-3.0, relicensed to MIT)",
+      "latest_tag_or_release": "v9.4.0",
+      "commit_or_branch_inspected": "v9.4.0 metadata via live web search",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Current active Go v9+ repository is MIT-licensed (changed from GPL-3.0 in earlier legacy versions). Verify exact commit/tag license header if referencing pre-v9 code.",
+      "runtime_languages": [
+        "Go"
+      ],
+      "key_modules_and_interfaces": [
+        "Standard RADIUS authentication & accounting server",
+        "EAP / 802.1X authentication suite",
+        "RadSec (RADIUS over TLS) support",
+        "Web management interface for ISP/enterprise/carrier operations"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: Go v9+ rewrite, MIT license (relicensed from GPL-3.0), RadSec/EAP support, and v9.4.0 release confirmed via GitHub metadata.",
+      "security_concerns": [
+        "Traditional UDP RADIUS relies on MD5 and shared secrets; must enforce RadSec (TLS) or VPN transport (e.g. WireGuard) and track RFC 9765 (RADIUS/1.1) modernization.",
+        "Legacy Python/GPL-3.0 forks or outdated tutorials must not be confused with the current Go MIT codebase."
+      ],
+      "concepts_to_adopt": [
+        "Go-based single-binary RADIUS server architecture",
+        "Built-in RadSec support alongside standard RADIUS accounting/auth"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Legacy Python v2-v8 codebase patterns",
+        "Unencrypted UDP RADIUS over untrusted WAN links"
+      ],
+      "classification": "candidate_reference_and_component (MIT_Go)",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/talkincode/toughradius"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "WireGuard",
+      "reference_status": "verified",
+      "canonical_url": "https://www.wireguard.com/",
+      "upstream_org_repo": "WireGuard (git.zx2c4.com / github.com/WireGuard mirrors)",
+      "fork_parent_and_lineage": "original_upstream (Linux kernel 5.6+ native VPN protocol with cross-platform kernel and userspace implementations)",
+      "latest_tag_or_release": "kernel_native (Linux 5.6+, FreeBSD, OpenBSD) + wireguard-tools / wireguard-go",
+      "commit_or_branch_inspected": "live_docs (wireguard.com)",
+      "inspection_date": "2026-12-08",
+      "license": "Split: GPLv2 (Linux kernel module, wireguard-tools, WireGuardNT) + MIT (wireguard-go, Windows/macOS/iOS apps) + Apache-2.0 (Android app)",
+      "license_caveats": "Kernel modules (wireguard-linux, WireGuardNT) and CLI tooling (wireguard-tools: wg, wg-quick) are GPLv2. Userspace implementation (wireguard-go) and desktop/mobile clients are MIT (Android app Apache-2.0). Embedders needing permissive licensing in userspace/Go should use wireguard-go (MIT) and invoke wg/wg-quick only as external OS tools rather than linking GPLv2 C code.",
+      "runtime_languages": [
+        "C (kernel module & wireguard-tools)",
+        "Go (wireguard-go)",
+        "Shell (wg-quick)"
+      ],
+      "key_modules_and_interfaces": [
+        "Native kernel-space WireGuard interface (Linux 5.6+, FreeBSD, OpenBSD)",
+        "wireguard-go userspace TUN implementation (MIT)",
+        "wireguard-tools (wg, wg-quick) configuration and routing automation"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: GPLv2 vs MIT split across kernel/tools vs userspace wireguard-go, native kernel support, and wg-quick tooling confirmed via wireguard.com and official ecosystem docs.",
+      "security_concerns": [
+        "Static peer key management requires automated key rotation/provisioning plane at scale.",
+        "Kernel vs userspace (wireguard-go) performance and privilege boundary trade-offs in containerized environments."
+      ],
+      "concepts_to_adopt": [
+        "Cryptokey routing and minimal attack-surface UDP VPN transport",
+        "wireguard-go (MIT) for portable userspace/containerized tunneling where kernel modules are unavailable",
+        "Securing RADIUS/control-plane traffic over WireGuard tunnels"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Linking GPLv2 kernel/tool C code directly into non-GPL binaries",
+        "Manual static wg0.conf distribution without automated peer lifecycle management"
+      ],
+      "classification": "approved_infrastructure_transport_and_reference",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://www.wireguard.com/"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "MoneyPrinterTurbo",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "upstream_org_repo": "harry0703/MoneyPrinterTurbo",
+      "fork_parent_and_lineage": "original_upstream (automated short-video generation pipeline in Python)",
+      "latest_tag_or_release": "unknown (exact latest release tag not pinned in search; inspect https://github.com/harry0703/MoneyPrinterTurbo/releases)",
+      "commit_or_branch_inspected": "main (pyproject.toml, uv.lock, README metadata via live web search)",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Project code is MIT, but runtime depends on external FFmpeg/ffprobe binaries (LGPL/GPL depending on build flags) and third-party TTS/LLM/stock-media services (each with their own ToS and commercial usage terms).",
+      "runtime_languages": [
+        "Python (>=3.11)"
+      ],
+      "key_modules_and_interfaces": [
+        "UI/API: streamlit, fastapi, uvicorn, starlette",
+        "Video/Audio pipeline: FFmpeg/ffprobe, moviepy, imageio-ffmpeg, PyAV (av<19), pydub",
+        "TTS engines: edge-tts (default, no API key), azure-cognitiveservices-speech, Fish Audio, ElevenLabs, SiliconFlow",
+        "AI/Transcription: openai, google-genai, faster-whisper, litellm, dashscope",
+        "Packaging & Infra: pyproject.toml, uv.lock, redis, loguru, khatt[video]"
+      ],
+      "documented_vs_verified_behavior": "verified_docs: MIT license, Python >=3.11 + uv.lock/pyproject.toml, mandatory FFmpeg/PyAV/moviepy pipeline, and multi-provider TTS (edge-tts, Azure, etc.) confirmed via GitHub repository metadata.",
+      "security_concerns": [
+        "Unofficial/unauthenticated TTS scrapers (e.g., edge-tts) carry reliability and ToS risk for production commercial workloads.",
+        "FFmpeg binary provenance and GPL vs LGPL codec build flags must be audited before commercial redistribution.",
+        "Stock media/asset licensing and API key handling in config.toml."
+      ],
+      "concepts_to_adopt": [
+        "Modular script -> TTS -> subtitle (faster-whisper) -> FFmpeg video assembly pipeline",
+        "FastAPI backend separated from UI layer, managed with pyproject.toml and uv.lock"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Relying on edge-tts as a guaranteed production SLA backend",
+        "Coupling Streamlit UI into production multi-tenant services"
+      ],
+      "classification": "reference_pipeline_and_prototype_source (MIT_with_external_media_deps)",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/harry0703/MoneyPrinterTurbo"
+      ]
+    }
+  ],
+  "radius_rfcs": [
+    {
+      "rfc": "RFC 2865",
+      "title": "Remote Authentication Dial In User Service (RADIUS)",
+      "ietf_status": "Draft Standard (Standards Track)",
+      "obsoletes": [
+        "RFC 2138"
+      ],
+      "obsoleted_by": [],
+      "updated_by": [
+        "RFC 2868",
+        "RFC 3575",
+        "RFC 5080",
+        "RFC 6929",
+        "RFC 8044",
+        "RFC 9765"
+      ],
+      "notes": "Core base specification for RADIUS authentication; remains active but updated by multiple subsequent RFCs including RFC 9765.",
+      "evidence_status": "verified_docs",
+      "source_url": "https://datatracker.ietf.org/doc/rfc2865/"
+    },
+    {
+      "rfc": "RFC 2866",
+      "title": "RADIUS Accounting",
+      "ietf_status": "Informational",
+      "obsoletes": [
+        "RFC 2139"
+      ],
+      "obsoleted_by": [],
+      "updated_by": [
+        "RFC 2867",
+        "RFC 5080",
+        "RFC 5997",
+        "RFC 9765"
+      ],
+      "notes": "Base specification for RADIUS accounting; remains active Informational RFC.",
+      "evidence_status": "verified_docs",
+      "source_url": "https://datatracker.ietf.org/doc/rfc2866/"
+    },
+    {
+      "rfc": "RFC 5080",
+      "title": "Common Remote Authentication Dial In User Service (RADIUS) Implementation Issues and Suggested Fixes",
+      "ietf_status": "Proposed Standard (Standards Track)",
+      "obsoletes": [],
+      "obsoleted_by": [],
+      "updates": [
+        "RFC 2865",
+        "RFC 2866",
+        "RFC 2869",
+        "RFC 3579"
+      ],
+      "updated_by": [],
+      "notes": "Addresses common RADIUS implementation bugs, retransmission, duplicate detection, and state handling.",
+      "evidence_status": "verified_docs",
+      "source_url": "https://datatracker.ietf.org/doc/rfc5080/"
+    },
+    {
+      "rfc": "RFC 5176",
+      "title": "Dynamic Authorization Extensions to Remote Authentication Dial In User Service (RADIUS)",
+      "ietf_status": "Informational",
+      "obsoletes": [
+        "RFC 3576"
+      ],
+      "obsoleted_by": [],
+      "updated_by": [
+        "RFC 8559",
+        "RFC 9765"
+      ],
+      "notes": "Defines Change-of-Authorization (CoA) and Disconnect Messages (DM).",
+      "evidence_status": "verified_docs",
+      "source_url": "https://datatracker.ietf.org/doc/rfc5176/"
+    },
+    {
+      "rfc": "RFC 6929",
+      "title": "Remote Authentication Dial In User Service (RADIUS) Protocol Extensions",
+      "ietf_status": "Proposed Standard (Standards Track)",
+      "obsoletes": [],
+      "obsoleted_by": [],
+      "updates": [
+        "RFC 2865",
+        "RFC 3575",
+        "RFC 6158"
+      ],
+      "updated_by": [],
+      "notes": "Published April 2013; extends 8-bit attribute space, adds grouping and attributes longer than 253 octets.",
+      "evidence_status": "verified_docs",
+      "source_url": "https://datatracker.ietf.org/doc/rfc6929/"
+    },
+    {
+      "rfc": "RFC 8044",
+      "title": "Data Types in RADIUS",
+      "ietf_status": "Proposed Standard (Standards Track)",
+      "obsoletes": [],
+      "obsoleted_by": [],
+      "updates": [
+        "RFC 2865",
+        "RFC 3162",
+        "RFC 4072",
+        "RFC 6158",
+        "RFC 6572",
+        "RFC 7268"
+      ],
+      "updated_by": [],
+      "notes": "Published January 2017; formalizes IANA registries for RADIUS attribute data types.",
+      "evidence_status": "verified_docs",
+      "source_url": "https://datatracker.ietf.org/doc/rfc8044/"
+    },
+    {
+      "rfc": "RFC 8559",
+      "title": "Dynamic Authorization Proxying in the Remote Authentication Dial-In User Service (RADIUS) Protocol",
+      "ietf_status": "Proposed Standard (Standards Track)",
+      "obsoletes": [],
+      "obsoleted_by": [],
+      "updates": [
+        "RFC 5176",
+        "RFC 5580"
+      ],
+      "updated_by": [],
+      "notes": "Published April 2019; defines realm-based proxying for CoA and Disconnect Messages.",
+      "evidence_status": "verified_docs",
+      "source_url": "https://datatracker.ietf.org/doc/rfc8559/"
+    },
+    {
+      "rfc": "RFC 9765",
+      "title": "RADIUS/1.1: Leveraging Application-Layer Protocol Negotiation (ALPN) to Remove MD5",
+      "ietf_status": "Experimental",
+      "obsoletes": [],
+      "obsoleted_by": [],
+      "updates": [
+        "RFC 2865",
+        "RFC 2866",
+        "RFC 5176",
+        "RFC 6613",
+        "RFC 6614",
+        "RFC 7360"
+      ],
+      "updated_by": [],
+      "notes": "Published April 2025; defines ALPN negotiation for RADIUS/1.1 over TLS/DTLS, removing shared secrets and all MD5-based packet authentication/obfuscation.",
+      "evidence_status": "verified_docs",
+      "source_url": "https://datatracker.ietf.org/doc/rfc9765/"
+    }
+  ]
+}

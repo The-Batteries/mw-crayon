@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T70",
+  "code": "T70",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-server --offline",
+      "exit_code": 0,
+      "duration_ms": 660,
+      "stdout_sha256": "6f5c52180e9d7feb2d79ce1784edb7aedcc143b86b2349b539a96c1f1f5fc730",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 17 tests\ntest tests::test_healthz ... ok\ntest tests::test_rbac_rejection_on_protected_post_without_role ... ok\ntest tests::test_ai_normalize ... ok\ntest tests::test_cloud_status_route ... ok\ntest tests::test_non_ascii_request_id_does_not_panic ... ok\ntest tests::test_knowledge_search_route ... ok\ntest tests::test_production_env_requires_strong_bearer_secret ... ok\ntest tests::test_audit_c"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T70 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T19:07:21.061Z",
+  "envelope_sha256": "a49119998bd4141bc4b3de6749ff87f309c2cd1c5a120748669463677d7f6534"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W1/T05",
+  "code": "T05",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python -c \"import json; c=json.load(open('.brain/batches/contract.json',encoding='utf-8')); assert len(c['milestones'])==22 and len(c['adrs'])==35\"",
+      "exit_code": 0,
+      "duration_ms": 216,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "reference_ledger.json and contract.json define 22 milestones, 35 ADRs, and cross-batch anchors",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "deep",
+  "agent_runtime": "coordinator",
+  "verified_at": "2026-12-08T16:35:05.256Z",
+  "envelope_sha256": "8e2e5f45997bc9e36de6d1ee45dfdf1c689b21341c1f34dd6b0440ff7dda2122"
+}

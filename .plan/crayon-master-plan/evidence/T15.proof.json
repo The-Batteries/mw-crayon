@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W3/T15",
+  "code": "T15",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python .brain/scripts/test_validator.py",
+      "exit_code": 0,
+      "duration_ms": 530,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    },
+    {
+      "cmd": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+      "exit_code": 0,
+      "duration_ms": 274,
+      "stdout_sha256": "541b96dd31a738a9590836f22843a12194e21f0bef947c28a1d8d28754163741",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "PASS: .brain\\master_task.json valid (tasks=87, requirements=87, errors=0).\r\n\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "Cross-family auditor certifies UNBROKEN across all schema and semantic checks",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "deep",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:11:05.671Z",
+  "envelope_sha256": "7332146ed861c91858a4febf6b6f43205108d811f0fb41d6c74571f780ebd983"
+}

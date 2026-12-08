@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "title": "CRAYON M00 Audit, ADRs and Master Task Plan",
+  "repo": {
+    "org": "local",
+    "name": "repo",
+    "target_branch": "main"
+  },
+  "adr_file": ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md",
+  "execution_policy": {
+    "max_attempts_per_task": 3,
+    "default_model_tier": "fast",
+    "escalation_chain": [
+      "fast",
+      "standard",
+      "deep",
+      "human"
+    ],
+    "require_clean_scope": true,
+    "auto_commit": false
+  },
+  "projections": {
+    "github_fold_mode": "wave",
+    "taskos_project": "crayon-master-plan",
+    "orm_project_code": "crayon-master-plan"
+  },
+  "waves": [
+    {
+      "id": "W0",
+      "title": "Wave 0",
+      "wave_file": ".plan/crayon-master-plan/waves/W0.json",
+      "depends_on": []
+    },
+    {
+      "id": "W1",
+      "title": "Contract Freeze and Proposed ADRs",
+      "wave_file": ".plan/crayon-master-plan/waves/W1.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W1.md",
+      "depends_on": [
+        "W0"
+      ]
+    },
+    {
+      "id": "W2",
+      "title": "Master Task Batches A through F",
+      "wave_file": ".plan/crayon-master-plan/waves/W2.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W2.md",
+      "depends_on": [
+        "W1"
+      ]
+    },
+    {
+      "id": "W3",
+      "title": "Merge, Validation, Reports and Audit",
+      "wave_file": ".plan/crayon-master-plan/waves/W3.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W3.md",
+      "depends_on": [
+        "W2"
+      ]
+    },
+    {
+      "id": "W4",
+      "title": "Rust Workspace Implementation",
+      "wave_file": ".plan/crayon-master-plan/waves/W4.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W4.md",
+      "depends_on": [
+        "W0"
+      ]
+    },
+    {
+      "id": "W5",
+      "title": "Blueprint Reconciliation, Cargo Hygiene and Design Packs",
+      "wave_file": ".plan/crayon-master-plan/waves/W5.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W5.md",
+      "depends_on": [
+        "W4"
+      ]
+    },
+    {
+      "id": "W6",
+      "title": "Deep Crates Batch 1 (AI, Knowledge, Workflow, Cloud)",
+      "wave_file": ".plan/crayon-master-plan/waves/W6.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W6.md",
+      "depends_on": [
+        "W5"
+      ]
+    },
+    {
+      "id": "W7",
+      "title": "Deep Crates Batch 2 (Network, Business, Observability)",
+      "wave_file": ".plan/crayon-master-plan/waves/W7.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W7.md",
+      "depends_on": [
+        "W5"
+      ]
+    },
+    {
+      "id": "W8",
+      "title": "Production Rust Binary Apps (Server, CLI, Worker, Host-Agent, Desktop)",
+      "wave_file": ".plan/crayon-master-plan/waves/W8.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W8.md",
+      "depends_on": [
+        "W6",
+        "W7"
+      ]
+    },
+    {
+      "id": "W9",
+      "title": "Live Web Integration and Master Task Sync",
+      "wave_file": ".plan/crayon-master-plan/waves/W9.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W9.md",
+      "depends_on": [
+        "W8"
+      ]
+    },
+    {
+      "id": "W10",
+      "title": "Phase 2 Full Verification and Stage-2 Hostile Audit",
+      "wave_file": ".plan/crayon-master-plan/waves/W10.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W10.md",
+      "depends_on": [
+        "W9"
+      ]
+    },
+    {
+      "id": "W11",
+      "title": "Phase 3 Hardening, Zero-Warning Hygiene, and Live Browser Verification",
+      "wave_file": ".plan/crayon-master-plan/waves/W11.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W11.md",
+      "depends_on": []
+    },
+    {
+      "id": "W12",
+      "title": "Live Full-Stack Web-to-Server Integration and Zero-Warning Manifests",
+      "wave_file": ".plan/crayon-master-plan/waves/W12.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W12.md",
+      "depends_on": []
+    },
+    {
+      "id": "W13",
+      "title": "Agent-Reach Multi-Channel Bridge, CLI Doctor, and ref-10b Closure",
+      "wave_file": ".plan/crayon-master-plan/waves/W13.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W13.md",
+      "depends_on": []
+    },
+    {
+      "id": "W14",
+      "title": "Production Readiness Hardening, Live UI Data, CI/CD, and Public GitHub Release",
+      "wave_file": ".plan/crayon-master-plan/waves/W14.json",
+      "spec_file": ".plan/crayon-master-plan/specs/W14.md",
+      "depends_on": []
+    }
+  ],
+  "documents": []
+}

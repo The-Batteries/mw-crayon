@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W6/T42",
+  "code": "T42",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-workflow --offline",
+      "exit_code": 0,
+      "duration_ms": 477,
+      "stdout_sha256": "05bd8bec0ca069327a2a8542df19c04cc3d9222e3dd7f9c7d5ec5fdefb67b499",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 2 tests\ntest executor::tests::retry_budget_exhaustion_marks_failed ... ok\ntest approval::tests::token_roundtrip_and_single_use ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 7 tests\ntest crate_name_stable_for_worker ... ok\ntest freeze_revision_blocks_ssrf_in_http_nodes ... ok\ntest approval_gate_issues_and_spend_single_use_re"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "crayon-workflow multi-module implementation compiles and workflow_durable_tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:43:36.915Z",
+  "envelope_sha256": "68e30271832ffcdf4b9de713bdc75b7af4b26bc57e1f6f3289a0ac3ee541b8b3"
+}

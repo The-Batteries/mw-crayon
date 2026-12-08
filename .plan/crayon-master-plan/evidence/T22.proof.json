@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W4/T22",
+  "code": "T22",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-workflow",
+      "exit_code": 0,
+      "duration_ms": 390,
+      "stdout_sha256": "e0ba893df502394c75ce9a5a296d2391b1bc0fee5543f4bba4d87b4ce31f45f5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 1 test\ntest tests::ssrf_blocks_metadata_and_dag_rejects_cycles ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "cargo test -p crayon-workflow passes with exit code 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:03:31.226Z",
+  "envelope_sha256": "0425e183f1cf142616589a03db0f0cd6ec0d284ed416f8d3fafb9eea32920ce4"
+}

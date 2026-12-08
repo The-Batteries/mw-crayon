@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W4/T31",
+  "code": "T31",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-desktop",
+      "exit_code": 0,
+      "duration_ms": 413,
+      "stdout_sha256": "b33f474841ee5fe63f7f00a13ac5d19d823be7fa98bf2469e5b54c8425b5c71d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 1 test\ntest tests::desktop_initializes_work_and_knowledge_state ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "cargo test -p crayon-desktop passes with exit code 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:07:36.305Z",
+  "envelope_sha256": "e8e074a2831e62271ea7aaa6b9e5daf61a2ff5776023bb27b420cee5e58797eb"
+}

@@ -1,0 +1,63 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/*",
+    "apps/*",
+]
+exclude = [
+    "apps/web",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "UNLICENSED"
+
+[workspace.dependencies]
+# Internal CRAYON crates
+crayon-core = { path = "crates/crayon-core" }
+crayon-orm = { path = "crates/crayon-orm" }
+crayon-ai = { path = "crates/crayon-ai" }
+crayon-work = { path = "crates/crayon-work" }
+crayon-knowledge = { path = "crates/crayon-knowledge" }
+crayon-workflow = { path = "crates/crayon-workflow" }
+crayon-cloud = { path = "crates/crayon-cloud" }
+crayon-network = { path = "crates/crayon-network" }
+crayon-business = { path = "crates/crayon-business" }
+crayon-observability = { path = "crates/crayon-observability" }
+
+# Serialization & data formats
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+
+# Async runtime & web
+tokio = { version = "1", features = ["full"] }
+tokio-stream = "0.1"
+async-trait = "0.1"
+axum = { version = "0.8", features = ["macros"] }
+tower = { version = "0.5", features = ["util"] }
+bytes = "1"
+
+# Errors & CLI & logging
+thiserror = "2"
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+
+# Types, IDs, time, decimal, URL, regex
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+rust_decimal = { version = "1", features = ["serde"] }
+regex = "1"
+url = "2"
+
+# Cryptography & encoding (pure-Rust, cached)
+sha2 = "0.10"
+hmac = "0.12"
+aes-gcm = "0.10"
+base64 = "0.22"
+hex = "0.4"
+rand = "0.8"
+zeroize = { version = "1", features = ["derive"] }

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T71",
+  "code": "T71",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "bun run --cwd apps/web build",
+      "exit_code": 0,
+      "duration_ms": 1391,
+      "stdout_sha256": "2cc99648ec29e0cf0ef9ed682c7228de257634f869374bbebc9df970b3fa6d69",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\u001b[36mvite v6.4.6 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m✓\u001b[39m 61 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                 \u001b[39m\u001b[1m\u001b[2m  0.53 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  0.35 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[35massets/index-Cd7PIGC0.css  \u001b[39m\u001b[1m\u001b[2m 32.72 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  6.48 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[36massets/in"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T71 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T19:03:49.736Z",
+  "envelope_sha256": "13a8cf23a61ca2faf2f0c3a8c9ea9f6c4a178d0c163672ac7482af6fe63ad871"
+}

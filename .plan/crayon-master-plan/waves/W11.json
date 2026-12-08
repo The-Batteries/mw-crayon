@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W11",
+  "title": "Phase 3 Hardening, Zero-Warning Hygiene, and Live Browser Verification",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W11/T57",
+      "code": "T57",
+      "kind": "task",
+      "title": "Harden crayon-server bearer HMAC auth and wire outreach route",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/server/src/middleware.rs",
+          "apps/server/src/routes.rs",
+          "apps/server/src/state.rs"
+        ],
+        "owner_globs": [
+          "apps/server/src/main.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W11.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-server --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T57 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T57",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T57.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W11/T58",
+      "code": "T58",
+      "kind": "task",
+      "title": "Support explicit ApprovalDecision and actor attribution in approval gate",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-workflow/src/approval.rs",
+          "apps/worker/src/main.rs"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W11.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-workflow -p crayon-worker --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T58 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T58",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T58.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W11/T59",
+      "code": "T59",
+      "kind": "task",
+      "title": "Remove unused Cargo dependencies and compiler warnings across workspace",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-ai/Cargo.toml",
+          "crates/crayon-workflow/Cargo.toml",
+          "crates/crayon-cloud/Cargo.toml"
+        ],
+        "owner_globs": [
+          "crates/crayon-cloud/src/lib.rs",
+          "crates/crayon-cloud/tests/cloud_ops_tests.rs",
+          "crates/crayon-network/Cargo.toml",
+          "crates/crayon-observability/Cargo.toml",
+          "apps/server/Cargo.toml",
+          "apps/worker/Cargo.toml"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W11.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo clippy --workspace --all-targets --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T59 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T59",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T59.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W11/T60",
+      "code": "T60",
+      "kind": "task",
+      "title": "Strengthen apps/web tests and verify live browser rendering",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/web/src/__tests__/App.test.tsx"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W11.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "bun run --cwd apps/web build",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T60 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T60",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T60.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W11/T61",
+      "code": "T61",
+      "kind": "task",
+      "title": "Reconcile Blueprint sec 38, master_task.json, and run final workspace checks",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/BLUEPRINT.md",
+          ".brain/audit/blueprint_reconciliation.md",
+          ".brain/batches/batch_a.json"
+        ],
+        "owner_globs": [
+          ".brain/batches/batch_f.json",
+          ".brain/master_task.json",
+          ".brain/master_task_generation_report.md",
+          ".brain/requirement_coverage.csv",
+          ".brain/audit/capability_tree.md"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W11.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test --workspace --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T61 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T61",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T61.proof.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\.dockerignore",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "87dfa05482d31693f3ea9ae78a2ed010171196e8d387c86fcf542136562de033",
+    "length": 132
+  },
+  "timestamp": "2026-12-08T18:52:56.114Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W14/T72"
+}

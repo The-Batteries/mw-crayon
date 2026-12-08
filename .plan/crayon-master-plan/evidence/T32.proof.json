@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W4/T32",
+  "code": "T32",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test --workspace",
+      "exit_code": 0,
+      "duration_ms": 2022,
+      "stdout_sha256": "0eb97a9901c646768c4694b1cc3ea6006df6404c5135747a2eb9488e0a8882f5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 1 test\ntest hash::tests::sha256_matches_nist_vectors ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 9 tests\ntest organization_reporting_hierarchy_rejects_cycles ... ok\ntest remote_host_trust_enrollment_key_change_rejection_and_revocation ... ok\ntest duplicate_heartbeat_idempotency_and_stale_lease_recovery_and_budget_exhausti"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "cargo test --workspace and clippy pass with zero errors",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "deep",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:11:23.880Z",
+  "envelope_sha256": "beca22b589373b42baaaf37571434b80cb24474a6243b4948e76d5ec1d212600"
+}

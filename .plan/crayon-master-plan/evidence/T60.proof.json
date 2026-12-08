@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W11/T60",
+  "code": "T60",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "bun run --cwd apps/web build",
+      "exit_code": 0,
+      "duration_ms": 1658,
+      "stdout_sha256": "9216cb98bdde5eaaefbde3b595859f95af39aac9b940333d572896f1dce053a1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\u001b[36mvite v6.4.6 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m✓\u001b[39m 61 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                 \u001b[39m\u001b[1m\u001b[2m  0.53 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  0.35 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[35massets/index-DJo_GOBx.css  \u001b[39m\u001b[1m\u001b[2m 44.97 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  7.82 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[36massets/in"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T60 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:07:45.603Z",
+  "envelope_sha256": "11f138a13900ae0f2d7b07ef6f1e59903c6e174ec778325e3513da5aa39e509f"
+}

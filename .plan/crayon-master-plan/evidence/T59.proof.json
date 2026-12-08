@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W11/T59",
+  "code": "T59",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo clippy --workspace --all-targets --offline",
+      "exit_code": 0,
+      "duration_ms": 701,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T59 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:13:36.106Z",
+  "envelope_sha256": "70aad7c513979d6c36e4ebf741d1983e0dd6be272b2f9e47d1a6f545530929c0"
+}

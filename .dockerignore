@@ -1,0 +1,11 @@
+.git/
+target/
+apps/web/node_modules/
+apps/web/dist/
+data/
+.env
+.env.*
+!.env.example
+**/*.log
+**/__pycache__/
+.plan/*/taskos.sqlite*

@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\crates\\crayon-orm\\tests\\orm_integration.rs",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "c137b8bf7a2b55682b919b85a953c72b808a651728fc85b591f49fc6751df8e5",
+    "length": 3924
+  },
+  "timestamp": "2026-12-08T17:20:06.456Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W5/T39"
+}

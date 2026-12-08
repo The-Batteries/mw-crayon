@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W5",
+  "title": "Blueprint Reconciliation, Cargo Hygiene and Design Packs",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W5/T37",
+      "code": "T37",
+      "kind": "task",
+      "title": "Reconcile BLUEPRINT section 38 checklist and audit report",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/BLUEPRINT.md",
+          ".brain/audit/blueprint_reconciliation.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W5.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"assert '- [x]' in open('.brain/BLUEPRINT.md',encoding='utf-8').read() and len(open('.brain/audit/blueprint_reconciliation.md',encoding='utf-8').read())>200\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "BLUEPRINT section 38 checkboxes and blueprint_reconciliation.md reflect verified workspace state"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T37",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T37.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W5/T38",
+      "code": "T38",
+      "kind": "task",
+      "title": "Clean unused Cargo dependencies and add ORM integration tests",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-orm/tests/orm_integration.rs",
+          "crates/crayon-orm/Cargo.toml",
+          "crates/crayon-work/Cargo.toml"
+        ],
+        "owner_globs": [
+          "crates/crayon-agent/Cargo.toml",
+          "crates/crayon-ai/Cargo.toml",
+          "crates/crayon-knowledge/Cargo.toml",
+          "crates/crayon-workflow/Cargo.toml",
+          "crates/crayon-cloud/Cargo.toml",
+          "crates/crayon-network/Cargo.toml",
+          "crates/crayon-business/Cargo.toml",
+          "crates/crayon-observability/Cargo.toml",
+          "apps/server/Cargo.toml",
+          "apps/cli/Cargo.toml",
+          "apps/worker/Cargo.toml"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W5.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-orm --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "Unused Cargo.toml dependencies removed and crayon-orm integration tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T38",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T38.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W5/T39",
+      "code": "T39",
+      "kind": "task",
+      "title": "Author Domain Design Packs index per BLUEPRINT section 41",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/design_packs/INDEX.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W5.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"assert all(k in open('.brain/design_packs/INDEX.md',encoding='utf-8').read() for k in ('U01-CORE','U12-OBSERVABILITY'))\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "All 12 universes have context, container, ownership, and capability tree in design_packs/INDEX.md"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T39",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T39.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W5/T56",
+      "code": "T56",
+      "kind": "task",
+      "title": "Remove semicolons from W5, W9, W10 verify commands",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".plan/crayon-master-plan/waves/W5.json",
+          ".plan/crayon-master-plan/waves/W9.json",
+          ".plan/crayon-master-plan/waves/W10.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W5.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/test_validator.py",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "W5, W9, W10 verify commands run cleanly without PowerShell semicolon splitting"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T56",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T56.proof.json"
+      }
+    }
+  ]
+}

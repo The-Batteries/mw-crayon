@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W7/T45",
+  "code": "T45",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-business --offline",
+      "exit_code": 0,
+      "duration_ms": 409,
+      "stdout_sha256": "7b00319ff91b585f5b052cc3072dc501bc9a99a9fda782181db2656edcf12212",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 4 tests\ntest ledger_rejects_non_positive_amount_and_tracks_entries ... ok\ntest crate_name_is_stable ... ok\ntest billing_ledger_webhook_hmac_and_outreach_suppression ... ok\ntest outreach_consent_is_normalized_and_reply_attribution_works ... ok\n\ntest result: ok. 4 passed; 0 faile"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "crayon-business modular implementation compiles and business_ops_tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:38:17.742Z",
+  "envelope_sha256": "27ab6352a5a8829d0ef926df1f02d679bb05c4b3c20d40ffc67b6ab021f7e5cc"
+}

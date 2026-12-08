@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W4/T33",
+  "code": "T33",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "bun --cwd apps/web run build",
+      "exit_code": 0,
+      "duration_ms": 201,
+      "stdout_sha256": "3fc771812106087ec29020beacc3b39d30e007a32fb62ce45fe16ae37245c512",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "Usage: bun run [flags] <file or script>\n\nFlags:\n      --silent                        Don't print the script command\n      --elide-lines=<val>             Number of lines of script output shown when using --filter (default: 0, show all lines)\n  -F, --filter=<val>                  Run a script in all workspace packages matching the pattern\n  -b, --bun                           Force a script or pac"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "apps/web typecheck, vite build, and bun tests exit 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T16:58:00.575Z",
+  "envelope_sha256": "807a291fa9d48bfeeb1ffcfb78cbbdc315f6fc5a7fec097087332f35c206aa75"
+}

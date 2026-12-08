@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W12/T62",
+  "code": "T62",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-server --offline",
+      "exit_code": 0,
+      "duration_ms": 1286,
+      "stdout_sha256": "fb4467bd2976f819ab61252c75abd77657526da57afdf2d3170615f4784ee8bd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 13 tests\ntest tests::test_healthz ... ok\ntest tests::test_ai_normalize ... ok\ntest tests::test_audit_chain_integrity ... ok\ntest tests::test_knowledge_search_route ... ok\ntest tests::test_tampered_expired_and_wrong_role_bearer_tokens_rejected ... ok\ntest tests::test_outreach_check_route ... ok\ntest tests::test_rbac_rejection_on_protected_post_without_role ... ok\ntest tests::test_universe_"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T62 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:32:34.056Z",
+  "envelope_sha256": "f857841f4daf72c5fa426e2a0107ece75286a3ed38429dda7afda3a04e88d89e"
+}

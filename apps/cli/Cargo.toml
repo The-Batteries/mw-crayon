@@ -1,0 +1,16 @@
+[package]
+name = "crayon-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+crayon-core.workspace = true
+crayon-orm.workspace = true
+crayon-business.workspace = true
+clap.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true

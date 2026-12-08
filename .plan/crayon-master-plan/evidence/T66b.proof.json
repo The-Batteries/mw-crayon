@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W13/T66b",
+  "code": "T66b",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo check -p crayon-cli --offline",
+      "exit_code": 0,
+      "duration_ms": 1961,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T66b verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:42:30.496Z",
+  "envelope_sha256": "51e075cc8f031f21b05f1d694f37bb494ca2fb94d7798493d47897025104232f"
+}

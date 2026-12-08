@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W2",
+  "title": "Master Task Batches A through F",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W2/T08",
+      "code": "T08",
+      "kind": "task",
+      "title": "Generate Batch A (M00-M04 foundations)",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/batches/batch_a.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W2.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/validate_master_task.py --batch .brain/batches/batch_a.json --allow-implementation",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "batch_a.json passes --batch validation with exit code 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T08",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T08.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W2/T09",
+      "code": "T09",
+      "kind": "task",
+      "title": "Generate Batch B (M05-M08 AI and agents)",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/batches/batch_b.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W2.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/validate_master_task.py --batch .brain/batches/batch_b.json --allow-implementation",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "batch_b.json passes --batch validation with exit code 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T09",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T09.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W2/T10",
+      "code": "T10",
+      "kind": "task",
+      "title": "Generate Batch C (M09-M12 work, knowledge, workflow, IDE)",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/batches/batch_c.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W2.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/validate_master_task.py --batch .brain/batches/batch_c.json --allow-implementation",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "batch_c.json passes --batch validation with exit code 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T10",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T10.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W2/T11",
+      "code": "T11",
+      "kind": "task",
+      "title": "Generate Batch D (M13-M15 cloud, ISP RADIUS, WireGuard)",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/batches/batch_d.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W2.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/validate_master_task.py --batch .brain/batches/batch_d.json --allow-implementation",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "batch_d.json passes --batch validation with exit code 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T11",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T11.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W2/T12",
+      "code": "T12",
+      "kind": "task",
+      "title": "Generate Batch E (M16-M18 business, media, outreach)",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/batches/batch_e.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W2.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/validate_master_task.py --batch .brain/batches/batch_e.json --allow-implementation",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "batch_e.json passes --batch validation with exit code 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T12",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T12.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W2/T13",
+      "code": "T13",
+      "kind": "task",
+      "title": "Generate Batch F (M19-M21 observability, addons, release)",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/batches/batch_f.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W2.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/validate_master_task.py --batch .brain/batches/batch_f.json --allow-implementation",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "batch_f.json passes --batch validation with exit code 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T13",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T13.proof.json"
+      }
+    }
+  ]
+}

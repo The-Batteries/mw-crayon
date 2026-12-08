@@ -1,0 +1,3987 @@
+{
+  "milestones": [],
+  "requirements": [
+    {
+      "id": "CRY-REQ-AUDIT-REPO-0001",
+      "title": "Implement AUDIT REPO capability in M00",
+      "universe_id": "U01-CORE",
+      "domain_id": "AUDIT",
+      "capability_id": "REPO",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AUDIT/REPO contract in .brain/audit/repository_audit.json as part of Repository, Toolchain and Reference Audit.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Audit workspace and toolchain baseline across U01-CORE.",
+      "scope_in": [
+        "AUDIT.REPO data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M00"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AUDIT-REPO-0001",
+          "statement": "AUDIT REPO exposes typed contracts in .brain/audit/repository_audit.json and passes automated verification.",
+          "verification_method": "inspection",
+          "test_refs": [
+            "TST-CRY-M00-AUDIT-REPO-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AUDIT-REPO-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AUDIT/REPO",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M00/AUDIT",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-001"
+      ],
+      "task_ids": [
+        "CRY-M00-AUDIT-REPO-0001"
+      ],
+      "milestone_id": "M00",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AUDIT-TOOLCHAIN-0001",
+      "title": "Implement AUDIT TOOLCHAIN capability in M00",
+      "universe_id": "U01-CORE",
+      "domain_id": "AUDIT",
+      "capability_id": "TOOLCHAIN",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AUDIT/TOOLCHAIN contract in .brain/audit/repository_audit.json as part of Repository, Toolchain and Reference Audit.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Audit workspace and toolchain baseline across U01-CORE.",
+      "scope_in": [
+        "AUDIT.TOOLCHAIN data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M00"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AUDIT-TOOLCHAIN-0001",
+          "statement": "AUDIT TOOLCHAIN exposes typed contracts in .brain/audit/repository_audit.json and passes automated verification.",
+          "verification_method": "inspection",
+          "test_refs": [
+            "TST-CRY-M00-AUDIT-TOOLCHAIN-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AUDIT-TOOLCHAIN-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AUDIT/TOOLCHAIN",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M00/AUDIT",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-001"
+      ],
+      "task_ids": [
+        "CRY-M00-AUDIT-TOOLCHAIN-0001"
+      ],
+      "milestone_id": "M00",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-AUDIT-REFS-0001",
+      "title": "Implement AUDIT REFS capability in M00",
+      "universe_id": "U01-CORE",
+      "domain_id": "AUDIT",
+      "capability_id": "REFS",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic AUDIT/REFS contract in .brain/audit/repository_audit.json as part of Repository, Toolchain and Reference Audit.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Audit workspace and toolchain baseline across U01-CORE.",
+      "scope_in": [
+        "AUDIT.REFS data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M00"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-AUDIT-REFS-0001",
+          "statement": "AUDIT REFS exposes typed contracts in .brain/audit/repository_audit.json and passes automated verification.",
+          "verification_method": "inspection",
+          "test_refs": [
+            "TST-CRY-M00-AUDIT-REFS-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-AUDIT-REFS-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 AUDIT/REFS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M00/AUDIT",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-001"
+      ],
+      "task_ids": [
+        "CRY-M00-AUDIT-REFS-0001"
+      ],
+      "milestone_id": "M00",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ARCH-BOUNDARY-0001",
+      "title": "Implement ARCH BOUNDARY capability in M01",
+      "universe_id": "U01-CORE",
+      "domain_id": "ARCH",
+      "capability_id": "BOUNDARY",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ARCH/BOUNDARY contract in .brain/BLUEPRINT.md as part of Product Scope, Domain Boundaries and System Architecture.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Define domain boundaries and workspace layout across U01-CORE.",
+      "scope_in": [
+        "ARCH.BOUNDARY data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M01"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ARCH-BOUNDARY-0001",
+          "statement": "ARCH BOUNDARY exposes typed contracts in .brain/BLUEPRINT.md and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M01-ARCH-BOUNDARY-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ARCH-BOUNDARY-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ARCH/BOUNDARY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M01/ARCH",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-002",
+        "ADR-004",
+        "ADR-005",
+        "ADR-008",
+        "ADR-009"
+      ],
+      "task_ids": [
+        "CRY-M01-ARCH-BOUNDARY-0001"
+      ],
+      "milestone_id": "M01",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ARCH-TOPOLOGY-0001",
+      "title": "Implement ARCH TOPOLOGY capability in M01",
+      "universe_id": "U01-CORE",
+      "domain_id": "ARCH",
+      "capability_id": "TOPOLOGY",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ARCH/TOPOLOGY contract in .brain/BLUEPRINT.md as part of Product Scope, Domain Boundaries and System Architecture.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Define domain boundaries and workspace layout across U01-CORE.",
+      "scope_in": [
+        "ARCH.TOPOLOGY data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M01"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ARCH-TOPOLOGY-0001",
+          "statement": "ARCH TOPOLOGY exposes typed contracts in .brain/BLUEPRINT.md and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M01-ARCH-TOPOLOGY-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ARCH-TOPOLOGY-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ARCH/TOPOLOGY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M01/ARCH",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-002",
+        "ADR-004",
+        "ADR-005",
+        "ADR-008",
+        "ADR-009"
+      ],
+      "task_ids": [
+        "CRY-M01-ARCH-TOPOLOGY-0001"
+      ],
+      "milestone_id": "M01",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ARCH-CONTRACTS-0001",
+      "title": "Implement ARCH CONTRACTS capability in M01",
+      "universe_id": "U01-CORE",
+      "domain_id": "ARCH",
+      "capability_id": "CONTRACTS",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ARCH/CONTRACTS contract in .brain/BLUEPRINT.md as part of Product Scope, Domain Boundaries and System Architecture.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Define domain boundaries and workspace layout across U01-CORE.",
+      "scope_in": [
+        "ARCH.CONTRACTS data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M01"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ARCH-CONTRACTS-0001",
+          "statement": "ARCH CONTRACTS exposes typed contracts in .brain/BLUEPRINT.md and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M01-ARCH-CONTRACTS-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ARCH-CONTRACTS-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ARCH/CONTRACTS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M01/ARCH",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-002",
+        "ADR-004",
+        "ADR-005",
+        "ADR-008",
+        "ADR-009"
+      ],
+      "task_ids": [
+        "CRY-M01-ARCH-CONTRACTS-0001"
+      ],
+      "milestone_id": "M01",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-CORE-IDENTITY-0001",
+      "title": "Implement CORE IDENTITY capability in M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "IDENTITY",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic CORE/IDENTITY contract in crates/crayon-core/src/lib.rs as part of Core Kernel, Identity, Organization and Authorization.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Identity, RBAC/ABAC, sessions, AES-GCM secret vault, and append-only audit across U01-CORE.",
+      "scope_in": [
+        "CORE.IDENTITY data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M02"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-CORE-IDENTITY-0001",
+          "statement": "CORE IDENTITY exposes typed contracts in crates/crayon-core/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-IDENTITY-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-CORE-IDENTITY-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 CORE/IDENTITY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02/CORE",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-012"
+      ],
+      "task_ids": [
+        "CRY-M02-CORE-IDENTITY-0001"
+      ],
+      "milestone_id": "M02",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-CORE-AUTHZ-0001",
+      "title": "Implement CORE AUTHZ capability in M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "AUTHZ",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic CORE/AUTHZ contract in crates/crayon-core/src/lib.rs as part of Core Kernel, Identity, Organization and Authorization.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Identity, RBAC/ABAC, sessions, AES-GCM secret vault, and append-only audit across U01-CORE.",
+      "scope_in": [
+        "CORE.AUTHZ data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M02"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-CORE-AUTHZ-0001",
+          "statement": "CORE AUTHZ exposes typed contracts in crates/crayon-core/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-AUTHZ-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-CORE-AUTHZ-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 CORE/AUTHZ",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02/CORE",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-012"
+      ],
+      "task_ids": [
+        "CRY-M02-CORE-AUTHZ-0001"
+      ],
+      "milestone_id": "M02",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-CORE-SESSION-0001",
+      "title": "Implement CORE SESSION capability in M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "SESSION",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic CORE/SESSION contract in crates/crayon-core/src/lib.rs as part of Core Kernel, Identity, Organization and Authorization.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Identity, RBAC/ABAC, sessions, AES-GCM secret vault, and append-only audit across U01-CORE.",
+      "scope_in": [
+        "CORE.SESSION data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M02"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-CORE-SESSION-0001",
+          "statement": "CORE SESSION exposes typed contracts in crates/crayon-core/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-SESSION-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-CORE-SESSION-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 CORE/SESSION",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02/CORE",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-012"
+      ],
+      "task_ids": [
+        "CRY-M02-CORE-SESSION-0001"
+      ],
+      "milestone_id": "M02",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-CORE-SECRET-0001",
+      "title": "Implement CORE SECRET capability in M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "SECRET",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic CORE/SECRET contract in crates/crayon-core/src/lib.rs as part of Core Kernel, Identity, Organization and Authorization.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Identity, RBAC/ABAC, sessions, AES-GCM secret vault, and append-only audit across U01-CORE.",
+      "scope_in": [
+        "CORE.SECRET data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M02"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-CORE-SECRET-0001",
+          "statement": "CORE SECRET exposes typed contracts in crates/crayon-core/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-SECRET-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-CORE-SECRET-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 CORE/SECRET",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02/CORE",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-012"
+      ],
+      "task_ids": [
+        "CRY-M02-CORE-SECRET-0001"
+      ],
+      "milestone_id": "M02",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-CORE-AUDIT-0001",
+      "title": "Implement CORE AUDIT capability in M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "AUDIT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic CORE/AUDIT contract in crates/crayon-core/src/lib.rs as part of Core Kernel, Identity, Organization and Authorization.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Identity, RBAC/ABAC, sessions, AES-GCM secret vault, and append-only audit across U01-CORE.",
+      "scope_in": [
+        "CORE.AUDIT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M02"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-CORE-AUDIT-0001",
+          "statement": "CORE AUDIT exposes typed contracts in crates/crayon-core/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-AUDIT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-CORE-AUDIT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 CORE/AUDIT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02/CORE",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-012"
+      ],
+      "task_ids": [
+        "CRY-M02-CORE-AUDIT-0001"
+      ],
+      "milestone_id": "M02",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ORM-REGISTRY-0001",
+      "title": "Implement ORM REGISTRY capability in M03",
+      "universe_id": "U01-CORE",
+      "domain_id": "ORM",
+      "capability_id": "REGISTRY",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ORM/REGISTRY contract in crates/crayon-orm/src/lib.rs as part of ORM, Model Registry and Add-on Kernel.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Dynamic model registry, field validation, and add-on kernel across U01-CORE.",
+      "scope_in": [
+        "ORM.REGISTRY data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M03"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ORM-REGISTRY-0001",
+          "statement": "ORM REGISTRY exposes typed contracts in crates/crayon-orm/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M03-ORM-REGISTRY-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ORM-REGISTRY-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ORM/REGISTRY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M03/ORM",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-003",
+        "ADR-006"
+      ],
+      "task_ids": [
+        "CRY-M03-ORM-REGISTRY-0001"
+      ],
+      "milestone_id": "M03",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ORM-FIELD-0001",
+      "title": "Implement ORM FIELD capability in M03",
+      "universe_id": "U01-CORE",
+      "domain_id": "ORM",
+      "capability_id": "FIELD",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ORM/FIELD contract in crates/crayon-orm/src/lib.rs as part of ORM, Model Registry and Add-on Kernel.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Dynamic model registry, field validation, and add-on kernel across U01-CORE.",
+      "scope_in": [
+        "ORM.FIELD data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M03"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ORM-FIELD-0001",
+          "statement": "ORM FIELD exposes typed contracts in crates/crayon-orm/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M03-ORM-FIELD-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ORM-FIELD-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ORM/FIELD",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M03/ORM",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-003",
+        "ADR-006"
+      ],
+      "task_ids": [
+        "CRY-M03-ORM-FIELD-0001"
+      ],
+      "milestone_id": "M03",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ORM-ADDON-0001",
+      "title": "Implement ORM ADDON capability in M03",
+      "universe_id": "U01-CORE",
+      "domain_id": "ORM",
+      "capability_id": "ADDON",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ORM/ADDON contract in crates/crayon-orm/src/lib.rs as part of ORM, Model Registry and Add-on Kernel.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Dynamic model registry, field validation, and add-on kernel across U01-CORE.",
+      "scope_in": [
+        "ORM.ADDON data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M03"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ORM-ADDON-0001",
+          "statement": "ORM ADDON exposes typed contracts in crates/crayon-orm/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M03-ORM-ADDON-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ORM-ADDON-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ORM/ADDON",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M03/ORM",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-003",
+        "ADR-006"
+      ],
+      "task_ids": [
+        "CRY-M03-ORM-ADDON-0001"
+      ],
+      "milestone_id": "M03",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ORM-LIFECYCLE-0001",
+      "title": "Implement ORM LIFECYCLE capability in M03",
+      "universe_id": "U01-CORE",
+      "domain_id": "ORM",
+      "capability_id": "LIFECYCLE",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ORM/LIFECYCLE contract in crates/crayon-orm/src/lib.rs as part of ORM, Model Registry and Add-on Kernel.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Dynamic model registry, field validation, and add-on kernel across U01-CORE.",
+      "scope_in": [
+        "ORM.LIFECYCLE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M03"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ORM-LIFECYCLE-0001",
+          "statement": "ORM LIFECYCLE exposes typed contracts in crates/crayon-orm/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M03-ORM-LIFECYCLE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ORM-LIFECYCLE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ORM/LIFECYCLE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M03/ORM",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-003",
+        "ADR-006"
+      ],
+      "task_ids": [
+        "CRY-M03-ORM-LIFECYCLE-0001"
+      ],
+      "milestone_id": "M03",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-DESKTOP-SHELL-0001",
+      "title": "Implement DESKTOP SHELL capability in M04",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "DESKTOP",
+      "capability_id": "SHELL",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic DESKTOP/SHELL contract in apps/web/src/App.tsx as part of Unified Shell, Web UI (shadcn/ui) and Desktop Host.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold React + Vite + Tailwind + shadcn/ui dashboard and desktop host shell across U04-DEVELOPER.",
+      "scope_in": [
+        "DESKTOP.SHELL data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M04"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-DESKTOP-SHELL-0001",
+          "statement": "DESKTOP SHELL exposes typed contracts in apps/web/src/App.tsx and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M04-DESKTOP-SHELL-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-DESKTOP-SHELL-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 DESKTOP/SHELL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M04/DESKTOP",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-007"
+      ],
+      "task_ids": [
+        "CRY-M04-DESKTOP-SHELL-0001"
+      ],
+      "milestone_id": "M04",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-DESKTOP-WEBUI-0001",
+      "title": "Implement DESKTOP WEBUI capability in M04",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "DESKTOP",
+      "capability_id": "WEBUI",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic DESKTOP/WEBUI contract in apps/web/src/App.tsx as part of Unified Shell, Web UI (shadcn/ui) and Desktop Host.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold React + Vite + Tailwind + shadcn/ui dashboard and desktop host shell across U04-DEVELOPER.",
+      "scope_in": [
+        "DESKTOP.WEBUI data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M04"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-DESKTOP-WEBUI-0001",
+          "statement": "DESKTOP WEBUI exposes typed contracts in apps/web/src/App.tsx and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M04-DESKTOP-WEBUI-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-DESKTOP-WEBUI-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 DESKTOP/WEBUI",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M04/DESKTOP",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-007"
+      ],
+      "task_ids": [
+        "CRY-M04-DESKTOP-WEBUI-0001"
+      ],
+      "milestone_id": "M04",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-DESKTOP-POC-0001",
+      "title": "Implement DESKTOP POC capability in M04",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "DESKTOP",
+      "capability_id": "POC",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic DESKTOP/POC contract in apps/web/src/App.tsx as part of Unified Shell, Web UI (shadcn/ui) and Desktop Host.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold React + Vite + Tailwind + shadcn/ui dashboard and desktop host shell across U04-DEVELOPER.",
+      "scope_in": [
+        "DESKTOP.POC data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M04"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-DESKTOP-POC-0001",
+          "statement": "DESKTOP POC exposes typed contracts in apps/web/src/App.tsx and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M04-DESKTOP-POC-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-DESKTOP-POC-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 DESKTOP/POC",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M04/DESKTOP",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-007"
+      ],
+      "task_ids": [
+        "CRY-M04-DESKTOP-POC-0001"
+      ],
+      "milestone_id": "M04",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-DESKTOP-NAV-0001",
+      "title": "Implement DESKTOP NAV capability in M04",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "DESKTOP",
+      "capability_id": "NAV",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic DESKTOP/NAV contract in apps/web/src/App.tsx as part of Unified Shell, Web UI (shadcn/ui) and Desktop Host.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold React + Vite + Tailwind + shadcn/ui dashboard and desktop host shell across U04-DEVELOPER.",
+      "scope_in": [
+        "DESKTOP.NAV data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M04"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-DESKTOP-NAV-0001",
+          "statement": "DESKTOP NAV exposes typed contracts in apps/web/src/App.tsx and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M04-DESKTOP-NAV-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-DESKTOP-NAV-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 DESKTOP/NAV",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M04/DESKTOP",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-007"
+      ],
+      "task_ids": [
+        "CRY-M04-DESKTOP-NAV-0001"
+      ],
+      "milestone_id": "M04",
+      "not_applicable_reason": null
+    }
+  ],
+  "epics": [
+    {
+      "id": "CRY-EPIC-AUDIT-0001",
+      "milestone_id": "M00",
+      "domain_id": "AUDIT",
+      "title": "AUDIT Domain Execution (M00)",
+      "outcome": "Deliver all 3 verified capabilities for AUDIT under Repository, Toolchain and Reference Audit.",
+      "requirement_ids": [
+        "CRY-REQ-AUDIT-REPO-0001",
+        "CRY-REQ-AUDIT-TOOLCHAIN-0001",
+        "CRY-REQ-AUDIT-REFS-0001"
+      ],
+      "task_ids": [
+        "CRY-M00-AUDIT-REPO-0001",
+        "CRY-M00-AUDIT-TOOLCHAIN-0001",
+        "CRY-M00-AUDIT-REFS-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-AUDIT-0001",
+          "statement": "All requirements in AUDIT compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M00-AUDIT-REPO-0001",
+            "TST-CRY-M00-AUDIT-TOOLCHAIN-0001",
+            "TST-CRY-M00-AUDIT-REFS-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-ARCH-0001",
+      "milestone_id": "M01",
+      "domain_id": "ARCH",
+      "title": "ARCH Domain Execution (M01)",
+      "outcome": "Deliver all 3 verified capabilities for ARCH under Product Scope, Domain Boundaries and System Architecture.",
+      "requirement_ids": [
+        "CRY-REQ-ARCH-BOUNDARY-0001",
+        "CRY-REQ-ARCH-TOPOLOGY-0001",
+        "CRY-REQ-ARCH-CONTRACTS-0001"
+      ],
+      "task_ids": [
+        "CRY-M01-ARCH-BOUNDARY-0001",
+        "CRY-M01-ARCH-TOPOLOGY-0001",
+        "CRY-M01-ARCH-CONTRACTS-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-ARCH-0001",
+          "statement": "All requirements in ARCH compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M01-ARCH-BOUNDARY-0001",
+            "TST-CRY-M01-ARCH-TOPOLOGY-0001",
+            "TST-CRY-M01-ARCH-CONTRACTS-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-CORE-0001",
+      "milestone_id": "M02",
+      "domain_id": "CORE",
+      "title": "CORE Domain Execution (M02)",
+      "outcome": "Deliver all 5 verified capabilities for CORE under Core Kernel, Identity, Organization and Authorization.",
+      "requirement_ids": [
+        "CRY-REQ-CORE-IDENTITY-0001",
+        "CRY-REQ-CORE-AUTHZ-0001",
+        "CRY-REQ-CORE-SESSION-0001",
+        "CRY-REQ-CORE-SECRET-0001",
+        "CRY-REQ-CORE-AUDIT-0001"
+      ],
+      "task_ids": [
+        "CRY-M02-CORE-IDENTITY-0001",
+        "CRY-M02-CORE-AUTHZ-0001",
+        "CRY-M02-CORE-SESSION-0001",
+        "CRY-M02-CORE-SECRET-0001",
+        "CRY-M02-CORE-AUDIT-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-CORE-0001",
+          "statement": "All requirements in CORE compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-IDENTITY-0001",
+            "TST-CRY-M02-CORE-AUTHZ-0001",
+            "TST-CRY-M02-CORE-SESSION-0001",
+            "TST-CRY-M02-CORE-SECRET-0001",
+            "TST-CRY-M02-CORE-AUDIT-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-ORM-0001",
+      "milestone_id": "M03",
+      "domain_id": "ORM",
+      "title": "ORM Domain Execution (M03)",
+      "outcome": "Deliver all 4 verified capabilities for ORM under ORM, Model Registry and Add-on Kernel.",
+      "requirement_ids": [
+        "CRY-REQ-ORM-REGISTRY-0001",
+        "CRY-REQ-ORM-FIELD-0001",
+        "CRY-REQ-ORM-ADDON-0001",
+        "CRY-REQ-ORM-LIFECYCLE-0001"
+      ],
+      "task_ids": [
+        "CRY-M03-ORM-REGISTRY-0001",
+        "CRY-M03-ORM-FIELD-0001",
+        "CRY-M03-ORM-ADDON-0001",
+        "CRY-M03-ORM-LIFECYCLE-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-ORM-0001",
+          "statement": "All requirements in ORM compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M03-ORM-REGISTRY-0001",
+            "TST-CRY-M03-ORM-FIELD-0001",
+            "TST-CRY-M03-ORM-ADDON-0001",
+            "TST-CRY-M03-ORM-LIFECYCLE-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-DESKTOP-0001",
+      "milestone_id": "M04",
+      "domain_id": "DESKTOP",
+      "title": "DESKTOP Domain Execution (M04)",
+      "outcome": "Deliver all 4 verified capabilities for DESKTOP under Unified Shell, Web UI (shadcn/ui) and Desktop Host.",
+      "requirement_ids": [
+        "CRY-REQ-DESKTOP-SHELL-0001",
+        "CRY-REQ-DESKTOP-WEBUI-0001",
+        "CRY-REQ-DESKTOP-POC-0001",
+        "CRY-REQ-DESKTOP-NAV-0001"
+      ],
+      "task_ids": [
+        "CRY-M04-DESKTOP-SHELL-0001",
+        "CRY-M04-DESKTOP-WEBUI-0001",
+        "CRY-M04-DESKTOP-POC-0001",
+        "CRY-M04-DESKTOP-NAV-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-DESKTOP-0001",
+          "statement": "All requirements in DESKTOP compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M04-DESKTOP-SHELL-0001",
+            "TST-CRY-M04-DESKTOP-WEBUI-0001",
+            "TST-CRY-M04-DESKTOP-POC-0001",
+            "TST-CRY-M04-DESKTOP-NAV-0001"
+          ]
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "CRY-M00-AUDIT-REPO-0001",
+      "title": "Build and verify AUDIT REPO module",
+      "type": "audit",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M00",
+      "universe_id": "U01-CORE",
+      "domain_id": "AUDIT",
+      "capability_id": "REPO",
+      "requirement_ids": [
+        "CRY-REQ-AUDIT-REPO-0001"
+      ],
+      "epic_id": "CRY-EPIC-AUDIT-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [],
+      "blocks": [],
+      "summary": "Implement AUDIT capability REPO inside .brain/audit/repository_audit.json (Repository, Toolchain and Reference Audit).",
+      "problem_statement": "Workspace lacks verified end-to-end AUDIT/REPO behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M00-AUDIT-REPO-0001: Catalog workspace crates, manifests, and byte sizes cleanly inside repository_audit artifacts.",
+      "scope": {
+        "in": [
+          "AUDIT.REPO API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "M00 audit complete"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to .brain/audit/repository_audit.json and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M00-AUDIT-REPO-0001",
+          "statement": "Module AUDIT/REPO compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M00-AUDIT-REPO-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AUDIT REPO types and handlers",
+        "Add deterministic unit tests for REPO",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify AUDIT REPO compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M00-AUDIT-REPO-0001",
+            "kind": "unit",
+            "name": "test_audit_repo",
+            "status": "existing_verified",
+            "expected_result": "AUDIT REPO contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AUDIT-REPO-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in .brain/audit/repository_audit.json"
+        ]
+      },
+      "expected_artifacts": [
+        ".brain/audit/repository_audit.json"
+      ],
+      "target_paths": [
+        {
+          "path": ".brain/audit/repository_audit.json",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AUDIT REPO module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AUDIT/REPO capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AUDIT/REPO without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `audit.repo` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AUDIT/REPO feature changes in .brain/audit/repository_audit.json cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M00-AUDIT-REPO-0001",
+          "kind": "adr",
+          "label": "Context for AUDIT/REPO",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M00",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M00-AUDIT-REPO-0001",
+          "kind": "source_file",
+          "label": "Target path .brain/audit/repository_audit.json",
+          "uri": ".brain/audit/repository_audit.json",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-audit",
+      "labels": [
+        "a",
+        "m00",
+        "audit"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M00-AUDIT-TOOLCHAIN-0001",
+      "title": "Build and verify AUDIT TOOLCHAIN module",
+      "type": "audit",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M00",
+      "universe_id": "U01-CORE",
+      "domain_id": "AUDIT",
+      "capability_id": "TOOLCHAIN",
+      "requirement_ids": [
+        "CRY-REQ-AUDIT-TOOLCHAIN-0001"
+      ],
+      "epic_id": "CRY-EPIC-AUDIT-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M00-AUDIT-REPO-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AUDIT capability TOOLCHAIN inside .brain/audit/repository_audit.json (Repository, Toolchain and Reference Audit).",
+      "problem_statement": "Workspace lacks verified end-to-end AUDIT/TOOLCHAIN behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M00-AUDIT-TOOLCHAIN-0001: Verify rustc, cargo, bun, python, and docker versions cleanly against toolchain baseline.",
+      "scope": {
+        "in": [
+          "AUDIT.TOOLCHAIN API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "M00 audit complete"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to .brain/audit/repository_audit.json and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M00-AUDIT-TOOLCHAIN-0001",
+          "statement": "Module AUDIT/TOOLCHAIN compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M00-AUDIT-TOOLCHAIN-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AUDIT TOOLCHAIN types and handlers",
+        "Add deterministic unit tests for TOOLCHAIN",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify AUDIT TOOLCHAIN compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M00-AUDIT-TOOLCHAIN-0001",
+            "kind": "unit",
+            "name": "test_audit_toolchain",
+            "status": "existing_verified",
+            "expected_result": "AUDIT TOOLCHAIN contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AUDIT-TOOLCHAIN-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in .brain/audit/repository_audit.json"
+        ]
+      },
+      "expected_artifacts": [
+        ".brain/audit/repository_audit.json"
+      ],
+      "target_paths": [
+        {
+          "path": ".brain/audit/repository_audit.json",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AUDIT TOOLCHAIN module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AUDIT/TOOLCHAIN capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AUDIT/TOOLCHAIN without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `audit.toolchain` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AUDIT/TOOLCHAIN feature changes in .brain/audit/repository_audit.json cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M00-AUDIT-TOOLCHAIN-0001",
+          "kind": "adr",
+          "label": "Context for AUDIT/TOOLCHAIN",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M00",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M00-AUDIT-TOOLCHAIN-0001",
+          "kind": "source_file",
+          "label": "Target path .brain/audit/repository_audit.json",
+          "uri": ".brain/audit/repository_audit.json",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-audit",
+      "labels": [
+        "a",
+        "m00",
+        "audit"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M00-AUDIT-REFS-0001",
+      "title": "Build and verify AUDIT REFS module",
+      "type": "audit",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M00",
+      "universe_id": "U01-CORE",
+      "domain_id": "AUDIT",
+      "capability_id": "REFS",
+      "requirement_ids": [
+        "CRY-REQ-AUDIT-REFS-0001"
+      ],
+      "epic_id": "CRY-EPIC-AUDIT-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M00-AUDIT-TOOLCHAIN-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement AUDIT capability REFS inside .brain/audit/repository_audit.json (Repository, Toolchain and Reference Audit).",
+      "problem_statement": "Workspace lacks verified end-to-end AUDIT/REFS behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M00-AUDIT-REFS-0001: Classify twenty upstream projects and eight RFC documents into reference_ledger provenance.",
+      "scope": {
+        "in": [
+          "AUDIT.REFS API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "M00 audit complete"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to .brain/audit/repository_audit.json and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M00-AUDIT-REFS-0001",
+          "statement": "Module AUDIT/REFS compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M00-AUDIT-REFS-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement AUDIT REFS types and handlers",
+        "Add deterministic unit tests for REFS",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify AUDIT REFS compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M00-AUDIT-REFS-0001",
+            "kind": "unit",
+            "name": "test_audit_refs",
+            "status": "existing_verified",
+            "expected_result": "AUDIT REFS contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-AUDIT-REFS-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in .brain/audit/repository_audit.json"
+        ]
+      },
+      "expected_artifacts": [
+        ".brain/audit/repository_audit.json"
+      ],
+      "target_paths": [
+        {
+          "path": ".brain/audit/repository_audit.json",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary AUDIT REFS module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce AUDIT/REFS capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in AUDIT/REFS without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `audit.refs` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert AUDIT/REFS feature changes in .brain/audit/repository_audit.json cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M00-AUDIT-REFS-0001",
+          "kind": "adr",
+          "label": "Context for AUDIT/REFS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M00",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M00-AUDIT-REFS-0001",
+          "kind": "source_file",
+          "label": "Target path .brain/audit/repository_audit.json",
+          "uri": ".brain/audit/repository_audit.json",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-audit",
+      "labels": [
+        "a",
+        "m00",
+        "audit"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M01-ARCH-BOUNDARY-0001",
+      "title": "Build and verify ARCH BOUNDARY module",
+      "type": "architecture",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M01",
+      "universe_id": "U01-CORE",
+      "domain_id": "ARCH",
+      "capability_id": "BOUNDARY",
+      "requirement_ids": [
+        "CRY-REQ-ARCH-BOUNDARY-0001"
+      ],
+      "epic_id": "CRY-EPIC-ARCH-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M00-AUDIT-REPO-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ARCH capability BOUNDARY inside .brain/BLUEPRINT.md (Product Scope, Domain Boundaries and System Architecture).",
+      "problem_statement": "Workspace lacks verified end-to-end ARCH/BOUNDARY behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M01-ARCH-BOUNDARY-0001: Freeze crate import edges so core kernel avoids upstream domain cycles.",
+      "scope": {
+        "in": [
+          "ARCH.BOUNDARY API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M00 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to .brain/BLUEPRINT.md and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M01-ARCH-BOUNDARY-0001",
+          "statement": "Module ARCH/BOUNDARY compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M01-ARCH-BOUNDARY-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ARCH BOUNDARY types and handlers",
+        "Add deterministic unit tests for BOUNDARY",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify ARCH BOUNDARY compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M01-ARCH-BOUNDARY-0001",
+            "kind": "unit",
+            "name": "test_arch_boundary",
+            "status": "existing_verified",
+            "expected_result": "ARCH BOUNDARY contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ARCH-BOUNDARY-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in .brain/BLUEPRINT.md"
+        ]
+      },
+      "expected_artifacts": [
+        ".brain/BLUEPRINT.md"
+      ],
+      "target_paths": [
+        {
+          "path": ".brain/BLUEPRINT.md",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ARCH BOUNDARY module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ARCH/BOUNDARY capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ARCH/BOUNDARY without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `arch.boundary` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ARCH/BOUNDARY feature changes in .brain/BLUEPRINT.md cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M01-ARCH-BOUNDARY-0001",
+          "kind": "adr",
+          "label": "Context for ARCH/BOUNDARY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M01",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M01-ARCH-BOUNDARY-0001",
+          "kind": "source_file",
+          "label": "Target path .brain/BLUEPRINT.md",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-arch",
+      "labels": [
+        "a",
+        "m01",
+        "arch"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M01-ARCH-TOPOLOGY-0001",
+      "title": "Build and verify ARCH TOPOLOGY module",
+      "type": "architecture",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M01",
+      "universe_id": "U01-CORE",
+      "domain_id": "ARCH",
+      "capability_id": "TOPOLOGY",
+      "requirement_ids": [
+        "CRY-REQ-ARCH-TOPOLOGY-0001"
+      ],
+      "epic_id": "CRY-EPIC-ARCH-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M01-ARCH-BOUNDARY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ARCH capability TOPOLOGY inside .brain/BLUEPRINT.md (Product Scope, Domain Boundaries and System Architecture).",
+      "problem_statement": "Workspace lacks verified end-to-end ARCH/TOPOLOGY behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M01-ARCH-TOPOLOGY-0001: Specify single-process Axum server plus local worker and host-agent runtime topology.",
+      "scope": {
+        "in": [
+          "ARCH.TOPOLOGY API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M00 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to .brain/BLUEPRINT.md and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M01-ARCH-TOPOLOGY-0001",
+          "statement": "Module ARCH/TOPOLOGY compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M01-ARCH-TOPOLOGY-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ARCH TOPOLOGY types and handlers",
+        "Add deterministic unit tests for TOPOLOGY",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify ARCH TOPOLOGY compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M01-ARCH-TOPOLOGY-0001",
+            "kind": "unit",
+            "name": "test_arch_topology",
+            "status": "existing_verified",
+            "expected_result": "ARCH TOPOLOGY contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ARCH-TOPOLOGY-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in .brain/BLUEPRINT.md"
+        ]
+      },
+      "expected_artifacts": [
+        ".brain/BLUEPRINT.md"
+      ],
+      "target_paths": [
+        {
+          "path": ".brain/BLUEPRINT.md",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ARCH TOPOLOGY module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ARCH/TOPOLOGY capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ARCH/TOPOLOGY without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `arch.topology` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ARCH/TOPOLOGY feature changes in .brain/BLUEPRINT.md cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M01-ARCH-TOPOLOGY-0001",
+          "kind": "adr",
+          "label": "Context for ARCH/TOPOLOGY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M01",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M01-ARCH-TOPOLOGY-0001",
+          "kind": "source_file",
+          "label": "Target path .brain/BLUEPRINT.md",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-arch",
+      "labels": [
+        "a",
+        "m01",
+        "arch"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M01-ARCH-CONTRACTS-0001",
+      "title": "Build and verify ARCH CONTRACTS module",
+      "type": "architecture",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M01",
+      "universe_id": "U01-CORE",
+      "domain_id": "ARCH",
+      "capability_id": "CONTRACTS",
+      "requirement_ids": [
+        "CRY-REQ-ARCH-CONTRACTS-0001"
+      ],
+      "epic_id": "CRY-EPIC-ARCH-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M01-ARCH-TOPOLOGY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ARCH capability CONTRACTS inside .brain/BLUEPRINT.md (Product Scope, Domain Boundaries and System Architecture).",
+      "problem_statement": "Workspace lacks verified end-to-end ARCH/CONTRACTS behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M01-ARCH-CONTRACTS-0001: Pin typed Result error enums and serialization boundary schemas across modules.",
+      "scope": {
+        "in": [
+          "ARCH.CONTRACTS API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M00 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to .brain/BLUEPRINT.md and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M01-ARCH-CONTRACTS-0001",
+          "statement": "Module ARCH/CONTRACTS compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M01-ARCH-CONTRACTS-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ARCH CONTRACTS types and handlers",
+        "Add deterministic unit tests for CONTRACTS",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify ARCH CONTRACTS compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M01-ARCH-CONTRACTS-0001",
+            "kind": "unit",
+            "name": "test_arch_contracts",
+            "status": "existing_verified",
+            "expected_result": "ARCH CONTRACTS contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ARCH-CONTRACTS-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in .brain/BLUEPRINT.md"
+        ]
+      },
+      "expected_artifacts": [
+        ".brain/BLUEPRINT.md"
+      ],
+      "target_paths": [
+        {
+          "path": ".brain/BLUEPRINT.md",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ARCH CONTRACTS module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ARCH/CONTRACTS capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ARCH/CONTRACTS without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `arch.contracts` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ARCH/CONTRACTS feature changes in .brain/BLUEPRINT.md cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M01-ARCH-CONTRACTS-0001",
+          "kind": "adr",
+          "label": "Context for ARCH/CONTRACTS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M01",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M01-ARCH-CONTRACTS-0001",
+          "kind": "source_file",
+          "label": "Target path .brain/BLUEPRINT.md",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-arch",
+      "labels": [
+        "a",
+        "m01",
+        "arch"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M02-CORE-IDENTITY-0001",
+      "title": "Build and verify CORE IDENTITY module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "IDENTITY",
+      "requirement_ids": [
+        "CRY-REQ-CORE-IDENTITY-0001"
+      ],
+      "epic_id": "CRY-EPIC-CORE-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M01-ARCH-BOUNDARY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement CORE capability IDENTITY inside crates/crayon-core/src/lib.rs (Core Kernel, Identity, Organization and Authorization).",
+      "problem_statement": "Workspace lacks verified end-to-end CORE/IDENTITY behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M02-CORE-IDENTITY-0001: Register users, tenants, API keys, and Argon2/bcrypt password verifiers in core.",
+      "scope": {
+        "in": [
+          "CORE.IDENTITY API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M01 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-core/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M02-CORE-IDENTITY-0001",
+          "statement": "Module CORE/IDENTITY compiles with zero errors and passes cargo test -p crayon-core.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-IDENTITY-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement CORE IDENTITY types and handlers",
+        "Add deterministic unit tests for IDENTITY",
+        "Run `cargo test -p crayon-core`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-core",
+            "status": "verified",
+            "purpose": "Verify CORE IDENTITY compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M02-CORE-IDENTITY-0001",
+            "kind": "unit",
+            "name": "test_core_identity",
+            "status": "existing_verified",
+            "expected_result": "CORE IDENTITY contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-CORE-IDENTITY-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-core/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-core/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-core/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary CORE IDENTITY module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce CORE/IDENTITY capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in CORE/IDENTITY without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `core.identity` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert CORE/IDENTITY feature changes in crates/crayon-core/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M02-CORE-IDENTITY-0001",
+          "kind": "adr",
+          "label": "Context for CORE/IDENTITY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M02-CORE-IDENTITY-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-core/src/lib.rs",
+          "uri": "crates/crayon-core/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-core",
+      "labels": [
+        "a",
+        "m02",
+        "core"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M02-CORE-AUTHZ-0001",
+      "title": "Build and verify CORE AUTHZ module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "AUTHZ",
+      "requirement_ids": [
+        "CRY-REQ-CORE-AUTHZ-0001"
+      ],
+      "epic_id": "CRY-EPIC-CORE-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M02-CORE-IDENTITY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement CORE capability AUTHZ inside crates/crayon-core/src/lib.rs (Core Kernel, Identity, Organization and Authorization).",
+      "problem_statement": "Workspace lacks verified end-to-end CORE/AUTHZ behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M02-CORE-AUTHZ-0001: Enforce scoped RBAC and ABAC permission checks with default deny posture.",
+      "scope": {
+        "in": [
+          "CORE.AUTHZ API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M01 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-core/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M02-CORE-AUTHZ-0001",
+          "statement": "Module CORE/AUTHZ compiles with zero errors and passes cargo test -p crayon-core.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-AUTHZ-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement CORE AUTHZ types and handlers",
+        "Add deterministic unit tests for AUTHZ",
+        "Run `cargo test -p crayon-core`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-core",
+            "status": "verified",
+            "purpose": "Verify CORE AUTHZ compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M02-CORE-AUTHZ-0001",
+            "kind": "unit",
+            "name": "test_core_authz",
+            "status": "existing_verified",
+            "expected_result": "CORE AUTHZ contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-CORE-AUTHZ-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-core/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-core/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-core/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary CORE AUTHZ module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce CORE/AUTHZ capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in CORE/AUTHZ without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `core.authz` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert CORE/AUTHZ feature changes in crates/crayon-core/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M02-CORE-AUTHZ-0001",
+          "kind": "adr",
+          "label": "Context for CORE/AUTHZ",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M02-CORE-AUTHZ-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-core/src/lib.rs",
+          "uri": "crates/crayon-core/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-core",
+      "labels": [
+        "a",
+        "m02",
+        "core"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M02-CORE-SESSION-0001",
+      "title": "Build and verify CORE SESSION module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "SESSION",
+      "requirement_ids": [
+        "CRY-REQ-CORE-SESSION-0001"
+      ],
+      "epic_id": "CRY-EPIC-CORE-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M02-CORE-AUTHZ-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement CORE capability SESSION inside crates/crayon-core/src/lib.rs (Core Kernel, Identity, Organization and Authorization).",
+      "problem_statement": "Workspace lacks verified end-to-end CORE/SESSION behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M02-CORE-SESSION-0001: Mint revocable session tokens with bounded TTL and rotation tracking.",
+      "scope": {
+        "in": [
+          "CORE.SESSION API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M01 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-core/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M02-CORE-SESSION-0001",
+          "statement": "Module CORE/SESSION compiles with zero errors and passes cargo test -p crayon-core.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-SESSION-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement CORE SESSION types and handlers",
+        "Add deterministic unit tests for SESSION",
+        "Run `cargo test -p crayon-core`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-core",
+            "status": "verified",
+            "purpose": "Verify CORE SESSION compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M02-CORE-SESSION-0001",
+            "kind": "unit",
+            "name": "test_core_session",
+            "status": "existing_verified",
+            "expected_result": "CORE SESSION contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-CORE-SESSION-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-core/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-core/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-core/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary CORE SESSION module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce CORE/SESSION capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in CORE/SESSION without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `core.session` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert CORE/SESSION feature changes in crates/crayon-core/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M02-CORE-SESSION-0001",
+          "kind": "adr",
+          "label": "Context for CORE/SESSION",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M02-CORE-SESSION-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-core/src/lib.rs",
+          "uri": "crates/crayon-core/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-core",
+      "labels": [
+        "a",
+        "m02",
+        "core"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M02-CORE-SECRET-0001",
+      "title": "Build and verify CORE SECRET module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "SECRET",
+      "requirement_ids": [
+        "CRY-REQ-CORE-SECRET-0001"
+      ],
+      "epic_id": "CRY-EPIC-CORE-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M02-CORE-SESSION-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement CORE capability SECRET inside crates/crayon-core/src/lib.rs (Core Kernel, Identity, Organization and Authorization).",
+      "problem_statement": "Workspace lacks verified end-to-end CORE/SECRET behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M02-CORE-SECRET-0001: Encrypt credential material via AES-256-GCM AEAD and scrub plaintext via zeroize.",
+      "scope": {
+        "in": [
+          "CORE.SECRET API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M01 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-core/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M02-CORE-SECRET-0001",
+          "statement": "Module CORE/SECRET compiles with zero errors and passes cargo test -p crayon-core.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-SECRET-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement CORE SECRET types and handlers",
+        "Add deterministic unit tests for SECRET",
+        "Run `cargo test -p crayon-core`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-core",
+            "status": "verified",
+            "purpose": "Verify CORE SECRET compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M02-CORE-SECRET-0001",
+            "kind": "unit",
+            "name": "test_core_secret",
+            "status": "existing_verified",
+            "expected_result": "CORE SECRET contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-CORE-SECRET-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-core/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-core/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-core/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary CORE SECRET module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce CORE/SECRET capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in CORE/SECRET without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `core.secret` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert CORE/SECRET feature changes in crates/crayon-core/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M02-CORE-SECRET-0001",
+          "kind": "adr",
+          "label": "Context for CORE/SECRET",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M02-CORE-SECRET-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-core/src/lib.rs",
+          "uri": "crates/crayon-core/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-core",
+      "labels": [
+        "a",
+        "m02",
+        "core"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M02-CORE-AUDIT-0001",
+      "title": "Build and verify CORE AUDIT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M02",
+      "universe_id": "U01-CORE",
+      "domain_id": "CORE",
+      "capability_id": "AUDIT",
+      "requirement_ids": [
+        "CRY-REQ-CORE-AUDIT-0001"
+      ],
+      "epic_id": "CRY-EPIC-CORE-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M02-CORE-SECRET-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement CORE capability AUDIT inside crates/crayon-core/src/lib.rs (Core Kernel, Identity, Organization and Authorization).",
+      "problem_statement": "Workspace lacks verified end-to-end CORE/AUDIT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M02-CORE-AUDIT-0001: Append tamper-evident actor, action, and timestamp entries to security journal.",
+      "scope": {
+        "in": [
+          "CORE.AUDIT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M01 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-core/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M02-CORE-AUDIT-0001",
+          "statement": "Module CORE/AUDIT compiles with zero errors and passes cargo test -p crayon-core.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M02-CORE-AUDIT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement CORE AUDIT types and handlers",
+        "Add deterministic unit tests for AUDIT",
+        "Run `cargo test -p crayon-core`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-core",
+            "status": "verified",
+            "purpose": "Verify CORE AUDIT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M02-CORE-AUDIT-0001",
+            "kind": "unit",
+            "name": "test_core_audit",
+            "status": "existing_verified",
+            "expected_result": "CORE AUDIT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-CORE-AUDIT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-core/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-core/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-core/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary CORE AUDIT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce CORE/AUDIT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in CORE/AUDIT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `core.audit` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert CORE/AUDIT feature changes in crates/crayon-core/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M02-CORE-AUDIT-0001",
+          "kind": "adr",
+          "label": "Context for CORE/AUDIT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M02",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M02-CORE-AUDIT-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-core/src/lib.rs",
+          "uri": "crates/crayon-core/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-core",
+      "labels": [
+        "a",
+        "m02",
+        "core"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M03-ORM-REGISTRY-0001",
+      "title": "Build and verify ORM REGISTRY module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M03",
+      "universe_id": "U01-CORE",
+      "domain_id": "ORM",
+      "capability_id": "REGISTRY",
+      "requirement_ids": [
+        "CRY-REQ-ORM-REGISTRY-0001"
+      ],
+      "epic_id": "CRY-EPIC-ORM-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M02-CORE-IDENTITY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ORM capability REGISTRY inside crates/crayon-orm/src/lib.rs (ORM, Model Registry and Add-on Kernel).",
+      "problem_statement": "Workspace lacks verified end-to-end ORM/REGISTRY behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M03-ORM-REGISTRY-0001: Register dynamic metadata models and field definitions inside orm schema catalog.",
+      "scope": {
+        "in": [
+          "ORM.REGISTRY API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-orm/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M03-ORM-REGISTRY-0001",
+          "statement": "Module ORM/REGISTRY compiles with zero errors and passes cargo test -p crayon-orm.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M03-ORM-REGISTRY-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ORM REGISTRY types and handlers",
+        "Add deterministic unit tests for REGISTRY",
+        "Run `cargo test -p crayon-orm`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-orm",
+            "status": "verified",
+            "purpose": "Verify ORM REGISTRY compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M03-ORM-REGISTRY-0001",
+            "kind": "unit",
+            "name": "test_orm_registry",
+            "status": "existing_verified",
+            "expected_result": "ORM REGISTRY contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ORM-REGISTRY-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-orm/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-orm/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-orm/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ORM REGISTRY module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ORM/REGISTRY capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ORM/REGISTRY without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `orm.registry` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ORM/REGISTRY feature changes in crates/crayon-orm/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M03-ORM-REGISTRY-0001",
+          "kind": "adr",
+          "label": "Context for ORM/REGISTRY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M03",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M03-ORM-REGISTRY-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-orm/src/lib.rs",
+          "uri": "crates/crayon-orm/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-orm",
+      "labels": [
+        "a",
+        "m03",
+        "orm"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M03-ORM-FIELD-0001",
+      "title": "Build and verify ORM FIELD module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M03",
+      "universe_id": "U01-CORE",
+      "domain_id": "ORM",
+      "capability_id": "FIELD",
+      "requirement_ids": [
+        "CRY-REQ-ORM-FIELD-0001"
+      ],
+      "epic_id": "CRY-EPIC-ORM-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ORM capability FIELD inside crates/crayon-orm/src/lib.rs (ORM, Model Registry and Add-on Kernel).",
+      "problem_statement": "Workspace lacks verified end-to-end ORM/FIELD behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M03-ORM-FIELD-0001: Validate scalar, relation, enum, and constraint field rules prior to storage writes.",
+      "scope": {
+        "in": [
+          "ORM.FIELD API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-orm/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M03-ORM-FIELD-0001",
+          "statement": "Module ORM/FIELD compiles with zero errors and passes cargo test -p crayon-orm.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M03-ORM-FIELD-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ORM FIELD types and handlers",
+        "Add deterministic unit tests for FIELD",
+        "Run `cargo test -p crayon-orm`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-orm",
+            "status": "verified",
+            "purpose": "Verify ORM FIELD compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M03-ORM-FIELD-0001",
+            "kind": "unit",
+            "name": "test_orm_field",
+            "status": "existing_verified",
+            "expected_result": "ORM FIELD contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ORM-FIELD-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-orm/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-orm/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-orm/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ORM FIELD module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ORM/FIELD capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ORM/FIELD without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `orm.field` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ORM/FIELD feature changes in crates/crayon-orm/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M03-ORM-FIELD-0001",
+          "kind": "adr",
+          "label": "Context for ORM/FIELD",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M03",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M03-ORM-FIELD-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-orm/src/lib.rs",
+          "uri": "crates/crayon-orm/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-orm",
+      "labels": [
+        "a",
+        "m03",
+        "orm"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M03-ORM-ADDON-0001",
+      "title": "Build and verify ORM ADDON module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M03",
+      "universe_id": "U01-CORE",
+      "domain_id": "ORM",
+      "capability_id": "ADDON",
+      "requirement_ids": [
+        "CRY-REQ-ORM-ADDON-0001"
+      ],
+      "epic_id": "CRY-EPIC-ORM-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-FIELD-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ORM capability ADDON inside crates/crayon-orm/src/lib.rs (ORM, Model Registry and Add-on Kernel).",
+      "problem_statement": "Workspace lacks verified end-to-end ORM/ADDON behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M03-ORM-ADDON-0001: Resolve installable add-on manifests, dependency edges, and activation hooks.",
+      "scope": {
+        "in": [
+          "ORM.ADDON API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-orm/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M03-ORM-ADDON-0001",
+          "statement": "Module ORM/ADDON compiles with zero errors and passes cargo test -p crayon-orm.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M03-ORM-ADDON-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ORM ADDON types and handlers",
+        "Add deterministic unit tests for ADDON",
+        "Run `cargo test -p crayon-orm`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-orm",
+            "status": "verified",
+            "purpose": "Verify ORM ADDON compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M03-ORM-ADDON-0001",
+            "kind": "unit",
+            "name": "test_orm_addon",
+            "status": "existing_verified",
+            "expected_result": "ORM ADDON contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ORM-ADDON-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-orm/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-orm/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-orm/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ORM ADDON module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ORM/ADDON capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ORM/ADDON without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `orm.addon` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ORM/ADDON feature changes in crates/crayon-orm/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M03-ORM-ADDON-0001",
+          "kind": "adr",
+          "label": "Context for ORM/ADDON",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M03",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M03-ORM-ADDON-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-orm/src/lib.rs",
+          "uri": "crates/crayon-orm/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-orm",
+      "labels": [
+        "a",
+        "m03",
+        "orm"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M03-ORM-LIFECYCLE-0001",
+      "title": "Build and verify ORM LIFECYCLE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M03",
+      "universe_id": "U01-CORE",
+      "domain_id": "ORM",
+      "capability_id": "LIFECYCLE",
+      "requirement_ids": [
+        "CRY-REQ-ORM-LIFECYCLE-0001"
+      ],
+      "epic_id": "CRY-EPIC-ORM-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-ADDON-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ORM capability LIFECYCLE inside crates/crayon-orm/src/lib.rs (ORM, Model Registry and Add-on Kernel).",
+      "problem_statement": "Workspace lacks verified end-to-end ORM/LIFECYCLE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M03-ORM-LIFECYCLE-0001: Execute hook callbacks safely around create, update, and delete transactions.",
+      "scope": {
+        "in": [
+          "ORM.LIFECYCLE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-orm/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M03-ORM-LIFECYCLE-0001",
+          "statement": "Module ORM/LIFECYCLE compiles with zero errors and passes cargo test -p crayon-orm.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M03-ORM-LIFECYCLE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ORM LIFECYCLE types and handlers",
+        "Add deterministic unit tests for LIFECYCLE",
+        "Run `cargo test -p crayon-orm`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-orm",
+            "status": "verified",
+            "purpose": "Verify ORM LIFECYCLE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M03-ORM-LIFECYCLE-0001",
+            "kind": "unit",
+            "name": "test_orm_lifecycle",
+            "status": "existing_verified",
+            "expected_result": "ORM LIFECYCLE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ORM-LIFECYCLE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-orm/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-orm/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-orm/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ORM LIFECYCLE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ORM/LIFECYCLE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ORM/LIFECYCLE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `orm.lifecycle` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ORM/LIFECYCLE feature changes in crates/crayon-orm/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M03-ORM-LIFECYCLE-0001",
+          "kind": "adr",
+          "label": "Context for ORM/LIFECYCLE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M03",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M03-ORM-LIFECYCLE-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-orm/src/lib.rs",
+          "uri": "crates/crayon-orm/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-orm",
+      "labels": [
+        "a",
+        "m03",
+        "orm"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M04-DESKTOP-SHELL-0001",
+      "title": "Build and verify DESKTOP SHELL module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M04",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "DESKTOP",
+      "capability_id": "SHELL",
+      "requirement_ids": [
+        "CRY-REQ-DESKTOP-SHELL-0001"
+      ],
+      "epic_id": "CRY-EPIC-DESKTOP-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement DESKTOP capability SHELL inside apps/web/src/App.tsx (Unified Shell, Web UI (shadcn/ui) and Desktop Host).",
+      "problem_statement": "Workspace lacks verified end-to-end DESKTOP/SHELL behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M04-DESKTOP-SHELL-0001: Render Tauri/desktop shell navigation frame hosting unified universe routes.",
+      "scope": {
+        "in": [
+          "DESKTOP.SHELL API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/web/src/App.tsx and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M04-DESKTOP-SHELL-0001",
+          "statement": "Module DESKTOP/SHELL compiles with zero errors and passes bun --cwd apps/web run build.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M04-DESKTOP-SHELL-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement DESKTOP SHELL types and handlers",
+        "Add deterministic unit tests for SHELL",
+        "Run `bun --cwd apps/web run build`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "bun --cwd apps/web run build",
+            "status": "verified",
+            "purpose": "Verify DESKTOP SHELL compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M04-DESKTOP-SHELL-0001",
+            "kind": "unit",
+            "name": "test_desktop_shell",
+            "status": "existing_verified",
+            "expected_result": "DESKTOP SHELL contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-DESKTOP-SHELL-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/web/src/App.tsx"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/web/src/App.tsx"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/web/src/App.tsx",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary DESKTOP SHELL module"
+        },
+        {
+          "path": "apps/desktop/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M04"
+        }
+      ],
+      "security_considerations": [
+        "Enforce DESKTOP/SHELL capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in DESKTOP/SHELL without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `desktop.shell` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert DESKTOP/SHELL feature changes in apps/web/src/App.tsx cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M04-DESKTOP-SHELL-0001",
+          "kind": "adr",
+          "label": "Context for DESKTOP/SHELL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M04",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M04-DESKTOP-SHELL-0001",
+          "kind": "source_file",
+          "label": "Target path apps/web/src/App.tsx",
+          "uri": "apps/web/src/App.tsx",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-desktop",
+      "labels": [
+        "a",
+        "m04",
+        "desktop"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M04-DESKTOP-WEBUI-0001",
+      "title": "Build and verify DESKTOP WEBUI module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M04",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "DESKTOP",
+      "capability_id": "WEBUI",
+      "requirement_ids": [
+        "CRY-REQ-DESKTOP-WEBUI-0001"
+      ],
+      "epic_id": "CRY-EPIC-DESKTOP-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M04-DESKTOP-SHELL-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement DESKTOP capability WEBUI inside apps/web/src/App.tsx (Unified Shell, Web UI (shadcn/ui) and Desktop Host).",
+      "problem_statement": "Workspace lacks verified end-to-end DESKTOP/WEBUI behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M04-DESKTOP-WEBUI-0001: Deliver MoonWitness Command Center views in React, Tailwind CSS, and shadcn/ui.",
+      "scope": {
+        "in": [
+          "DESKTOP.WEBUI API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/web/src/App.tsx and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M04-DESKTOP-WEBUI-0001",
+          "statement": "Module DESKTOP/WEBUI compiles with zero errors and passes bun --cwd apps/web run build.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M04-DESKTOP-WEBUI-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement DESKTOP WEBUI types and handlers",
+        "Add deterministic unit tests for WEBUI",
+        "Run `bun --cwd apps/web run build`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "bun --cwd apps/web run build",
+            "status": "verified",
+            "purpose": "Verify DESKTOP WEBUI compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M04-DESKTOP-WEBUI-0001",
+            "kind": "unit",
+            "name": "test_desktop_webui",
+            "status": "existing_verified",
+            "expected_result": "DESKTOP WEBUI contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-DESKTOP-WEBUI-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/web/src/App.tsx"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/web/src/App.tsx"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/web/src/App.tsx",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary DESKTOP WEBUI module"
+        },
+        {
+          "path": "apps/desktop/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M04"
+        }
+      ],
+      "security_considerations": [
+        "Enforce DESKTOP/WEBUI capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in DESKTOP/WEBUI without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `desktop.webui` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert DESKTOP/WEBUI feature changes in apps/web/src/App.tsx cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M04-DESKTOP-WEBUI-0001",
+          "kind": "adr",
+          "label": "Context for DESKTOP/WEBUI",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M04",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M04-DESKTOP-WEBUI-0001",
+          "kind": "source_file",
+          "label": "Target path apps/web/src/App.tsx",
+          "uri": "apps/web/src/App.tsx",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T01:15:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-desktop",
+      "labels": [
+        "a",
+        "m04",
+        "desktop"
+      ],
+      "notes": "Verified via T60 live browser shell check at http://127.0.0.1:5173 and bun test 22/22.",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M04-DESKTOP-POC-0001",
+      "title": "Build and verify DESKTOP POC module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M04",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "DESKTOP",
+      "capability_id": "POC",
+      "requirement_ids": [
+        "CRY-REQ-DESKTOP-POC-0001"
+      ],
+      "epic_id": "CRY-EPIC-DESKTOP-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M04-DESKTOP-WEBUI-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement DESKTOP capability POC inside apps/web/src/App.tsx (Unified Shell, Web UI (shadcn/ui) and Desktop Host).",
+      "problem_statement": "Workspace lacks verified end-to-end DESKTOP/POC behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M04-DESKTOP-POC-0001: Wire live Command Center KPI tiles, backlog browser, and asset gallery routes.",
+      "scope": {
+        "in": [
+          "DESKTOP.POC API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/web/src/App.tsx and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M04-DESKTOP-POC-0001",
+          "statement": "Module DESKTOP/POC compiles with zero errors and passes bun --cwd apps/web run build.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M04-DESKTOP-POC-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement DESKTOP POC types and handlers",
+        "Add deterministic unit tests for POC",
+        "Run `bun --cwd apps/web run build`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "bun --cwd apps/web run build",
+            "status": "verified",
+            "purpose": "Verify DESKTOP POC compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M04-DESKTOP-POC-0001",
+            "kind": "unit",
+            "name": "test_desktop_poc",
+            "status": "existing_verified",
+            "expected_result": "DESKTOP POC contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-DESKTOP-POC-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/web/src/App.tsx"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/web/src/App.tsx"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/web/src/App.tsx",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary DESKTOP POC module"
+        },
+        {
+          "path": "apps/desktop/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M04"
+        }
+      ],
+      "security_considerations": [
+        "Enforce DESKTOP/POC capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in DESKTOP/POC without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `desktop.poc` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert DESKTOP/POC feature changes in apps/web/src/App.tsx cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M04-DESKTOP-POC-0001",
+          "kind": "adr",
+          "label": "Context for DESKTOP/POC",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M04",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M04-DESKTOP-POC-0001",
+          "kind": "source_file",
+          "label": "Target path apps/web/src/App.tsx",
+          "uri": "apps/web/src/App.tsx",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-desktop",
+      "labels": [
+        "a",
+        "m04",
+        "desktop"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M04-DESKTOP-NAV-0001",
+      "title": "Build and verify DESKTOP NAV module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M04",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "DESKTOP",
+      "capability_id": "NAV",
+      "requirement_ids": [
+        "CRY-REQ-DESKTOP-NAV-0001"
+      ],
+      "epic_id": "CRY-EPIC-DESKTOP-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M04-DESKTOP-POC-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement DESKTOP capability NAV inside apps/web/src/App.tsx (Unified Shell, Web UI (shadcn/ui) and Desktop Host).",
+      "problem_statement": "Workspace lacks verified end-to-end DESKTOP/NAV behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M04-DESKTOP-NAV-0001: Provide keyboard command palette and cross-universe route switcher in web UI.",
+      "scope": {
+        "in": [
+          "DESKTOP.NAV API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/web/src/App.tsx and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M04-DESKTOP-NAV-0001",
+          "statement": "Module DESKTOP/NAV compiles with zero errors and passes bun --cwd apps/web run build.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M04-DESKTOP-NAV-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement DESKTOP NAV types and handlers",
+        "Add deterministic unit tests for NAV",
+        "Run `bun --cwd apps/web run build`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "bun --cwd apps/web run build",
+            "status": "verified",
+            "purpose": "Verify DESKTOP NAV compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M04-DESKTOP-NAV-0001",
+            "kind": "unit",
+            "name": "test_desktop_nav",
+            "status": "existing_verified",
+            "expected_result": "DESKTOP NAV contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-DESKTOP-NAV-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/web/src/App.tsx"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/web/src/App.tsx"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/web/src/App.tsx",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary DESKTOP NAV module"
+        },
+        {
+          "path": "apps/desktop/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M04"
+        }
+      ],
+      "security_considerations": [
+        "Enforce DESKTOP/NAV capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in DESKTOP/NAV without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `desktop.nav` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert DESKTOP/NAV feature changes in apps/web/src/App.tsx cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M04-DESKTOP-NAV-0001",
+          "kind": "adr",
+          "label": "Context for DESKTOP/NAV",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M04",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M04-DESKTOP-NAV-0001",
+          "kind": "source_file",
+          "label": "Target path apps/web/src/App.tsx",
+          "uri": "apps/web/src/App.tsx",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-a-desktop",
+      "labels": [
+        "a",
+        "m04",
+        "desktop"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    }
+  ],
+  "decisions_required": [
+    {
+      "id": "ADR-001",
+      "title": "Repository and scaffold baseline plus supported target OS",
+      "question": "Which verified architecture and boundaries govern repository and scaffold baseline plus supported target os?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for repository and scaffold baseline plus supported target os",
+        "Deferred external runtime dependency for repository and scaffold baseline plus supported target os"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-AUDIT-REFS-0001",
+        "CRY-REQ-AUDIT-REPO-0001",
+        "CRY-REQ-AUDIT-TOOLCHAIN-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M00-AUDIT-REFS-0001",
+        "CRY-M00-AUDIT-REPO-0001",
+        "CRY-M00-AUDIT-TOOLCHAIN-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-001-repo-scaffold-and-target-os.md"
+    },
+    {
+      "id": "ADR-002",
+      "title": "Rust toolchain edition 2024 and Axum/Loco control plane versions",
+      "question": "Which verified architecture and boundaries govern rust toolchain edition 2024 and axum/loco control plane versions?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for rust toolchain edition 2024 and axum/loco control plane versions",
+        "Deferred external runtime dependency for rust toolchain edition 2024 and axum/loco control plane versions"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-ARCH-BOUNDARY-0001",
+        "CRY-REQ-ARCH-CONTRACTS-0001",
+        "CRY-REQ-ARCH-TOPOLOGY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M01-ARCH-BOUNDARY-0001",
+        "CRY-M01-ARCH-CONTRACTS-0001",
+        "CRY-M01-ARCH-TOPOLOGY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-002-rust-toolchain-and-backend-versions.md"
+    },
+    {
+      "id": "ADR-003",
+      "title": "Persistence layer, ORM model metadata, and migration strategy",
+      "question": "Which verified architecture and boundaries govern persistence layer, orm model metadata, and migration strategy?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for persistence layer, orm model metadata, and migration strategy",
+        "Deferred external runtime dependency for persistence layer, orm model metadata, and migration strategy"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-ORM-ADDON-0001",
+        "CRY-REQ-ORM-FIELD-0001",
+        "CRY-REQ-ORM-LIFECYCLE-0001",
+        "CRY-REQ-ORM-REGISTRY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M03-ORM-ADDON-0001",
+        "CRY-M03-ORM-FIELD-0001",
+        "CRY-M03-ORM-LIFECYCLE-0001",
+        "CRY-M03-ORM-REGISTRY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-003-orm-persistence-and-migrations.md"
+    },
+    {
+      "id": "ADR-004",
+      "title": "PostgreSQL shared mode vs local embedded database support",
+      "question": "Which verified architecture and boundaries govern postgresql shared mode vs local embedded database support?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for postgresql shared mode vs local embedded database support",
+        "Deferred external runtime dependency for postgresql shared mode vs local embedded database support"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-ARCH-BOUNDARY-0001",
+        "CRY-REQ-ARCH-CONTRACTS-0001",
+        "CRY-REQ-ARCH-TOPOLOGY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M01-ARCH-BOUNDARY-0001",
+        "CRY-M01-ARCH-CONTRACTS-0001",
+        "CRY-M01-ARCH-TOPOLOGY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-004-postgres-vs-local-embedded-db.md"
+    },
+    {
+      "id": "ADR-005",
+      "title": "Domain crate and workspace package boundaries",
+      "question": "Which verified architecture and boundaries govern domain crate and workspace package boundaries?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for domain crate and workspace package boundaries",
+        "Deferred external runtime dependency for domain crate and workspace package boundaries"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-ARCH-BOUNDARY-0001",
+        "CRY-REQ-ARCH-CONTRACTS-0001",
+        "CRY-REQ-ARCH-TOPOLOGY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M01-ARCH-BOUNDARY-0001",
+        "CRY-M01-ARCH-CONTRACTS-0001",
+        "CRY-M01-ARCH-TOPOLOGY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-005-domain-crate-package-boundaries.md"
+    },
+    {
+      "id": "ADR-006",
+      "title": "Static Rust add-on registration vs future WASM sandbox",
+      "question": "Which verified architecture and boundaries govern static rust add-on registration vs future wasm sandbox?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for static rust add-on registration vs future wasm sandbox",
+        "Deferred external runtime dependency for static rust add-on registration vs future wasm sandbox"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-ORM-ADDON-0001",
+        "CRY-REQ-ORM-FIELD-0001",
+        "CRY-REQ-ORM-LIFECYCLE-0001",
+        "CRY-REQ-ORM-REGISTRY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M03-ORM-ADDON-0001",
+        "CRY-M03-ORM-FIELD-0001",
+        "CRY-M03-ORM-LIFECYCLE-0001",
+        "CRY-M03-ORM-REGISTRY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-006-addon-static-registration-and-wasm.md"
+    },
+    {
+      "id": "ADR-007",
+      "title": "Unified UI stack: React Vite Tailwind shadcn/ui and Rust desktop IDE engine",
+      "question": "Which verified architecture and boundaries govern unified ui stack: react vite tailwind shadcn/ui and rust desktop ide engine?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for unified ui stack: react vite tailwind shadcn/ui and rust desktop ide engine",
+        "Deferred external runtime dependency for unified ui stack: react vite tailwind shadcn/ui and rust desktop ide engine"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-DESKTOP-NAV-0001",
+        "CRY-REQ-DESKTOP-POC-0001",
+        "CRY-REQ-DESKTOP-SHELL-0001",
+        "CRY-REQ-DESKTOP-WEBUI-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M04-DESKTOP-NAV-0001",
+        "CRY-M04-DESKTOP-POC-0001",
+        "CRY-M04-DESKTOP-SHELL-0001",
+        "CRY-M04-DESKTOP-WEBUI-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-007-unified-ui-shadcn-and-desktop-ide.md"
+    },
+    {
+      "id": "ADR-008",
+      "title": "Server, worker, and host-agent process topology",
+      "question": "Which verified architecture and boundaries govern server, worker, and host-agent process topology?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for server, worker, and host-agent process topology",
+        "Deferred external runtime dependency for server, worker, and host-agent process topology"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-ARCH-BOUNDARY-0001",
+        "CRY-REQ-ARCH-CONTRACTS-0001",
+        "CRY-REQ-ARCH-TOPOLOGY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M01-ARCH-BOUNDARY-0001",
+        "CRY-M01-ARCH-CONTRACTS-0001",
+        "CRY-M01-ARCH-TOPOLOGY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-008-server-worker-host-agent-topology.md"
+    },
+    {
+      "id": "ADR-009",
+      "title": "Durable job queue and bounded resource class pools",
+      "question": "Which verified architecture and boundaries govern durable job queue and bounded resource class pools?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for durable job queue and bounded resource class pools",
+        "Deferred external runtime dependency for durable job queue and bounded resource class pools"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-ARCH-BOUNDARY-0001",
+        "CRY-REQ-ARCH-CONTRACTS-0001",
+        "CRY-REQ-ARCH-TOPOLOGY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M01-ARCH-BOUNDARY-0001",
+        "CRY-M01-ARCH-CONTRACTS-0001",
+        "CRY-M01-ARCH-TOPOLOGY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-009-durable-job-queue-and-pools.md"
+    }
+  ],
+  "global_gates": [],
+  "deferred_items": [],
+  "assumptions": [],
+  "unresolved_questions": []
+}

@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\crates\\crayon-observability\\src\\lib.rs",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "1989efe40f164be9a687d4a6ea3fbc716e4dabd0e0a1307a7c61123816dda9a1",
+    "length": 5486
+  },
+  "timestamp": "2026-12-08T17:03:10.075Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W4/T26"
+}

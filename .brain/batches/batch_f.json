@@ -1,0 +1,2654 @@
+{
+  "milestones": [],
+  "requirements": [
+    {
+      "id": "CRY-REQ-OBS-TELEMETRY-0001",
+      "title": "Implement OBS TELEMETRY capability in M19",
+      "universe_id": "U12-OBSERVABILITY",
+      "domain_id": "OBS",
+      "capability_id": "TELEMETRY",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic OBS/TELEMETRY contract in crates/crayon-observability/src/lib.rs as part of Observability, Audit and Cost Intelligence.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Unified structured logs, metrics, spans, secret redaction, and cost tracking across U12-OBSERVABILITY.",
+      "scope_in": [
+        "OBS.TELEMETRY data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M19"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-OBS-TELEMETRY-0001",
+          "statement": "OBS TELEMETRY exposes typed contracts in crates/crayon-observability/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M19-OBS-TELEMETRY-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-OBS-TELEMETRY-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 OBS/TELEMETRY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M19/OBS",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-032"
+      ],
+      "task_ids": [
+        "CRY-M19-OBS-TELEMETRY-0001"
+      ],
+      "milestone_id": "M19",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-OBS-REDACT-0001",
+      "title": "Implement OBS REDACT capability in M19",
+      "universe_id": "U12-OBSERVABILITY",
+      "domain_id": "OBS",
+      "capability_id": "REDACT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic OBS/REDACT contract in crates/crayon-observability/src/lib.rs as part of Observability, Audit and Cost Intelligence.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Unified structured logs, metrics, spans, secret redaction, and cost tracking across U12-OBSERVABILITY.",
+      "scope_in": [
+        "OBS.REDACT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M19"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-OBS-REDACT-0001",
+          "statement": "OBS REDACT exposes typed contracts in crates/crayon-observability/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M19-OBS-REDACT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-OBS-REDACT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 OBS/REDACT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M19/OBS",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-032"
+      ],
+      "task_ids": [
+        "CRY-M19-OBS-REDACT-0001"
+      ],
+      "milestone_id": "M19",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-OBS-AUDITLOG-0001",
+      "title": "Implement OBS AUDITLOG capability in M19",
+      "universe_id": "U12-OBSERVABILITY",
+      "domain_id": "OBS",
+      "capability_id": "AUDITLOG",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic OBS/AUDITLOG contract in crates/crayon-observability/src/lib.rs as part of Observability, Audit and Cost Intelligence.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Unified structured logs, metrics, spans, secret redaction, and cost tracking across U12-OBSERVABILITY.",
+      "scope_in": [
+        "OBS.AUDITLOG data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M19"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-OBS-AUDITLOG-0001",
+          "statement": "OBS AUDITLOG exposes typed contracts in crates/crayon-observability/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M19-OBS-AUDITLOG-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-OBS-AUDITLOG-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 OBS/AUDITLOG",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M19/OBS",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-032"
+      ],
+      "task_ids": [
+        "CRY-M19-OBS-AUDITLOG-0001"
+      ],
+      "milestone_id": "M19",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-OBS-COST-0001",
+      "title": "Implement OBS COST capability in M19",
+      "universe_id": "U12-OBSERVABILITY",
+      "domain_id": "OBS",
+      "capability_id": "COST",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic OBS/COST contract in crates/crayon-observability/src/lib.rs as part of Observability, Audit and Cost Intelligence.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Unified structured logs, metrics, spans, secret redaction, and cost tracking across U12-OBSERVABILITY.",
+      "scope_in": [
+        "OBS.COST data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M19"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-OBS-COST-0001",
+          "statement": "OBS COST exposes typed contracts in crates/crayon-observability/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M19-OBS-COST-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-OBS-COST-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 OBS/COST",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M19/OBS",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-032"
+      ],
+      "task_ids": [
+        "CRY-M19-OBS-COST-0001"
+      ],
+      "milestone_id": "M19",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ADDON-MANIFEST-0001",
+      "title": "Implement ADDON MANIFEST capability in M20",
+      "universe_id": "U01-CORE",
+      "domain_id": "ADDON",
+      "capability_id": "MANIFEST",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ADDON/MANIFEST contract in crates/crayon-orm/src/addon.rs as part of Add-on Ecosystem and Domain Packaging.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Add-on manifest parser, DAG dependency resolver, package store, and sandbox gate across U01-CORE.",
+      "scope_in": [
+        "ADDON.MANIFEST data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M20"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ADDON-MANIFEST-0001",
+          "statement": "ADDON MANIFEST exposes typed contracts in crates/crayon-orm/src/addon.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M20-ADDON-MANIFEST-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ADDON-MANIFEST-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ADDON/MANIFEST",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M20/ADDON",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [],
+      "task_ids": [
+        "CRY-M20-ADDON-MANIFEST-0001"
+      ],
+      "milestone_id": "M20",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ADDON-RESOLVE-0001",
+      "title": "Implement ADDON RESOLVE capability in M20",
+      "universe_id": "U01-CORE",
+      "domain_id": "ADDON",
+      "capability_id": "RESOLVE",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ADDON/RESOLVE contract in crates/crayon-orm/src/addon.rs as part of Add-on Ecosystem and Domain Packaging.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Add-on manifest parser, DAG dependency resolver, package store, and sandbox gate across U01-CORE.",
+      "scope_in": [
+        "ADDON.RESOLVE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M20"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ADDON-RESOLVE-0001",
+          "statement": "ADDON RESOLVE exposes typed contracts in crates/crayon-orm/src/addon.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M20-ADDON-RESOLVE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ADDON-RESOLVE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ADDON/RESOLVE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M20/ADDON",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [],
+      "task_ids": [
+        "CRY-M20-ADDON-RESOLVE-0001"
+      ],
+      "milestone_id": "M20",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ADDON-PACKAGE-0001",
+      "title": "Implement ADDON PACKAGE capability in M20",
+      "universe_id": "U01-CORE",
+      "domain_id": "ADDON",
+      "capability_id": "PACKAGE",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ADDON/PACKAGE contract in crates/crayon-orm/src/addon.rs as part of Add-on Ecosystem and Domain Packaging.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Add-on manifest parser, DAG dependency resolver, package store, and sandbox gate across U01-CORE.",
+      "scope_in": [
+        "ADDON.PACKAGE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M20"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ADDON-PACKAGE-0001",
+          "statement": "ADDON PACKAGE exposes typed contracts in crates/crayon-orm/src/addon.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M20-ADDON-PACKAGE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ADDON-PACKAGE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ADDON/PACKAGE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M20/ADDON",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [],
+      "task_ids": [
+        "CRY-M20-ADDON-PACKAGE-0001"
+      ],
+      "milestone_id": "M20",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ADDON-SANDBOX-0001",
+      "title": "Implement ADDON SANDBOX capability in M20",
+      "universe_id": "U01-CORE",
+      "domain_id": "ADDON",
+      "capability_id": "SANDBOX",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ADDON/SANDBOX contract in crates/crayon-orm/src/addon.rs as part of Add-on Ecosystem and Domain Packaging.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Add-on manifest parser, DAG dependency resolver, package store, and sandbox gate across U01-CORE.",
+      "scope_in": [
+        "ADDON.SANDBOX data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M20"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ADDON-SANDBOX-0001",
+          "statement": "ADDON SANDBOX exposes typed contracts in crates/crayon-orm/src/addon.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M20-ADDON-SANDBOX-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ADDON-SANDBOX-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ADDON/SANDBOX",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M20/ADDON",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [],
+      "task_ids": [
+        "CRY-M20-ADDON-SANDBOX-0001"
+      ],
+      "milestone_id": "M20",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-REL-E2E-0001",
+      "title": "Implement REL E2E capability in M21",
+      "universe_id": "U01-CORE",
+      "domain_id": "REL",
+      "capability_id": "E2E",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic REL/E2E contract in apps/server/src/main.rs as part of Cross-Universe Integration and Production Release.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Cross-universe Axum 0.8 API server, integration suite, chaos drills, and release across U01-CORE.",
+      "scope_in": [
+        "REL.E2E data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M21"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-REL-E2E-0001",
+          "statement": "REL E2E exposes typed contracts in apps/server/src/main.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M21-REL-E2E-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-REL-E2E-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 REL/E2E",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M21/REL",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-033",
+        "ADR-034",
+        "ADR-035"
+      ],
+      "task_ids": [
+        "CRY-M21-REL-E2E-0001"
+      ],
+      "milestone_id": "M21",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-REL-DRILL-0001",
+      "title": "Implement REL DRILL capability in M21",
+      "universe_id": "U01-CORE",
+      "domain_id": "REL",
+      "capability_id": "DRILL",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic REL/DRILL contract in apps/server/src/main.rs as part of Cross-Universe Integration and Production Release.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Cross-universe Axum 0.8 API server, integration suite, chaos drills, and release across U01-CORE.",
+      "scope_in": [
+        "REL.DRILL data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M21"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-REL-DRILL-0001",
+          "statement": "REL DRILL exposes typed contracts in apps/server/src/main.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M21-REL-DRILL-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-REL-DRILL-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 REL/DRILL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M21/REL",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-033",
+        "ADR-034",
+        "ADR-035"
+      ],
+      "task_ids": [
+        "CRY-M21-REL-DRILL-0001"
+      ],
+      "milestone_id": "M21",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-REL-SECURITY-0001",
+      "title": "Implement REL SECURITY capability in M21",
+      "universe_id": "U01-CORE",
+      "domain_id": "REL",
+      "capability_id": "SECURITY",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic REL/SECURITY contract in apps/server/src/main.rs as part of Cross-Universe Integration and Production Release.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Cross-universe Axum 0.8 API server, integration suite, chaos drills, and release across U01-CORE.",
+      "scope_in": [
+        "REL.SECURITY data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M21"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-REL-SECURITY-0001",
+          "statement": "REL SECURITY exposes typed contracts in apps/server/src/main.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M21-REL-SECURITY-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-REL-SECURITY-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 REL/SECURITY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M21/REL",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-033",
+        "ADR-034",
+        "ADR-035"
+      ],
+      "task_ids": [
+        "CRY-M21-REL-SECURITY-0001"
+      ],
+      "milestone_id": "M21",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-REL-RELEASE-0001",
+      "title": "Implement REL RELEASE capability in M21",
+      "universe_id": "U01-CORE",
+      "domain_id": "REL",
+      "capability_id": "RELEASE",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic REL/RELEASE contract in apps/server/src/main.rs as part of Cross-Universe Integration and Production Release.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Cross-universe Axum 0.8 API server, integration suite, chaos drills, and release across U01-CORE.",
+      "scope_in": [
+        "REL.RELEASE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M21"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-REL-RELEASE-0001",
+          "statement": "REL RELEASE exposes typed contracts in apps/server/src/main.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M21-REL-RELEASE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-REL-RELEASE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 REL/RELEASE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M21/REL",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-033",
+        "ADR-034",
+        "ADR-035"
+      ],
+      "task_ids": [
+        "CRY-M21-REL-RELEASE-0001"
+      ],
+      "milestone_id": "M21",
+      "not_applicable_reason": null
+    }
+  ],
+  "epics": [
+    {
+      "id": "CRY-EPIC-OBS-0001",
+      "milestone_id": "M19",
+      "domain_id": "OBS",
+      "title": "OBS Domain Execution (M19)",
+      "outcome": "Deliver all 4 verified capabilities for OBS under Observability, Audit and Cost Intelligence.",
+      "requirement_ids": [
+        "CRY-REQ-OBS-TELEMETRY-0001",
+        "CRY-REQ-OBS-REDACT-0001",
+        "CRY-REQ-OBS-AUDITLOG-0001",
+        "CRY-REQ-OBS-COST-0001"
+      ],
+      "task_ids": [
+        "CRY-M19-OBS-TELEMETRY-0001",
+        "CRY-M19-OBS-REDACT-0001",
+        "CRY-M19-OBS-AUDITLOG-0001",
+        "CRY-M19-OBS-COST-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-OBS-0001",
+          "statement": "All requirements in OBS compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M19-OBS-TELEMETRY-0001",
+            "TST-CRY-M19-OBS-REDACT-0001",
+            "TST-CRY-M19-OBS-AUDITLOG-0001",
+            "TST-CRY-M19-OBS-COST-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-ADDON-0001",
+      "milestone_id": "M20",
+      "domain_id": "ADDON",
+      "title": "ADDON Domain Execution (M20)",
+      "outcome": "Deliver all 4 verified capabilities for ADDON under Add-on Ecosystem and Domain Packaging.",
+      "requirement_ids": [
+        "CRY-REQ-ADDON-MANIFEST-0001",
+        "CRY-REQ-ADDON-RESOLVE-0001",
+        "CRY-REQ-ADDON-PACKAGE-0001",
+        "CRY-REQ-ADDON-SANDBOX-0001"
+      ],
+      "task_ids": [
+        "CRY-M20-ADDON-MANIFEST-0001",
+        "CRY-M20-ADDON-RESOLVE-0001",
+        "CRY-M20-ADDON-PACKAGE-0001",
+        "CRY-M20-ADDON-SANDBOX-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-ADDON-0001",
+          "statement": "All requirements in ADDON compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M20-ADDON-MANIFEST-0001",
+            "TST-CRY-M20-ADDON-RESOLVE-0001",
+            "TST-CRY-M20-ADDON-PACKAGE-0001",
+            "TST-CRY-M20-ADDON-SANDBOX-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-REL-0001",
+      "milestone_id": "M21",
+      "domain_id": "REL",
+      "title": "REL Domain Execution (M21)",
+      "outcome": "Deliver all 4 verified capabilities for REL under Cross-Universe Integration and Production Release.",
+      "requirement_ids": [
+        "CRY-REQ-REL-E2E-0001",
+        "CRY-REQ-REL-DRILL-0001",
+        "CRY-REQ-REL-SECURITY-0001",
+        "CRY-REQ-REL-RELEASE-0001"
+      ],
+      "task_ids": [
+        "CRY-M21-REL-E2E-0001",
+        "CRY-M21-REL-DRILL-0001",
+        "CRY-M21-REL-SECURITY-0001",
+        "CRY-M21-REL-RELEASE-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-REL-0001",
+          "statement": "All requirements in REL compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M21-REL-E2E-0001",
+            "TST-CRY-M21-REL-DRILL-0001",
+            "TST-CRY-M21-REL-SECURITY-0001",
+            "TST-CRY-M21-REL-RELEASE-0001"
+          ]
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "CRY-M19-OBS-TELEMETRY-0001",
+      "title": "Build and verify OBS TELEMETRY module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M19",
+      "universe_id": "U12-OBSERVABILITY",
+      "domain_id": "OBS",
+      "capability_id": "TELEMETRY",
+      "requirement_ids": [
+        "CRY-REQ-OBS-TELEMETRY-0001"
+      ],
+      "epic_id": "CRY-EPIC-OBS-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M02-CORE-IDENTITY-0001",
+        "CRY-M03-ORM-REGISTRY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement OBS capability TELEMETRY inside crates/crayon-observability/src/lib.rs (Observability, Audit and Cost Intelligence).",
+      "problem_statement": "Workspace lacks verified end-to-end OBS/TELEMETRY behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M19-OBS-TELEMETRY-0001: Emit structured JSON logs, monotonic counters, histograms, and distributed trace spans.",
+      "scope": {
+        "in": [
+          "OBS.TELEMETRY API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available",
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-observability/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M19-OBS-TELEMETRY-0001",
+          "statement": "Module OBS/TELEMETRY compiles with zero errors and passes cargo test -p crayon-observability.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M19-OBS-TELEMETRY-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement OBS TELEMETRY types and handlers",
+        "Add deterministic unit tests for TELEMETRY",
+        "Run `cargo test -p crayon-observability`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-observability",
+            "status": "verified",
+            "purpose": "Verify OBS TELEMETRY compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M19-OBS-TELEMETRY-0001",
+            "kind": "unit",
+            "name": "test_obs_telemetry",
+            "status": "existing_verified",
+            "expected_result": "OBS TELEMETRY contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-OBS-TELEMETRY-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-observability/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-observability/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-observability/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary OBS TELEMETRY module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce OBS/TELEMETRY capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in OBS/TELEMETRY without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `obs.telemetry` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert OBS/TELEMETRY feature changes in crates/crayon-observability/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M19-OBS-TELEMETRY-0001",
+          "kind": "adr",
+          "label": "Context for OBS/TELEMETRY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M19",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M19-OBS-TELEMETRY-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-observability/src/lib.rs",
+          "uri": "crates/crayon-observability/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-obs",
+      "labels": [
+        "f",
+        "m19",
+        "obs"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M19-OBS-REDACT-0001",
+      "title": "Build and verify OBS REDACT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M19",
+      "universe_id": "U12-OBSERVABILITY",
+      "domain_id": "OBS",
+      "capability_id": "REDACT",
+      "requirement_ids": [
+        "CRY-REQ-OBS-REDACT-0001"
+      ],
+      "epic_id": "CRY-EPIC-OBS-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M19-OBS-TELEMETRY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement OBS capability REDACT inside crates/crayon-observability/src/lib.rs (Observability, Audit and Cost Intelligence).",
+      "problem_statement": "Workspace lacks verified end-to-end OBS/REDACT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M19-OBS-REDACT-0001: Scrub bearer tokens, passwords, and private keys before log sinks flush.",
+      "scope": {
+        "in": [
+          "OBS.REDACT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available",
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-observability/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M19-OBS-REDACT-0001",
+          "statement": "Module OBS/REDACT compiles with zero errors and passes cargo test -p crayon-observability.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M19-OBS-REDACT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement OBS REDACT types and handlers",
+        "Add deterministic unit tests for REDACT",
+        "Run `cargo test -p crayon-observability`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-observability",
+            "status": "verified",
+            "purpose": "Verify OBS REDACT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M19-OBS-REDACT-0001",
+            "kind": "unit",
+            "name": "test_obs_redact",
+            "status": "existing_verified",
+            "expected_result": "OBS REDACT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-OBS-REDACT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-observability/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-observability/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-observability/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary OBS REDACT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce OBS/REDACT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in OBS/REDACT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `obs.redact` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert OBS/REDACT feature changes in crates/crayon-observability/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M19-OBS-REDACT-0001",
+          "kind": "adr",
+          "label": "Context for OBS/REDACT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M19",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M19-OBS-REDACT-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-observability/src/lib.rs",
+          "uri": "crates/crayon-observability/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-obs",
+      "labels": [
+        "f",
+        "m19",
+        "obs"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M19-OBS-AUDITLOG-0001",
+      "title": "Build and verify OBS AUDITLOG module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M19",
+      "universe_id": "U12-OBSERVABILITY",
+      "domain_id": "OBS",
+      "capability_id": "AUDITLOG",
+      "requirement_ids": [
+        "CRY-REQ-OBS-AUDITLOG-0001"
+      ],
+      "epic_id": "CRY-EPIC-OBS-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M19-OBS-REDACT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement OBS capability AUDITLOG inside crates/crayon-observability/src/lib.rs (Observability, Audit and Cost Intelligence).",
+      "problem_statement": "Workspace lacks verified end-to-end OBS/AUDITLOG behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M19-OBS-AUDITLOG-0001: Query immutable security event streams filtered by tenant, actor, and resource.",
+      "scope": {
+        "in": [
+          "OBS.AUDITLOG API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available",
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-observability/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M19-OBS-AUDITLOG-0001",
+          "statement": "Module OBS/AUDITLOG compiles with zero errors and passes cargo test -p crayon-observability.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M19-OBS-AUDITLOG-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement OBS AUDITLOG types and handlers",
+        "Add deterministic unit tests for AUDITLOG",
+        "Run `cargo test -p crayon-observability`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-observability",
+            "status": "verified",
+            "purpose": "Verify OBS AUDITLOG compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M19-OBS-AUDITLOG-0001",
+            "kind": "unit",
+            "name": "test_obs_auditlog",
+            "status": "existing_verified",
+            "expected_result": "OBS AUDITLOG contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-OBS-AUDITLOG-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-observability/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-observability/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-observability/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary OBS AUDITLOG module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce OBS/AUDITLOG capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in OBS/AUDITLOG without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `obs.auditlog` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert OBS/AUDITLOG feature changes in crates/crayon-observability/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M19-OBS-AUDITLOG-0001",
+          "kind": "adr",
+          "label": "Context for OBS/AUDITLOG",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M19",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M19-OBS-AUDITLOG-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-observability/src/lib.rs",
+          "uri": "crates/crayon-observability/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-obs",
+      "labels": [
+        "f",
+        "m19",
+        "obs"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M19-OBS-COST-0001",
+      "title": "Build and verify OBS COST module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M19",
+      "universe_id": "U12-OBSERVABILITY",
+      "domain_id": "OBS",
+      "capability_id": "COST",
+      "requirement_ids": [
+        "CRY-REQ-OBS-COST-0001"
+      ],
+      "epic_id": "CRY-EPIC-OBS-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M19-OBS-AUDITLOG-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement OBS capability COST inside crates/crayon-observability/src/lib.rs (Observability, Audit and Cost Intelligence).",
+      "problem_statement": "Workspace lacks verified end-to-end OBS/COST behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M19-OBS-COST-0001: Aggregate token, compute, and egress spend rollups per universe and tenant.",
+      "scope": {
+        "in": [
+          "OBS.COST API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M02 contracts available",
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-observability/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M19-OBS-COST-0001",
+          "statement": "Module OBS/COST compiles with zero errors and passes cargo test -p crayon-observability.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M19-OBS-COST-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement OBS COST types and handlers",
+        "Add deterministic unit tests for COST",
+        "Run `cargo test -p crayon-observability`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-observability",
+            "status": "verified",
+            "purpose": "Verify OBS COST compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M19-OBS-COST-0001",
+            "kind": "unit",
+            "name": "test_obs_cost",
+            "status": "existing_verified",
+            "expected_result": "OBS COST contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-OBS-COST-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-observability/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-observability/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-observability/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary OBS COST module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce OBS/COST capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in OBS/COST without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `obs.cost` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert OBS/COST feature changes in crates/crayon-observability/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M19-OBS-COST-0001",
+          "kind": "adr",
+          "label": "Context for OBS/COST",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M19",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M19-OBS-COST-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-observability/src/lib.rs",
+          "uri": "crates/crayon-observability/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-obs",
+      "labels": [
+        "f",
+        "m19",
+        "obs"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M20-ADDON-MANIFEST-0001",
+      "title": "Build and verify ADDON MANIFEST module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M20",
+      "universe_id": "U01-CORE",
+      "domain_id": "ADDON",
+      "capability_id": "MANIFEST",
+      "requirement_ids": [
+        "CRY-REQ-ADDON-MANIFEST-0001"
+      ],
+      "epic_id": "CRY-EPIC-ADDON-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001",
+        "CRY-M19-OBS-TELEMETRY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ADDON capability MANIFEST inside crates/crayon-orm/src/addon.rs (Add-on Ecosystem and Domain Packaging).",
+      "problem_statement": "Workspace lacks verified end-to-end ADDON/MANIFEST behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M20-ADDON-MANIFEST-0001: Parse versioned add-on package descriptors declaring capabilities and min kernel.",
+      "scope": {
+        "in": [
+          "ADDON.MANIFEST API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M19 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-orm/src/addon.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M20-ADDON-MANIFEST-0001",
+          "statement": "Module ADDON/MANIFEST compiles with zero errors and passes cargo test -p crayon-orm.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M20-ADDON-MANIFEST-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ADDON MANIFEST types and handlers",
+        "Add deterministic unit tests for MANIFEST",
+        "Run `cargo test -p crayon-orm`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-orm",
+            "status": "verified",
+            "purpose": "Verify ADDON MANIFEST compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M20-ADDON-MANIFEST-0001",
+            "kind": "unit",
+            "name": "test_addon_manifest",
+            "status": "existing_verified",
+            "expected_result": "ADDON MANIFEST contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ADDON-MANIFEST-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-orm/src/addon.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-orm/src/addon.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-orm/src/addon.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary ADDON MANIFEST module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ADDON/MANIFEST capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ADDON/MANIFEST without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `addon.manifest` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ADDON/MANIFEST feature changes in crates/crayon-orm/src/addon.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M20-ADDON-MANIFEST-0001",
+          "kind": "official_docs",
+          "label": "Context for ADDON/MANIFEST",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M20",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M20-ADDON-MANIFEST-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-orm/src/addon.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-addon",
+      "labels": [
+        "f",
+        "m20",
+        "addon"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M20-ADDON-RESOLVE-0001",
+      "title": "Build and verify ADDON RESOLVE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M20",
+      "universe_id": "U01-CORE",
+      "domain_id": "ADDON",
+      "capability_id": "RESOLVE",
+      "requirement_ids": [
+        "CRY-REQ-ADDON-RESOLVE-0001"
+      ],
+      "epic_id": "CRY-EPIC-ADDON-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M20-ADDON-MANIFEST-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ADDON capability RESOLVE inside crates/crayon-orm/src/addon.rs (Add-on Ecosystem and Domain Packaging).",
+      "problem_statement": "Workspace lacks verified end-to-end ADDON/RESOLVE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M20-ADDON-RESOLVE-0001: Solve add-on semantic version ranges and detect conflicting capability claims.",
+      "scope": {
+        "in": [
+          "ADDON.RESOLVE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M19 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-orm/src/addon.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M20-ADDON-RESOLVE-0001",
+          "statement": "Module ADDON/RESOLVE compiles with zero errors and passes cargo test -p crayon-orm.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M20-ADDON-RESOLVE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ADDON RESOLVE types and handlers",
+        "Add deterministic unit tests for RESOLVE",
+        "Run `cargo test -p crayon-orm`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-orm",
+            "status": "verified",
+            "purpose": "Verify ADDON RESOLVE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M20-ADDON-RESOLVE-0001",
+            "kind": "unit",
+            "name": "test_addon_resolve",
+            "status": "existing_verified",
+            "expected_result": "ADDON RESOLVE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ADDON-RESOLVE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-orm/src/addon.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-orm/src/addon.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-orm/src/addon.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary ADDON RESOLVE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ADDON/RESOLVE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ADDON/RESOLVE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `addon.resolve` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ADDON/RESOLVE feature changes in crates/crayon-orm/src/addon.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M20-ADDON-RESOLVE-0001",
+          "kind": "official_docs",
+          "label": "Context for ADDON/RESOLVE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M20",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M20-ADDON-RESOLVE-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-orm/src/addon.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-addon",
+      "labels": [
+        "f",
+        "m20",
+        "addon"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M20-ADDON-PACKAGE-0001",
+      "title": "Build and verify ADDON PACKAGE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M20",
+      "universe_id": "U01-CORE",
+      "domain_id": "ADDON",
+      "capability_id": "PACKAGE",
+      "requirement_ids": [
+        "CRY-REQ-ADDON-PACKAGE-0001"
+      ],
+      "epic_id": "CRY-EPIC-ADDON-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M20-ADDON-RESOLVE-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ADDON capability PACKAGE inside crates/crayon-orm/src/addon.rs (Add-on Ecosystem and Domain Packaging).",
+      "problem_statement": "Workspace lacks verified end-to-end ADDON/PACKAGE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M20-ADDON-PACKAGE-0001: Verify Ed25519/SHA256 package signatures and bundle contents prior to extraction.",
+      "scope": {
+        "in": [
+          "ADDON.PACKAGE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M19 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-orm/src/addon.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M20-ADDON-PACKAGE-0001",
+          "statement": "Module ADDON/PACKAGE compiles with zero errors and passes cargo test -p crayon-orm.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M20-ADDON-PACKAGE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ADDON PACKAGE types and handlers",
+        "Add deterministic unit tests for PACKAGE",
+        "Run `cargo test -p crayon-orm`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-orm",
+            "status": "verified",
+            "purpose": "Verify ADDON PACKAGE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M20-ADDON-PACKAGE-0001",
+            "kind": "unit",
+            "name": "test_addon_package",
+            "status": "existing_verified",
+            "expected_result": "ADDON PACKAGE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ADDON-PACKAGE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-orm/src/addon.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-orm/src/addon.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-orm/src/addon.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary ADDON PACKAGE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ADDON/PACKAGE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ADDON/PACKAGE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `addon.package` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ADDON/PACKAGE feature changes in crates/crayon-orm/src/addon.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M20-ADDON-PACKAGE-0001",
+          "kind": "official_docs",
+          "label": "Context for ADDON/PACKAGE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M20",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M20-ADDON-PACKAGE-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-orm/src/addon.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-addon",
+      "labels": [
+        "f",
+        "m20",
+        "addon"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M20-ADDON-SANDBOX-0001",
+      "title": "Build and verify ADDON SANDBOX module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M20",
+      "universe_id": "U01-CORE",
+      "domain_id": "ADDON",
+      "capability_id": "SANDBOX",
+      "requirement_ids": [
+        "CRY-REQ-ADDON-SANDBOX-0001"
+      ],
+      "epic_id": "CRY-EPIC-ADDON-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M20-ADDON-PACKAGE-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ADDON capability SANDBOX inside crates/crayon-orm/src/addon.rs (Add-on Ecosystem and Domain Packaging).",
+      "problem_statement": "Workspace lacks verified end-to-end ADDON/SANDBOX behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M20-ADDON-SANDBOX-0001: Restrict installed add-on execution strictly to declared permissions and hooks.",
+      "scope": {
+        "in": [
+          "ADDON.SANDBOX API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M19 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-orm/src/addon.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M20-ADDON-SANDBOX-0001",
+          "statement": "Module ADDON/SANDBOX compiles with zero errors and passes cargo test -p crayon-orm.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M20-ADDON-SANDBOX-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ADDON SANDBOX types and handlers",
+        "Add deterministic unit tests for SANDBOX",
+        "Run `cargo test -p crayon-orm`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-orm",
+            "status": "verified",
+            "purpose": "Verify ADDON SANDBOX compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M20-ADDON-SANDBOX-0001",
+            "kind": "unit",
+            "name": "test_addon_sandbox",
+            "status": "existing_verified",
+            "expected_result": "ADDON SANDBOX contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ADDON-SANDBOX-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-orm/src/addon.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-orm/src/addon.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-orm/src/addon.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary ADDON SANDBOX module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ADDON/SANDBOX capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ADDON/SANDBOX without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `addon.sandbox` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ADDON/SANDBOX feature changes in crates/crayon-orm/src/addon.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M20-ADDON-SANDBOX-0001",
+          "kind": "official_docs",
+          "label": "Context for ADDON/SANDBOX",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M20",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M20-ADDON-SANDBOX-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-orm/src/addon.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-addon",
+      "labels": [
+        "f",
+        "m20",
+        "addon"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M21-REL-E2E-0001",
+      "title": "Build and verify REL E2E module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M21",
+      "universe_id": "U01-CORE",
+      "domain_id": "REL",
+      "capability_id": "E2E",
+      "requirement_ids": [
+        "CRY-REQ-REL-E2E-0001"
+      ],
+      "epic_id": "CRY-EPIC-REL-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M04-DESKTOP-SHELL-0001",
+        "CRY-M06-AIROUTER-PROVIDER-0001",
+        "CRY-M08-AGENTORG-ORG-0001",
+        "CRY-M10-KNOW-VAULT-0001",
+        "CRY-M11-FLOW-GRAPH-0001",
+        "CRY-M12-IDE-BUFFER-0001",
+        "CRY-M14-ISP-RADIUS-0001",
+        "CRY-M15-VPN-WIREGUARD-0001",
+        "CRY-M17-MEDIA-PIPELINE-0001",
+        "CRY-M18-OUTREACH-INBOX-0001",
+        "CRY-M19-OBS-TELEMETRY-0001",
+        "CRY-M20-ADDON-MANIFEST-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement REL capability E2E inside apps/server/src/main.rs (Cross-Universe Integration and Production Release).",
+      "problem_statement": "Workspace lacks verified end-to-end REL/E2E behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M21-REL-E2E-0001: Run cross-universe integration scenarios from HTTP request to persisted state.",
+      "scope": {
+        "in": [
+          "REL.E2E API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M04 contracts available",
+        "Milestone dependency M06 contracts available",
+        "Milestone dependency M08 contracts available",
+        "Milestone dependency M10 contracts available",
+        "Milestone dependency M11 contracts available",
+        "Milestone dependency M12 contracts available",
+        "Milestone dependency M14 contracts available",
+        "Milestone dependency M15 contracts available",
+        "Milestone dependency M17 contracts available",
+        "Milestone dependency M18 contracts available",
+        "Milestone dependency M19 contracts available",
+        "Milestone dependency M20 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/server/src/main.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M21-REL-E2E-0001",
+          "statement": "Module REL/E2E compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M21-REL-E2E-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement REL E2E types and handlers",
+        "Add deterministic unit tests for E2E",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify REL E2E compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M21-REL-E2E-0001",
+            "kind": "unit",
+            "name": "test_rel_e2e",
+            "status": "existing_verified",
+            "expected_result": "REL E2E contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-REL-E2E-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/server/src/main.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/server/src/main.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/server/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary REL E2E module"
+        },
+        {
+          "path": "apps/server/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M21"
+        }
+      ],
+      "security_considerations": [
+        "Enforce REL/E2E capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in REL/E2E without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `rel.e2e` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert REL/E2E feature changes in apps/server/src/main.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M21-REL-E2E-0001",
+          "kind": "adr",
+          "label": "Context for REL/E2E",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M21",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M21-REL-E2E-0001",
+          "kind": "source_file",
+          "label": "Target path apps/server/src/main.rs",
+          "uri": "apps/server/src/main.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T01:15:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-rel",
+      "labels": [
+        "f",
+        "m21",
+        "rel"
+      ],
+      "notes": "Verified via T60 live browser shell check at http://127.0.0.1:5173 and bun test 22/22.",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M21-REL-DRILL-0001",
+      "title": "Build and verify REL DRILL module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M21",
+      "universe_id": "U01-CORE",
+      "domain_id": "REL",
+      "capability_id": "DRILL",
+      "requirement_ids": [
+        "CRY-REQ-REL-DRILL-0001"
+      ],
+      "epic_id": "CRY-EPIC-REL-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M21-REL-E2E-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement REL capability DRILL inside apps/server/src/main.rs (Cross-Universe Integration and Production Release).",
+      "problem_statement": "Workspace lacks verified end-to-end REL/DRILL behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M21-REL-DRILL-0001: Execute synthetic provider failure, lease expiry, and rollback recovery drills.",
+      "scope": {
+        "in": [
+          "REL.DRILL API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M04 contracts available",
+        "Milestone dependency M06 contracts available",
+        "Milestone dependency M08 contracts available",
+        "Milestone dependency M10 contracts available",
+        "Milestone dependency M11 contracts available",
+        "Milestone dependency M12 contracts available",
+        "Milestone dependency M14 contracts available",
+        "Milestone dependency M15 contracts available",
+        "Milestone dependency M17 contracts available",
+        "Milestone dependency M18 contracts available",
+        "Milestone dependency M19 contracts available",
+        "Milestone dependency M20 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/server/src/main.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M21-REL-DRILL-0001",
+          "statement": "Module REL/DRILL compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M21-REL-DRILL-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement REL DRILL types and handlers",
+        "Add deterministic unit tests for DRILL",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify REL DRILL compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M21-REL-DRILL-0001",
+            "kind": "unit",
+            "name": "test_rel_drill",
+            "status": "existing_verified",
+            "expected_result": "REL DRILL contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-REL-DRILL-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/server/src/main.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/server/src/main.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/server/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary REL DRILL module"
+        },
+        {
+          "path": "apps/server/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M21"
+        }
+      ],
+      "security_considerations": [
+        "Enforce REL/DRILL capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in REL/DRILL without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `rel.drill` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert REL/DRILL feature changes in apps/server/src/main.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M21-REL-DRILL-0001",
+          "kind": "adr",
+          "label": "Context for REL/DRILL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M21",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M21-REL-DRILL-0001",
+          "kind": "source_file",
+          "label": "Target path apps/server/src/main.rs",
+          "uri": "apps/server/src/main.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-rel",
+      "labels": [
+        "f",
+        "m21",
+        "rel"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M21-REL-SECURITY-0001",
+      "title": "Build and verify REL SECURITY module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M21",
+      "universe_id": "U01-CORE",
+      "domain_id": "REL",
+      "capability_id": "SECURITY",
+      "requirement_ids": [
+        "CRY-REQ-REL-SECURITY-0001"
+      ],
+      "epic_id": "CRY-EPIC-REL-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M21-REL-DRILL-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement REL capability SECURITY inside apps/server/src/main.rs (Cross-Universe Integration and Production Release).",
+      "problem_statement": "Workspace lacks verified end-to-end REL/SECURITY behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M21-REL-SECURITY-0001: Verify fail-closed authorization, redaction, and secret zeroization across crates.",
+      "scope": {
+        "in": [
+          "REL.SECURITY API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M04 contracts available",
+        "Milestone dependency M06 contracts available",
+        "Milestone dependency M08 contracts available",
+        "Milestone dependency M10 contracts available",
+        "Milestone dependency M11 contracts available",
+        "Milestone dependency M12 contracts available",
+        "Milestone dependency M14 contracts available",
+        "Milestone dependency M15 contracts available",
+        "Milestone dependency M17 contracts available",
+        "Milestone dependency M18 contracts available",
+        "Milestone dependency M19 contracts available",
+        "Milestone dependency M20 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/server/src/main.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M21-REL-SECURITY-0001",
+          "statement": "Module REL/SECURITY compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M21-REL-SECURITY-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement REL SECURITY types and handlers",
+        "Add deterministic unit tests for SECURITY",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify REL SECURITY compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M21-REL-SECURITY-0001",
+            "kind": "unit",
+            "name": "test_rel_security",
+            "status": "existing_verified",
+            "expected_result": "REL SECURITY contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-REL-SECURITY-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/server/src/main.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/server/src/main.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/server/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary REL SECURITY module"
+        },
+        {
+          "path": "apps/server/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M21"
+        }
+      ],
+      "security_considerations": [
+        "Enforce REL/SECURITY capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in REL/SECURITY without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `rel.security` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert REL/SECURITY feature changes in apps/server/src/main.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M21-REL-SECURITY-0001",
+          "kind": "adr",
+          "label": "Context for REL/SECURITY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M21",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M21-REL-SECURITY-0001",
+          "kind": "source_file",
+          "label": "Target path apps/server/src/main.rs",
+          "uri": "apps/server/src/main.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-rel",
+      "labels": [
+        "f",
+        "m21",
+        "rel"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M21-REL-RELEASE-0001",
+      "title": "Build and verify REL RELEASE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P0",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M21",
+      "universe_id": "U01-CORE",
+      "domain_id": "REL",
+      "capability_id": "RELEASE",
+      "requirement_ids": [
+        "CRY-REQ-REL-RELEASE-0001"
+      ],
+      "epic_id": "CRY-EPIC-REL-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M21-REL-SECURITY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement REL capability RELEASE inside apps/server/src/main.rs (Cross-Universe Integration and Production Release).",
+      "problem_statement": "Workspace lacks verified end-to-end REL/RELEASE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M21-REL-RELEASE-0001: Assemble workspace build artifacts, verification proofs, and release notes.",
+      "scope": {
+        "in": [
+          "REL.RELEASE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M04 contracts available",
+        "Milestone dependency M06 contracts available",
+        "Milestone dependency M08 contracts available",
+        "Milestone dependency M10 contracts available",
+        "Milestone dependency M11 contracts available",
+        "Milestone dependency M12 contracts available",
+        "Milestone dependency M14 contracts available",
+        "Milestone dependency M15 contracts available",
+        "Milestone dependency M17 contracts available",
+        "Milestone dependency M18 contracts available",
+        "Milestone dependency M19 contracts available",
+        "Milestone dependency M20 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/server/src/main.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M21-REL-RELEASE-0001",
+          "statement": "Module REL/RELEASE compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M21-REL-RELEASE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement REL RELEASE types and handlers",
+        "Add deterministic unit tests for RELEASE",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify REL RELEASE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M21-REL-RELEASE-0001",
+            "kind": "unit",
+            "name": "test_rel_release",
+            "status": "existing_verified",
+            "expected_result": "REL RELEASE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-REL-RELEASE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/server/src/main.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/server/src/main.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/server/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary REL RELEASE module"
+        },
+        {
+          "path": "apps/server/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M21"
+        }
+      ],
+      "security_considerations": [
+        "Enforce REL/RELEASE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in REL/RELEASE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `rel.release` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert REL/RELEASE feature changes in apps/server/src/main.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M21-REL-RELEASE-0001",
+          "kind": "adr",
+          "label": "Context for REL/RELEASE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M21",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M21-REL-RELEASE-0001",
+          "kind": "source_file",
+          "label": "Target path apps/server/src/main.rs",
+          "uri": "apps/server/src/main.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-f-rel",
+      "labels": [
+        "f",
+        "m21",
+        "rel"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    }
+  ],
+  "decisions_required": [
+    {
+      "id": "ADR-032",
+      "title": "Observability telemetry separation, hash-chained audit, and redaction",
+      "question": "Which verified architecture and boundaries govern observability telemetry separation, hash-chained audit, and redaction?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for observability telemetry separation, hash-chained audit, and redaction",
+        "Deferred external runtime dependency for observability telemetry separation, hash-chained audit, and redaction"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-OBS-AUDITLOG-0001",
+        "CRY-REQ-OBS-COST-0001",
+        "CRY-REQ-OBS-REDACT-0001",
+        "CRY-REQ-OBS-TELEMETRY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M19-OBS-AUDITLOG-0001",
+        "CRY-M19-OBS-COST-0001",
+        "CRY-M19-OBS-REDACT-0001",
+        "CRY-M19-OBS-TELEMETRY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-032-observability-audit-chain-redaction.md"
+    },
+    {
+      "id": "ADR-033",
+      "title": "Desktop, web, server, CLI, and host-agent packaging and signing",
+      "question": "Which verified architecture and boundaries govern desktop, web, server, cli, and host-agent packaging and signing?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for desktop, web, server, cli, and host-agent packaging and signing",
+        "Deferred external runtime dependency for desktop, web, server, cli, and host-agent packaging and signing"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-REL-DRILL-0001",
+        "CRY-REQ-REL-E2E-0001",
+        "CRY-REQ-REL-RELEASE-0001",
+        "CRY-REQ-REL-SECURITY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M21-REL-DRILL-0001",
+        "CRY-M21-REL-E2E-0001",
+        "CRY-M21-REL-RELEASE-0001",
+        "CRY-M21-REL-SECURITY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-033-packaging-updater-and-signing.md"
+    },
+    {
+      "id": "ADR-034",
+      "title": "Backup, restore drills, and disaster recovery RPO/RTO targets",
+      "question": "Which verified architecture and boundaries govern backup, restore drills, and disaster recovery rpo/rto targets?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for backup, restore drills, and disaster recovery rpo/rto targets",
+        "Deferred external runtime dependency for backup, restore drills, and disaster recovery rpo/rto targets"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-REL-DRILL-0001",
+        "CRY-REQ-REL-E2E-0001",
+        "CRY-REQ-REL-RELEASE-0001",
+        "CRY-REQ-REL-SECURITY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M21-REL-DRILL-0001",
+        "CRY-M21-REL-E2E-0001",
+        "CRY-M21-REL-RELEASE-0001",
+        "CRY-M21-REL-SECURITY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-034-backup-restore-and-dr-targets.md"
+    },
+    {
+      "id": "ADR-035",
+      "title": "Local single-user vs self-hosted team synchronization semantics",
+      "question": "Which verified architecture and boundaries govern local single-user vs self-hosted team synchronization semantics?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for local single-user vs self-hosted team synchronization semantics",
+        "Deferred external runtime dependency for local single-user vs self-hosted team synchronization semantics"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-REL-DRILL-0001",
+        "CRY-REQ-REL-E2E-0001",
+        "CRY-REQ-REL-RELEASE-0001",
+        "CRY-REQ-REL-SECURITY-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M21-REL-DRILL-0001",
+        "CRY-M21-REL-E2E-0001",
+        "CRY-M21-REL-RELEASE-0001",
+        "CRY-M21-REL-SECURITY-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-035-local-vs-team-sync-expectations.md"
+    }
+  ],
+  "global_gates": [
+    {
+      "id": "GATE-GLOBAL-SCHEMA",
+      "title": "Master Task Schema & DAG Gate",
+      "description": "validate_master_task.py --allow-implementation exits 0 with 0 unresolved refs and 0 cycles.",
+      "scope": "global",
+      "verification_method": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+      "status": "in_progress",
+      "blocking": true,
+      "evidence_refs": [
+        {
+          "id": "EV-GATE-SCHEMA",
+          "kind": "source_file",
+          "label": "Schema validator script",
+          "uri": ".brain/scripts/validate_master_task.py",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ]
+    },
+    {
+      "id": "GATE-GLOBAL-CARGO",
+      "title": "Rust Workspace Build & Test Gate",
+      "description": "cargo check --workspace --all-targets and cargo test --workspace exit 0.",
+      "scope": "release",
+      "verification_method": "cargo test --workspace",
+      "status": "in_progress",
+      "blocking": true,
+      "evidence_refs": [
+        {
+          "id": "EV-GATE-CARGO",
+          "kind": "source_file",
+          "label": "Workspace Cargo.toml",
+          "uri": "Cargo.toml",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ]
+    },
+    {
+      "id": "GATE-GLOBAL-WEB",
+      "title": "Web Dashboard Typecheck, Build & Test Gate",
+      "description": "bun --cwd apps/web run typecheck, test, and build all exit 0.",
+      "scope": "release",
+      "verification_method": "bun --cwd apps/web run build",
+      "status": "in_progress",
+      "blocking": true,
+      "evidence_refs": [
+        {
+          "id": "EV-GATE-WEB",
+          "kind": "source_file",
+          "label": "Web package manifest",
+          "uri": "apps/web/package.json",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ]
+    }
+  ],
+  "deferred_items": [
+    {
+      "id": "DEF-OUTREACH-REF10B",
+      "title": "Unverified AgentReach outreach candidate integration",
+      "reason": "Reference 10b (Outreach Candidate) provenance remains unknown pending verified repository source inspection.",
+      "revisit_condition": "Owner provides verified upstream URL/commit hash for AgentReach outreach module.",
+      "related_requirement_ids": [
+        "CRY-REQ-OUTREACH-INBOX-0001"
+      ]
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "ASM-001",
+      "statement": "Pure-Rust cached dependencies in Z:\\.cargo\\registry\\cache satisfy offline compilation without external C toolchains.",
+      "evidence_status": "inferred",
+      "impact": "medium",
+      "owner": "coordinator",
+      "related_requirement_ids": [
+        "CRY-REQ-CORE-IDENTITY-0001"
+      ]
+    },
+    {
+      "id": "ASM-002",
+      "statement": "Frontend build and test execution always uses bun 1.4.5 instead of broken nvm npm shim on Windows.",
+      "evidence_status": "inferred",
+      "impact": "medium",
+      "owner": "coordinator",
+      "related_requirement_ids": [
+        "CRY-REQ-DESKTOP-WEBUI-0001"
+      ]
+    }
+  ],
+  "unresolved_questions": [
+    {
+      "id": "UQ-001",
+      "question": "Which verified repository backs AgentReach outreach (ref-10b) before enabling live campaign dispatch?",
+      "why_blocking": "Live external outreach sending cannot enable unverified third-party adapters.",
+      "blocking_scope": "epic",
+      "suggested_owner": "owner",
+      "related_ids": [
+        "CRY-REQ-OUTREACH-INBOX-0001"
+      ]
+    }
+  ]
+}

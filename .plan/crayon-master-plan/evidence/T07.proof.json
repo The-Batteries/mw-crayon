@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W1/T07",
+  "code": "T07",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python -c \"import glob; files=glob.glob('.brain/decisions/ADR-*.md'); assert len(files)==35\"",
+      "exit_code": 0,
+      "duration_ms": 199,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "ADR-019 through ADR-035 and README.md exist with Status proposed",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T16:54:20.467Z",
+  "envelope_sha256": "0349749574344feab8abe7a3ba36084b639f8efeeed28df1d714969451ef528b"
+}

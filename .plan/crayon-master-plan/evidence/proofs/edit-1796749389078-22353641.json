@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\crates\\crayon-network\\src\\radius\\mod.rs",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "43ef289011eb44dee09826a8a11663740bea82bb4f94a74b5a17bd7754834663",
+    "length": 128
+  },
+  "timestamp": "2026-12-08T17:03:09.077Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W4/T26"
+}

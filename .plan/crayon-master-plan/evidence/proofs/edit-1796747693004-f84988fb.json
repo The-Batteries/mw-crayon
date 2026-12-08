@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\.brain\\batches\\_build_contract.py",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "1e1e0d6f5105eea4f0c550e9e9522d5a26861b57b98792ba2d99328285683be6",
+    "length": 22216
+  },
+  "timestamp": "2026-12-08T16:34:53.004Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W4/T35"
+}

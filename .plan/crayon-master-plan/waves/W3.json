@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W3",
+  "title": "Merge, Validation, Reports and Audit",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W3/T14",
+      "code": "T14",
+      "kind": "task",
+      "title": "Merge batches, validate master_task.json, and export reports",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/master_task.json",
+          ".brain/master_task_generation_report.md",
+          ".brain/requirement_coverage.csv"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W3.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "master_task.json and exported reports pass schema and semantic validation"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T14",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T14.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W3/T15",
+      "code": "T15",
+      "kind": "task",
+      "title": "Run cross-family hostile audit on merged master_task.json",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "deep",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/capability_tree.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W3.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/test_validator.py",
+            "expected_exit_code": 0
+          },
+          {
+            "cmd": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "Cross-family auditor certifies UNBROKEN across all schema and semantic checks"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T15",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T15.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W3/T36",
+      "code": "T36",
+      "kind": "task",
+      "title": "Sync validator blueprint version 2.1.0 and W2 verify flags",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/scripts/validate_master_task.py",
+          ".plan/crayon-master-plan/waves/W2.json",
+          ".plan/crayon-master-plan/specs/W3.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W3.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/test_validator.py",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "validate_master_task.py accepts 2.0.0 and 2.1.0 and W2 verify commands exit 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T36",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T36.proof.json"
+      }
+    }
+  ]
+}

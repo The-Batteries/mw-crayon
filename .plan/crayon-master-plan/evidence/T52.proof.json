@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W9/T52",
+  "code": "T52",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "bun run --cwd apps/web typecheck",
+      "exit_code": 0,
+      "duration_ms": 4807,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    },
+    {
+      "cmd": "bun run --cwd apps/web build",
+      "exit_code": 0,
+      "duration_ms": 2253,
+      "stdout_sha256": "da8d9a279b97af1250833cd0f11d528450fa1bc9433b4e785d6725dd0d83f4a0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\u001b[36mvite v6.4.6 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m✓\u001b[39m 61 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                 \u001b[39m\u001b[1m\u001b[2m  0.53 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  0.35 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[35massets/index-DJo_GOBx.css  \u001b[39m\u001b[1m\u001b[2m 44.97 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  7.82 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[36massets/in"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "apps/web typecheck, 10+ bun tests, and vite build exit 0 with live API wiring",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:43:17.105Z",
+  "envelope_sha256": "e41252488d2dc0e9dc0c080f893596969544a1f772dc6996552c20e8240a0263"
+}

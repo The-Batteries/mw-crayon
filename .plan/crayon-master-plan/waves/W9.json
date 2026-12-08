@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W9",
+  "title": "Live Web Integration and Master Task Sync",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W9/T52",
+      "code": "T52",
+      "kind": "task",
+      "title": "Wire apps/web API client, MoonWitness SVG chrome, and expanded tests",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/web/src/lib/api.ts",
+          "apps/web/src/App.tsx",
+          "apps/web/src/features/UniverseViews.tsx"
+        ],
+        "owner_globs": [
+          "apps/web/src/__tests__/App.test.tsx"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W9.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "bun run --cwd apps/web typecheck",
+            "expected_exit_code": 0
+          },
+          {
+            "cmd": "bun run --cwd apps/web build",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "apps/web typecheck, 10+ bun tests, and vite build exit 0 with live API wiring"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T52",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T52.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W9/T53",
+      "code": "T53",
+      "kind": "task",
+      "title": "Reconcile batches and regenerate master_task.json and reports",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/batches/batch_a.json",
+          ".brain/batches/batch_b.json",
+          ".brain/batches/batch_c.json"
+        ],
+        "owner_globs": [
+          ".brain/batches/batch_d.json",
+          ".brain/batches/batch_e.json",
+          ".brain/batches/batch_f.json",
+          ".brain/master_task.json",
+          ".brain/master_task_generation_report.md",
+          ".brain/requirement_coverage.csv",
+          ".brain/audit/capability_tree.md"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W9.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "Merged master_task.json and exported reports reflect Phase 2 with 0 validation errors"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T53",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T53.proof.json"
+      }
+    }
+  ]
+}

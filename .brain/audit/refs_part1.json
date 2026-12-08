@@ -1,0 +1,385 @@
+{
+  "inspection_date": "2026-12-08",
+  "references": [
+    {
+      "id": "ref-01-loco-rs",
+      "name": "Loco.rs",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/loco-rs/loco",
+      "upstream_org_repo": "loco-rs/loco",
+      "fork_parent_and_lineage": "original_upstream (fork: false, parent: null)",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "master",
+      "inspection_date": "2026-12-08",
+      "license": "Apache-2.0",
+      "license_caveats": "Permissive Apache-2.0; requires NOTICE/license preservation on redistribution.",
+      "runtime_languages": ["Rust"],
+      "key_modules_and_interfaces": [
+        "Axum-based HTTP router and controllers",
+        "SeaORM database layer and migrations",
+        "Background workers and schedulers",
+        "CLI scaffolding and environment config"
+      ],
+      "documented_vs_verified_behavior": "Verified via GitHub API and docs as a Rust full-stack web framework (master branch, Apache-2.0). Latest release tag unverified due to GitHub API rate limit.",
+      "security_concerns": [
+        "Default session/JWT secrets must be overridden in production",
+        "CORS and middleware hardening required for local/remote daemon exposure"
+      ],
+      "concepts_to_adopt": [
+        "Structured Rust backend layout (controllers, workers, config)",
+        "Background job queue and migration conventions"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Full web-app scaffolding/templating not needed for local desktop daemon",
+        "Heavy ORM coupling if SQLite direct/sqlx suffices"
+      ],
+      "classification": "protocol_or_library",
+      "evidence_status": "verified_source",
+      "source_urls": [
+        "https://github.com/loco-rs/loco",
+        "https://loco.rs/docs/"
+      ]
+    },
+    {
+      "id": "ref-02-dioxus-desktop",
+      "name": "Dioxus Desktop",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/DioxusLabs/dioxus",
+      "upstream_org_repo": "DioxusLabs/dioxus",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "0.7.x",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT OR Apache-2.0",
+      "license_caveats": "Dual-licensed under MIT or Apache-2.0; user may choose either.",
+      "runtime_languages": ["Rust"],
+      "key_modules_and_interfaces": [
+        "dioxus-desktop (WebView/WRY + Tao windowing)",
+        "RSX declarative UI macro and reactive signals",
+        "Cross-platform desktop/web/mobile renderer"
+      ],
+      "documented_vs_verified_behavior": "Verified via docs and GitHub references as dual-licensed MIT/Apache-2.0 Rust UI framework with 0.7 desktop guide. Exact patch tag unverified.",
+      "security_concerns": [
+        "Embedded WebView (WRY) inherits OS WebView security surface",
+        "IPC bridge between Rust backend and WebView must enforce strict origin/command boundaries"
+      ],
+      "concepts_to_adopt": [
+        "Native Rust desktop shell with reactive state signals",
+        "Single-binary desktop distribution without Electron bloat"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Mobile/SSR targets deferred for initial desktop-first build"
+      ],
+      "classification": "protocol_or_library",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/DioxusLabs/dioxus",
+        "https://dioxuslabs.com/learn/0.7/guides/platforms/desktop/"
+      ]
+    },
+    {
+      "id": "ref-03-bifrost",
+      "name": "Bifrost",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/maximhq/bifrost",
+      "upstream_org_repo": "maximhq/bifrost",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "Apache-2.0",
+      "license_caveats": "Permissive Apache-2.0; requires license/notice retention.",
+      "runtime_languages": ["Go"],
+      "key_modules_and_interfaces": [
+        "Multi-provider LLM routing and failover",
+        "Load balancing and semantic caching",
+        "MCP (Model Context Protocol) gateway integration"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as Go-based Apache-2.0 AI/LLM/MCP gateway by maximhq. Exact release tag and commit unverified.",
+      "security_concerns": [
+        "Centralized API key storage requires encrypted vault/keychain",
+        "Semantic caching can leak cross-tenant or cross-session prompt data if not isolated"
+      ],
+      "concepts_to_adopt": [
+        "Provider failover and load-balancing architecture",
+        "Unified MCP gateway mediation pattern"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Go runtime dependency for core Rust daemon (adopt architecture, build native or optional external)"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/maximhq/bifrost"
+      ]
+    },
+    {
+      "id": "ref-04-omniroute",
+      "name": "OmniRoute",
+      "reference_status": "partially_verified",
+      "canonical_url": "https://github.com/artzy/OmniRoute",
+      "upstream_org_repo": "artzy/OmniRoute",
+      "fork_parent_and_lineage": "lineage_ambiguous: associated with community forks/releases (e.g., cheaper-inference/OmniRoute, originally created by Diego Souza); exact fork parent of artzy/OmniRoute unverified due to GitHub API rate limit",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "MIT license verified on OmniRoute documentation; exact LICENSE file in artzy/OmniRoute fork unverified.",
+      "runtime_languages": ["unknown"],
+      "key_modules_and_interfaces": [
+        "OpenAI-compatible unified API endpoint",
+        "Multi-provider LLM routing, load balancing, and auto-fallback",
+        "Coding agent integration (Claude Code, Cursor, Cline, Codex)"
+      ],
+      "documented_vs_verified_behavior": "Documented as MIT-licensed OpenAI-compatible multi-provider router. Exact artzy/OmniRoute fork lineage, primary language, and latest tag unverified.",
+      "security_concerns": [
+        "Fork provenance ambiguity across multiple GitHub orgs",
+        "Routing through free/third-party tiers risks prompt data exposure and ToS violations"
+      ],
+      "concepts_to_adopt": [
+        "Single OpenAI-compatible local proxy endpoint with automatic fallback chains"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Direct dependency on unverified community fork",
+        "Unvetted free-tier scraping/aggregation"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/artzy/OmniRoute"
+      ]
+    },
+    {
+      "id": "ref-05-magpie",
+      "name": "Magpie",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/yetone/magpie",
+      "upstream_org_repo": "yetone/magpie",
+      "fork_parent_and_lineage": "original_upstream (companion release repo: yetone/magpie-releases)",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": ["Go", "TypeScript", "JavaScript"],
+      "key_modules_and_interfaces": [
+        "Go backend core logic",
+        "CLI/TUI and web/desktop UI",
+        "Cross-platform release pipeline (yetone/magpie-releases)"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed Go + JS/TS project by yetone with automated cross-platform releases. Exact latest tag unverified.",
+      "security_concerns": [
+        "External binary distribution requires checksum/signature verification"
+      ],
+      "concepts_to_adopt": [
+        "Cross-platform CLI/TUI + UI distribution workflow"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Direct runtime coupling to Go/JS stack where native Rust is targeted"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/yetone/magpie"
+      ]
+    },
+    {
+      "id": "ref-06-freellmapi",
+      "name": "FreeLLMAPI",
+      "reference_status": "partially_verified",
+      "canonical_url": "https://github.com/valorisa/FreeLLMAPI",
+      "upstream_org_repo": "valorisa/FreeLLMAPI (candidate 1); Pendia/FreeLLMAPI (candidate 2); upstream lineage: tashfeenahmed/freellmapi",
+      "fork_parent_and_lineage": "fork_lineage_ambiguous: original project attributed to tashfeenahmed/freellmapi (Tashfeen Ahmed); both valorisa/FreeLLMAPI and Pendia/FreeLLMAPI appear as forks/mirrors/derivatives. Direct parent-child graph unverified due to GitHub API rate limit.",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "MIT License requires retaining original copyright notice (Tashfeen Ahmed / original authors) across forks.",
+      "runtime_languages": ["unknown"],
+      "key_modules_and_interfaces": [
+        "Free-tier LLM API aggregation/directory/proxy"
+      ],
+      "documented_vs_verified_behavior": "Verified MIT license and original author attribution (tashfeenahmed/freellmapi). Divergence between valorisa/FreeLLMAPI and Pendia/FreeLLMAPI forks could not be diffed live.",
+      "security_concerns": [
+        "Fork ambiguity and supply-chain risk across unverified mirrors",
+        "Free-tier LLM providers often log prompts for training and impose unstable rate limits"
+      ],
+      "concepts_to_adopt": [
+        "Provider capability/tier metadata cataloging"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Bundling unverified fork code or relying on unstable free-tier endpoints for core workflows"
+      ],
+      "classification": "deferred",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/valorisa/FreeLLMAPI",
+        "https://github.com/Pendia/FreeLLMAPI"
+      ]
+    },
+    {
+      "id": "ref-07-9router",
+      "name": "9router",
+      "reference_status": "partially_verified",
+      "canonical_url": "https://github.com/decolua/9router",
+      "upstream_org_repo": "decolua/9router",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": ["unknown"],
+      "key_modules_and_interfaces": [
+        "AI routing gateway and token-saving proxy"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed open-source AI routing gateway and token saver at decolua/9router. Exact language, modules, and release tag unverified.",
+      "security_concerns": [
+        "Proxy sits in the path of all LLM prompts and credentials; requires local-only binding and audit"
+      ],
+      "concepts_to_adopt": [
+        "Token-budget / cost-aware routing heuristics"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Direct runtime dependency until source code and language stack are audited"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/decolua/9router"
+      ]
+    },
+    {
+      "id": "ref-08-opencode",
+      "name": "OpenCode",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/anomalyco/opencode",
+      "upstream_org_repo": "anomalyco/opencode",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": ["TypeScript", "Rust"],
+      "key_modules_and_interfaces": [
+        "Open-source AI coding agent",
+        "Terminal (TUI), desktop, and mobile client surfaces",
+        "Rust components (e.g., opencode-rune)"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed TypeScript (+ Rust components) AI coding agent by anomalyco. Exact latest release tag unverified.",
+      "security_concerns": [
+        "Autonomous code execution and filesystem access require sandboxing and explicit approval gates"
+      ],
+      "concepts_to_adopt": [
+        "Multi-surface coding agent UX (TUI + desktop)",
+        "Hybrid TypeScript/Rust performance boundary patterns"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Mobile client surface deferred"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/anomalyco/opencode",
+        "https://opencode.ai"
+      ]
+    },
+    {
+      "id": "ref-09-paperclip",
+      "name": "Paperclip",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/paperclipai/paperclip",
+      "upstream_org_repo": "paperclipai/paperclip",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": ["unknown"],
+      "key_modules_and_interfaces": [
+        "Orchestration platform for managing AI agent teams",
+        "Commit-driven calendar-based release pipeline (YYYY.MDD.P)"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed AI agent team orchestration platform at paperclipai/paperclip with CalVer-style SemVer releases. Exact language stack and latest tag unverified.",
+      "security_concerns": [
+        "Multi-agent orchestration requires strict per-agent permission scoping and audit trails"
+      ],
+      "concepts_to_adopt": [
+        "Agent team orchestration and lifecycle tracking concepts"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Replacing native Crayon/TaskOS orchestration with an external platform"
+      ],
+      "classification": "deferred",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/paperclipai/paperclip"
+      ]
+    },
+    {
+      "id": "ref-10a-agentreach-remote-coding",
+      "name": "AgentReach (Remote Coding Candidate)",
+      "reference_status": "verified",
+      "canonical_url": "https://github.com/bojieli/agentreach",
+      "upstream_org_repo": "bojieli/agentreach",
+      "fork_parent_and_lineage": "original_upstream",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "MIT",
+      "license_caveats": "Permissive MIT license.",
+      "runtime_languages": ["Go"],
+      "key_modules_and_interfaces": [
+        "cmd/reach CLI binary",
+        "SSH-accessible remote execution bridge without placing local agent binary or API keys on remote server"
+      ],
+      "documented_vs_verified_behavior": "Verified via search/docs as MIT-licensed Go tool (bojieli/agentreach) for pointing coding agents at SSH-accessible boxes while keeping API keys local. Exact latest tag unverified.",
+      "security_concerns": [
+        "SSH tunneling and remote command execution require strict host-key verification and least-privilege remote accounts"
+      ],
+      "concepts_to_adopt": [
+        "Keep API keys and agent binaries local while executing commands over SSH on remote hosts"
+      ],
+      "concepts_to_reject_or_defer": [
+        "Conflating with social/outreach Agent-Reach tools (kept strictly separate per BLUEPRINT §2.2 & §20.1)"
+      ],
+      "classification": "optional_external_provider",
+      "evidence_status": "verified_docs",
+      "source_urls": [
+        "https://github.com/bojieli/agentreach"
+      ]
+    },
+    {
+      "id": "ref-10b-agentreach-outreach",
+      "name": "AgentReach (Outreach Candidate)",
+      "reference_status": "unresolved",
+      "canonical_url": "unknown",
+      "upstream_org_repo": "unresolved (candidate: Panniantong/Agent-Reach is a social/internet-access CLI skill, not a confirmed canonical outreach automation upstream; agentreacher/skills also exists)",
+      "fork_parent_and_lineage": "unresolved",
+      "latest_tag_or_release": "unknown",
+      "commit_or_branch_inspected": "unknown",
+      "inspection_date": "2026-12-08",
+      "license": "unknown",
+      "license_caveats": "Cannot verify license until canonical upstream repository is unambiguously confirmed.",
+      "runtime_languages": ["unknown"],
+      "key_modules_and_interfaces": [
+        "unresolved (Panniantong/Agent-Reach provides multi-platform social/web reading CLI for agents, not confirmed as canonical outreach target)"
+      ],
+      "documented_vs_verified_behavior": "Canonical upstream for an 'AgentReach' outreach tool could not be unambiguously verified; search surfaced Panniantong/Agent-Reach (social/web reading CLI) and agentreacher/skills. Marked unresolved per BLUEPRINT §2.2.",
+      "security_concerns": [
+        "Unverified upstream provenance; social/outreach automation carries account-ban, scraping-ToS, and credential-exposure risks"
+      ],
+      "concepts_to_adopt": [],
+      "concepts_to_reject_or_defer": [
+        "Do not integrate or depend on unverified outreach candidate until canonical upstream is resolved"
+      ],
+      "classification": "deferred",
+      "evidence_status": "unknown",
+      "source_urls": [
+        "https://github.com/Panniantong/Agent-Reach"
+      ]
+    }
+  ]
+}

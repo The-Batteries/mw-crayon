@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Edit",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\crates\\crayon-work\\Cargo.toml",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "timestamp": "2026-12-08T17:20:19.019Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W5/T56"
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W12",
+  "title": "Live Full-Stack Web-to-Server Integration and Zero-Warning Manifests",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W12/T62",
+      "code": "T62",
+      "kind": "task",
+      "title": "Add GET /api/v1/universes/{id} endpoint and align Vite proxy to 127.0.0.1:4040",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "apps/server/src/routes.rs",
+          "apps/server/src/main.rs",
+          "apps/web/vite.config.ts"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W12.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-server --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T62 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T62",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T62.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W12/T63",
+      "code": "T63",
+      "kind": "task",
+      "title": "Clean remaining unused workspace and member Cargo.toml dependencies",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "Cargo.toml",
+          "crates/crayon-agent/Cargo.toml",
+          "crates/crayon-business/Cargo.toml"
+        ],
+        "owner_globs": [
+          "crates/crayon-knowledge/Cargo.toml",
+          "crates/crayon-work/Cargo.toml",
+          "crates/crayon-network/Cargo.toml",
+          "apps/cli/Cargo.toml",
+          "apps/host-agent/Cargo.toml",
+          "apps/server/Cargo.toml"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W12.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test --workspace --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T63 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T63",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T63.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W12/T64",
+      "code": "T64",
+      "kind": "task",
+      "title": "Run live full-stack Rust server + Vite web browser E2E verification",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/phase3_fullstack_e2e.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W12.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "bun run --cwd apps/web build",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "T64 verification command exits 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T64",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T64.proof.json"
+      }
+    }
+  ]
+}

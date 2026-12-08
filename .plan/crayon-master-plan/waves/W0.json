@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W0",
+  "title": "Wave 0",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W0/T01",
+      "code": "T01",
+      "kind": "task",
+      "title": "Audit repository baseline and host toolchain",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/repository_audit.json",
+          ".brain/audit/repository_audit.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W0.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"import json; d=json.load(open('.brain/audit/repository_audit.json',encoding='utf-8')); assert len(d)>=1\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "repository_audit.json and repository_audit.md exist with SHA256 hashes and toolchain outputs"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T01",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T01.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W0/T02",
+      "code": "T02",
+      "kind": "task",
+      "title": "Audit reference provenance part 1 (Refs 1-10)",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/refs_part1.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W0.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"import json; d=json.load(open('.brain/audit/refs_part1.json',encoding='utf-8')); assert len(d['references'])>=10\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "refs_part1.json parses and covers Refs 1 through 10 with AgentReach outreach status"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T02",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T02.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W0/T03",
+      "code": "T03",
+      "kind": "task",
+      "title": "Audit reference provenance part 2 (Refs 11-20 and RFCs)",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "fast",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/refs_part2.json"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W0.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"import json; d=json.load(open('.brain/audit/refs_part2.json',encoding='utf-8')); assert len(d['references'])>=10\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "refs_part2.json parses and covers Refs 11 through 20 plus RADIUS RFC status"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T03",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T03.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W0/T04",
+      "code": "T04",
+      "kind": "task",
+      "title": "Build schema and semantic validator, merger, exporter, and tests",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R1",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/scripts/merge_batches.py",
+          ".brain/scripts/validate_master_task.py",
+          ".brain/scripts/test_validator.py"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W0.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/test_validator.py",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "test_validator.py passes all positive and negative unit tests with exit code 0"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T04",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T04.proof.json"
+      }
+    }
+  ]
+}

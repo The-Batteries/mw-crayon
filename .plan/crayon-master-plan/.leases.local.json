@@ -1,0 +1,14 @@
+{
+  "leases": [
+    {
+      "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W14/T73",
+      "agentRuntime": "cli",
+      "sessionId": "cli-1796756848262",
+      "modelTier": "fast",
+      "acquiredAt": "2026-12-08T19:07:28.262Z",
+      "expiresAt": "2026-12-08T19:22:28.262Z",
+      "renewedAt": "2026-12-08T19:07:28.262Z"
+    }
+  ],
+  "updatedAt": "2026-12-08T19:07:28.280Z"
+}

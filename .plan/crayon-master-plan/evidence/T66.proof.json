@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W13/T66",
+  "code": "T66",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-cli --offline",
+      "exit_code": 0,
+      "duration_ms": 620,
+      "stdout_sha256": "20697266961eeeaeed28ae326cc23913ccb3047ff899ca0617426db56e039eae",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 9 tests\ntest tests::doctor_reports_ready_kernel ... ok\ntest tests::json_output_for_invalid_addon_is_an_error ... ok\ntest tests::status_reports_all_universes ... ok\ntest tests::universes_lists_twelve_ids ... ok\ntest tests::cli_parses_and_validates_addon_ids ... ok\ntest tests::check_permission_validates_forms ... ok\ntest tests::json_flag_is_global_and_applies_to_commands ... ok\ntest tests::"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T66 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:42:39.014Z",
+  "envelope_sha256": "88bd5529095bc51e2f2874de180793b3a792d67bb53abcdbc00f600da2983203"
+}

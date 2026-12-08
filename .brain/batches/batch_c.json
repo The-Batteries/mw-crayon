@@ -1,0 +1,3334 @@
+{
+  "milestones": [],
+  "requirements": [
+    {
+      "id": "CRY-REQ-WORK-PROJECT-0001",
+      "title": "Implement WORK PROJECT capability in M09",
+      "universe_id": "U06-WORK",
+      "domain_id": "WORK",
+      "capability_id": "PROJECT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic WORK/PROJECT contract in crates/crayon-work/src/lib.rs as part of Project and Task Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Project containers, work items, acyclic dependency DAG checks, and lease assignment across U06-WORK.",
+      "scope_in": [
+        "WORK.PROJECT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M09"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-WORK-PROJECT-0001",
+          "statement": "WORK PROJECT exposes typed contracts in crates/crayon-work/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M09-WORK-PROJECT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-WORK-PROJECT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 WORK/PROJECT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M09/WORK",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-018"
+      ],
+      "task_ids": [
+        "CRY-M09-WORK-PROJECT-0001"
+      ],
+      "milestone_id": "M09",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-WORK-WORKITEM-0001",
+      "title": "Implement WORK WORKITEM capability in M09",
+      "universe_id": "U06-WORK",
+      "domain_id": "WORK",
+      "capability_id": "WORKITEM",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic WORK/WORKITEM contract in crates/crayon-work/src/lib.rs as part of Project and Task Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Project containers, work items, acyclic dependency DAG checks, and lease assignment across U06-WORK.",
+      "scope_in": [
+        "WORK.WORKITEM data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M09"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-WORK-WORKITEM-0001",
+          "statement": "WORK WORKITEM exposes typed contracts in crates/crayon-work/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M09-WORK-WORKITEM-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-WORK-WORKITEM-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 WORK/WORKITEM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M09/WORK",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-018"
+      ],
+      "task_ids": [
+        "CRY-M09-WORK-WORKITEM-0001"
+      ],
+      "milestone_id": "M09",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-WORK-DAG-0001",
+      "title": "Implement WORK DAG capability in M09",
+      "universe_id": "U06-WORK",
+      "domain_id": "WORK",
+      "capability_id": "DAG",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic WORK/DAG contract in crates/crayon-work/src/lib.rs as part of Project and Task Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Project containers, work items, acyclic dependency DAG checks, and lease assignment across U06-WORK.",
+      "scope_in": [
+        "WORK.DAG data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M09"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-WORK-DAG-0001",
+          "statement": "WORK DAG exposes typed contracts in crates/crayon-work/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M09-WORK-DAG-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-WORK-DAG-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 WORK/DAG",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M09/WORK",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-018"
+      ],
+      "task_ids": [
+        "CRY-M09-WORK-DAG-0001"
+      ],
+      "milestone_id": "M09",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-WORK-ASSIGN-0001",
+      "title": "Implement WORK ASSIGN capability in M09",
+      "universe_id": "U06-WORK",
+      "domain_id": "WORK",
+      "capability_id": "ASSIGN",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic WORK/ASSIGN contract in crates/crayon-work/src/lib.rs as part of Project and Task Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Project containers, work items, acyclic dependency DAG checks, and lease assignment across U06-WORK.",
+      "scope_in": [
+        "WORK.ASSIGN data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M09"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-WORK-ASSIGN-0001",
+          "statement": "WORK ASSIGN exposes typed contracts in crates/crayon-work/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M09-WORK-ASSIGN-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-WORK-ASSIGN-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 WORK/ASSIGN",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M09/WORK",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-018"
+      ],
+      "task_ids": [
+        "CRY-M09-WORK-ASSIGN-0001"
+      ],
+      "milestone_id": "M09",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-KNOW-VAULT-0001",
+      "title": "Implement KNOW VAULT capability in M10",
+      "universe_id": "U07-KNOWLEDGE",
+      "domain_id": "KNOW",
+      "capability_id": "VAULT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic KNOW/VAULT contract in crates/crayon-knowledge/src/lib.rs as part of Knowledge Workspace.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Markdown vault with persistent doc_id, inverted full-text index, and retrieval gate across U07-KNOWLEDGE.",
+      "scope_in": [
+        "KNOW.VAULT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M10"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-KNOW-VAULT-0001",
+          "statement": "KNOW VAULT exposes typed contracts in crates/crayon-knowledge/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M10-KNOW-VAULT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-KNOW-VAULT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 KNOW/VAULT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M10/KNOW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-020",
+        "ADR-021"
+      ],
+      "task_ids": [
+        "CRY-M10-KNOW-VAULT-0001"
+      ],
+      "milestone_id": "M10",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-KNOW-MARKDOWN-0001",
+      "title": "Implement KNOW MARKDOWN capability in M10",
+      "universe_id": "U07-KNOWLEDGE",
+      "domain_id": "KNOW",
+      "capability_id": "MARKDOWN",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic KNOW/MARKDOWN contract in crates/crayon-knowledge/src/lib.rs as part of Knowledge Workspace.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Markdown vault with persistent doc_id, inverted full-text index, and retrieval gate across U07-KNOWLEDGE.",
+      "scope_in": [
+        "KNOW.MARKDOWN data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M10"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-KNOW-MARKDOWN-0001",
+          "statement": "KNOW MARKDOWN exposes typed contracts in crates/crayon-knowledge/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M10-KNOW-MARKDOWN-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-KNOW-MARKDOWN-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 KNOW/MARKDOWN",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M10/KNOW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-020",
+        "ADR-021"
+      ],
+      "task_ids": [
+        "CRY-M10-KNOW-MARKDOWN-0001"
+      ],
+      "milestone_id": "M10",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-KNOW-INDEX-0001",
+      "title": "Implement KNOW INDEX capability in M10",
+      "universe_id": "U07-KNOWLEDGE",
+      "domain_id": "KNOW",
+      "capability_id": "INDEX",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic KNOW/INDEX contract in crates/crayon-knowledge/src/lib.rs as part of Knowledge Workspace.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Markdown vault with persistent doc_id, inverted full-text index, and retrieval gate across U07-KNOWLEDGE.",
+      "scope_in": [
+        "KNOW.INDEX data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M10"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-KNOW-INDEX-0001",
+          "statement": "KNOW INDEX exposes typed contracts in crates/crayon-knowledge/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M10-KNOW-INDEX-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-KNOW-INDEX-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 KNOW/INDEX",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M10/KNOW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-020",
+        "ADR-021"
+      ],
+      "task_ids": [
+        "CRY-M10-KNOW-INDEX-0001"
+      ],
+      "milestone_id": "M10",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-KNOW-CONTEXT-0001",
+      "title": "Implement KNOW CONTEXT capability in M10",
+      "universe_id": "U07-KNOWLEDGE",
+      "domain_id": "KNOW",
+      "capability_id": "CONTEXT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic KNOW/CONTEXT contract in crates/crayon-knowledge/src/lib.rs as part of Knowledge Workspace.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Markdown vault with persistent doc_id, inverted full-text index, and retrieval gate across U07-KNOWLEDGE.",
+      "scope_in": [
+        "KNOW.CONTEXT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M10"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-KNOW-CONTEXT-0001",
+          "statement": "KNOW CONTEXT exposes typed contracts in crates/crayon-knowledge/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M10-KNOW-CONTEXT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-KNOW-CONTEXT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 KNOW/CONTEXT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M10/KNOW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-020",
+        "ADR-021"
+      ],
+      "task_ids": [
+        "CRY-M10-KNOW-CONTEXT-0001"
+      ],
+      "milestone_id": "M10",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-FLOW-GRAPH-0001",
+      "title": "Implement FLOW GRAPH capability in M11",
+      "universe_id": "U05-AUTOMATION",
+      "domain_id": "FLOW",
+      "capability_id": "GRAPH",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic FLOW/GRAPH contract in crates/crayon-workflow/src/lib.rs as part of Workflow Studio and Durable Runtime.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold DAG workflow definitions, immutable revisions, durable node state, and SSRF guard across U05-AUTOMATION.",
+      "scope_in": [
+        "FLOW.GRAPH data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M11"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-FLOW-GRAPH-0001",
+          "statement": "FLOW GRAPH exposes typed contracts in crates/crayon-workflow/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M11-FLOW-GRAPH-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-FLOW-GRAPH-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 FLOW/GRAPH",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M11/FLOW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-019"
+      ],
+      "task_ids": [
+        "CRY-M11-FLOW-GRAPH-0001"
+      ],
+      "milestone_id": "M11",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-FLOW-REVISION-0001",
+      "title": "Implement FLOW REVISION capability in M11",
+      "universe_id": "U05-AUTOMATION",
+      "domain_id": "FLOW",
+      "capability_id": "REVISION",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic FLOW/REVISION contract in crates/crayon-workflow/src/lib.rs as part of Workflow Studio and Durable Runtime.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold DAG workflow definitions, immutable revisions, durable node state, and SSRF guard across U05-AUTOMATION.",
+      "scope_in": [
+        "FLOW.REVISION data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M11"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-FLOW-REVISION-0001",
+          "statement": "FLOW REVISION exposes typed contracts in crates/crayon-workflow/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M11-FLOW-REVISION-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-FLOW-REVISION-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 FLOW/REVISION",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M11/FLOW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-019"
+      ],
+      "task_ids": [
+        "CRY-M11-FLOW-REVISION-0001"
+      ],
+      "milestone_id": "M11",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-FLOW-DURABLE-0001",
+      "title": "Implement FLOW DURABLE capability in M11",
+      "universe_id": "U05-AUTOMATION",
+      "domain_id": "FLOW",
+      "capability_id": "DURABLE",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic FLOW/DURABLE contract in crates/crayon-workflow/src/lib.rs as part of Workflow Studio and Durable Runtime.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold DAG workflow definitions, immutable revisions, durable node state, and SSRF guard across U05-AUTOMATION.",
+      "scope_in": [
+        "FLOW.DURABLE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M11"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-FLOW-DURABLE-0001",
+          "statement": "FLOW DURABLE exposes typed contracts in crates/crayon-workflow/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M11-FLOW-DURABLE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-FLOW-DURABLE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 FLOW/DURABLE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M11/FLOW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-019"
+      ],
+      "task_ids": [
+        "CRY-M11-FLOW-DURABLE-0001"
+      ],
+      "milestone_id": "M11",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-FLOW-SSRF-0001",
+      "title": "Implement FLOW SSRF capability in M11",
+      "universe_id": "U05-AUTOMATION",
+      "domain_id": "FLOW",
+      "capability_id": "SSRF",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic FLOW/SSRF contract in crates/crayon-workflow/src/lib.rs as part of Workflow Studio and Durable Runtime.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold DAG workflow definitions, immutable revisions, durable node state, and SSRF guard across U05-AUTOMATION.",
+      "scope_in": [
+        "FLOW.SSRF data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M11"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-FLOW-SSRF-0001",
+          "statement": "FLOW SSRF exposes typed contracts in crates/crayon-workflow/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M11-FLOW-SSRF-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-FLOW-SSRF-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 FLOW/SSRF",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M11/FLOW",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-019"
+      ],
+      "task_ids": [
+        "CRY-M11-FLOW-SSRF-0001"
+      ],
+      "milestone_id": "M11",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-IDE-BUFFER-0001",
+      "title": "Implement IDE BUFFER capability in M12",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "IDE",
+      "capability_id": "BUFFER",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic IDE/BUFFER contract in apps/cli/src/main.rs as part of Developer Studio / IDE.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Developer IDE buffer store, LSP bridge, git facade, and terminal manager across U04-DEVELOPER.",
+      "scope_in": [
+        "IDE.BUFFER data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M12"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-IDE-BUFFER-0001",
+          "statement": "IDE BUFFER exposes typed contracts in apps/cli/src/main.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M12-IDE-BUFFER-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-IDE-BUFFER-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 IDE/BUFFER",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M12/IDE",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-022"
+      ],
+      "task_ids": [
+        "CRY-M12-IDE-BUFFER-0001"
+      ],
+      "milestone_id": "M12",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-IDE-LSP-0001",
+      "title": "Implement IDE LSP capability in M12",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "IDE",
+      "capability_id": "LSP",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic IDE/LSP contract in apps/cli/src/main.rs as part of Developer Studio / IDE.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Developer IDE buffer store, LSP bridge, git facade, and terminal manager across U04-DEVELOPER.",
+      "scope_in": [
+        "IDE.LSP data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M12"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-IDE-LSP-0001",
+          "statement": "IDE LSP exposes typed contracts in apps/cli/src/main.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M12-IDE-LSP-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-IDE-LSP-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 IDE/LSP",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M12/IDE",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-022"
+      ],
+      "task_ids": [
+        "CRY-M12-IDE-LSP-0001"
+      ],
+      "milestone_id": "M12",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-IDE-GIT-0001",
+      "title": "Implement IDE GIT capability in M12",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "IDE",
+      "capability_id": "GIT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic IDE/GIT contract in apps/cli/src/main.rs as part of Developer Studio / IDE.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Developer IDE buffer store, LSP bridge, git facade, and terminal manager across U04-DEVELOPER.",
+      "scope_in": [
+        "IDE.GIT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M12"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-IDE-GIT-0001",
+          "statement": "IDE GIT exposes typed contracts in apps/cli/src/main.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M12-IDE-GIT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-IDE-GIT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 IDE/GIT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M12/IDE",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-022"
+      ],
+      "task_ids": [
+        "CRY-M12-IDE-GIT-0001"
+      ],
+      "milestone_id": "M12",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-IDE-TERMINAL-0001",
+      "title": "Implement IDE TERMINAL capability in M12",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "IDE",
+      "capability_id": "TERMINAL",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic IDE/TERMINAL contract in apps/cli/src/main.rs as part of Developer Studio / IDE.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Developer IDE buffer store, LSP bridge, git facade, and terminal manager across U04-DEVELOPER.",
+      "scope_in": [
+        "IDE.TERMINAL data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M12"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-IDE-TERMINAL-0001",
+          "statement": "IDE TERMINAL exposes typed contracts in apps/cli/src/main.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M12-IDE-TERMINAL-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-IDE-TERMINAL-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 IDE/TERMINAL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M12/IDE",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-022"
+      ],
+      "task_ids": [
+        "CRY-M12-IDE-TERMINAL-0001"
+      ],
+      "milestone_id": "M12",
+      "not_applicable_reason": null
+    }
+  ],
+  "epics": [
+    {
+      "id": "CRY-EPIC-WORK-0001",
+      "milestone_id": "M09",
+      "domain_id": "WORK",
+      "title": "WORK Domain Execution (M09)",
+      "outcome": "Deliver all 4 verified capabilities for WORK under Project and Task Management.",
+      "requirement_ids": [
+        "CRY-REQ-WORK-PROJECT-0001",
+        "CRY-REQ-WORK-WORKITEM-0001",
+        "CRY-REQ-WORK-DAG-0001",
+        "CRY-REQ-WORK-ASSIGN-0001"
+      ],
+      "task_ids": [
+        "CRY-M09-WORK-PROJECT-0001",
+        "CRY-M09-WORK-WORKITEM-0001",
+        "CRY-M09-WORK-DAG-0001",
+        "CRY-M09-WORK-ASSIGN-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-WORK-0001",
+          "statement": "All requirements in WORK compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M09-WORK-PROJECT-0001",
+            "TST-CRY-M09-WORK-WORKITEM-0001",
+            "TST-CRY-M09-WORK-DAG-0001",
+            "TST-CRY-M09-WORK-ASSIGN-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-KNOW-0001",
+      "milestone_id": "M10",
+      "domain_id": "KNOW",
+      "title": "KNOW Domain Execution (M10)",
+      "outcome": "Deliver all 4 verified capabilities for KNOW under Knowledge Workspace.",
+      "requirement_ids": [
+        "CRY-REQ-KNOW-VAULT-0001",
+        "CRY-REQ-KNOW-MARKDOWN-0001",
+        "CRY-REQ-KNOW-INDEX-0001",
+        "CRY-REQ-KNOW-CONTEXT-0001"
+      ],
+      "task_ids": [
+        "CRY-M10-KNOW-VAULT-0001",
+        "CRY-M10-KNOW-MARKDOWN-0001",
+        "CRY-M10-KNOW-INDEX-0001",
+        "CRY-M10-KNOW-CONTEXT-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-KNOW-0001",
+          "statement": "All requirements in KNOW compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M10-KNOW-VAULT-0001",
+            "TST-CRY-M10-KNOW-MARKDOWN-0001",
+            "TST-CRY-M10-KNOW-INDEX-0001",
+            "TST-CRY-M10-KNOW-CONTEXT-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-FLOW-0001",
+      "milestone_id": "M11",
+      "domain_id": "FLOW",
+      "title": "FLOW Domain Execution (M11)",
+      "outcome": "Deliver all 4 verified capabilities for FLOW under Workflow Studio and Durable Runtime.",
+      "requirement_ids": [
+        "CRY-REQ-FLOW-GRAPH-0001",
+        "CRY-REQ-FLOW-REVISION-0001",
+        "CRY-REQ-FLOW-DURABLE-0001",
+        "CRY-REQ-FLOW-SSRF-0001"
+      ],
+      "task_ids": [
+        "CRY-M11-FLOW-GRAPH-0001",
+        "CRY-M11-FLOW-REVISION-0001",
+        "CRY-M11-FLOW-DURABLE-0001",
+        "CRY-M11-FLOW-SSRF-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-FLOW-0001",
+          "statement": "All requirements in FLOW compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M11-FLOW-GRAPH-0001",
+            "TST-CRY-M11-FLOW-REVISION-0001",
+            "TST-CRY-M11-FLOW-DURABLE-0001",
+            "TST-CRY-M11-FLOW-SSRF-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-IDE-0001",
+      "milestone_id": "M12",
+      "domain_id": "IDE",
+      "title": "IDE Domain Execution (M12)",
+      "outcome": "Deliver all 4 verified capabilities for IDE under Developer Studio / IDE.",
+      "requirement_ids": [
+        "CRY-REQ-IDE-BUFFER-0001",
+        "CRY-REQ-IDE-LSP-0001",
+        "CRY-REQ-IDE-GIT-0001",
+        "CRY-REQ-IDE-TERMINAL-0001"
+      ],
+      "task_ids": [
+        "CRY-M12-IDE-BUFFER-0001",
+        "CRY-M12-IDE-LSP-0001",
+        "CRY-M12-IDE-GIT-0001",
+        "CRY-M12-IDE-TERMINAL-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-IDE-0001",
+          "statement": "All requirements in IDE compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M12-IDE-BUFFER-0001",
+            "TST-CRY-M12-IDE-LSP-0001",
+            "TST-CRY-M12-IDE-GIT-0001",
+            "TST-CRY-M12-IDE-TERMINAL-0001"
+          ]
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "CRY-M09-WORK-PROJECT-0001",
+      "title": "Build and verify WORK PROJECT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M09",
+      "universe_id": "U06-WORK",
+      "domain_id": "WORK",
+      "capability_id": "PROJECT",
+      "requirement_ids": [
+        "CRY-REQ-WORK-PROJECT-0001"
+      ],
+      "epic_id": "CRY-EPIC-WORK-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement WORK capability PROJECT inside crates/crayon-work/src/lib.rs (Project and Task Management).",
+      "problem_statement": "Workspace lacks verified end-to-end WORK/PROJECT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M09-WORK-PROJECT-0001: Organize epics, milestones, and universe containers inside work management store.",
+      "scope": {
+        "in": [
+          "WORK.PROJECT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-work/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M09-WORK-PROJECT-0001",
+          "statement": "Module WORK/PROJECT compiles with zero errors and passes cargo test -p crayon-work.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M09-WORK-PROJECT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement WORK PROJECT types and handlers",
+        "Add deterministic unit tests for PROJECT",
+        "Run `cargo test -p crayon-work`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-work",
+            "status": "verified",
+            "purpose": "Verify WORK PROJECT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M09-WORK-PROJECT-0001",
+            "kind": "unit",
+            "name": "test_work_project",
+            "status": "existing_verified",
+            "expected_result": "WORK PROJECT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-WORK-PROJECT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-work/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-work/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-work/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary WORK PROJECT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce WORK/PROJECT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in WORK/PROJECT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `work.project` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert WORK/PROJECT feature changes in crates/crayon-work/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M09-WORK-PROJECT-0001",
+          "kind": "adr",
+          "label": "Context for WORK/PROJECT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M09",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M09-WORK-PROJECT-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-work/src/lib.rs",
+          "uri": "crates/crayon-work/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-work",
+      "labels": [
+        "c",
+        "m09",
+        "work"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M09-WORK-WORKITEM-0001",
+      "title": "Build and verify WORK WORKITEM module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M09",
+      "universe_id": "U06-WORK",
+      "domain_id": "WORK",
+      "capability_id": "WORKITEM",
+      "requirement_ids": [
+        "CRY-REQ-WORK-WORKITEM-0001"
+      ],
+      "epic_id": "CRY-EPIC-WORK-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M09-WORK-PROJECT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement WORK capability WORKITEM inside crates/crayon-work/src/lib.rs (Project and Task Management).",
+      "problem_statement": "Workspace lacks verified end-to-end WORK/WORKITEM behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M09-WORK-WORKITEM-0001: Track stateful tasks, acceptance criteria, assignees, and priority metadata.",
+      "scope": {
+        "in": [
+          "WORK.WORKITEM API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-work/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M09-WORK-WORKITEM-0001",
+          "statement": "Module WORK/WORKITEM compiles with zero errors and passes cargo test -p crayon-work.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M09-WORK-WORKITEM-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement WORK WORKITEM types and handlers",
+        "Add deterministic unit tests for WORKITEM",
+        "Run `cargo test -p crayon-work`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-work",
+            "status": "verified",
+            "purpose": "Verify WORK WORKITEM compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M09-WORK-WORKITEM-0001",
+            "kind": "unit",
+            "name": "test_work_workitem",
+            "status": "existing_verified",
+            "expected_result": "WORK WORKITEM contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-WORK-WORKITEM-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-work/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-work/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-work/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary WORK WORKITEM module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce WORK/WORKITEM capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in WORK/WORKITEM without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `work.workitem` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert WORK/WORKITEM feature changes in crates/crayon-work/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M09-WORK-WORKITEM-0001",
+          "kind": "adr",
+          "label": "Context for WORK/WORKITEM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M09",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M09-WORK-WORKITEM-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-work/src/lib.rs",
+          "uri": "crates/crayon-work/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-work",
+      "labels": [
+        "c",
+        "m09",
+        "work"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M09-WORK-DAG-0001",
+      "title": "Build and verify WORK DAG module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M09",
+      "universe_id": "U06-WORK",
+      "domain_id": "WORK",
+      "capability_id": "DAG",
+      "requirement_ids": [
+        "CRY-REQ-WORK-DAG-0001"
+      ],
+      "epic_id": "CRY-EPIC-WORK-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M09-WORK-WORKITEM-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement WORK capability DAG inside crates/crayon-work/src/lib.rs (Project and Task Management).",
+      "problem_statement": "Workspace lacks verified end-to-end WORK/DAG behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M09-WORK-DAG-0001: Reject cyclic task edges via Kahn topological sort upon graph mutation.",
+      "scope": {
+        "in": [
+          "WORK.DAG API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-work/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M09-WORK-DAG-0001",
+          "statement": "Module WORK/DAG compiles with zero errors and passes cargo test -p crayon-work.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M09-WORK-DAG-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement WORK DAG types and handlers",
+        "Add deterministic unit tests for DAG",
+        "Run `cargo test -p crayon-work`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-work",
+            "status": "verified",
+            "purpose": "Verify WORK DAG compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M09-WORK-DAG-0001",
+            "kind": "unit",
+            "name": "test_work_dag",
+            "status": "existing_verified",
+            "expected_result": "WORK DAG contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-WORK-DAG-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-work/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-work/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-work/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary WORK DAG module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce WORK/DAG capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in WORK/DAG without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `work.dag` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert WORK/DAG feature changes in crates/crayon-work/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M09-WORK-DAG-0001",
+          "kind": "adr",
+          "label": "Context for WORK/DAG",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M09",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M09-WORK-DAG-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-work/src/lib.rs",
+          "uri": "crates/crayon-work/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-work",
+      "labels": [
+        "c",
+        "m09",
+        "work"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M09-WORK-ASSIGN-0001",
+      "title": "Build and verify WORK ASSIGN module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M09",
+      "universe_id": "U06-WORK",
+      "domain_id": "WORK",
+      "capability_id": "ASSIGN",
+      "requirement_ids": [
+        "CRY-REQ-WORK-ASSIGN-0001"
+      ],
+      "epic_id": "CRY-EPIC-WORK-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M09-WORK-DAG-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement WORK capability ASSIGN inside crates/crayon-work/src/lib.rs (Project and Task Management).",
+      "problem_statement": "Workspace lacks verified end-to-end WORK/ASSIGN behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M09-WORK-ASSIGN-0001: Claim unblocked ready work items atomically for human or agent executors.",
+      "scope": {
+        "in": [
+          "WORK.ASSIGN API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-work/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M09-WORK-ASSIGN-0001",
+          "statement": "Module WORK/ASSIGN compiles with zero errors and passes cargo test -p crayon-work.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M09-WORK-ASSIGN-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement WORK ASSIGN types and handlers",
+        "Add deterministic unit tests for ASSIGN",
+        "Run `cargo test -p crayon-work`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-work",
+            "status": "verified",
+            "purpose": "Verify WORK ASSIGN compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M09-WORK-ASSIGN-0001",
+            "kind": "unit",
+            "name": "test_work_assign",
+            "status": "existing_verified",
+            "expected_result": "WORK ASSIGN contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-WORK-ASSIGN-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-work/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-work/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-work/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary WORK ASSIGN module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce WORK/ASSIGN capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in WORK/ASSIGN without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `work.assign` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert WORK/ASSIGN feature changes in crates/crayon-work/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M09-WORK-ASSIGN-0001",
+          "kind": "adr",
+          "label": "Context for WORK/ASSIGN",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M09",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M09-WORK-ASSIGN-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-work/src/lib.rs",
+          "uri": "crates/crayon-work/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-work",
+      "labels": [
+        "c",
+        "m09",
+        "work"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M10-KNOW-VAULT-0001",
+      "title": "Build and verify KNOW VAULT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M10",
+      "universe_id": "U07-KNOWLEDGE",
+      "domain_id": "KNOW",
+      "capability_id": "VAULT",
+      "requirement_ids": [
+        "CRY-REQ-KNOW-VAULT-0001"
+      ],
+      "epic_id": "CRY-EPIC-KNOW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001",
+        "CRY-M04-DESKTOP-SHELL-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement KNOW capability VAULT inside crates/crayon-knowledge/src/lib.rs (Knowledge Workspace).",
+      "problem_statement": "Workspace lacks verified end-to-end KNOW/VAULT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M10-KNOW-VAULT-0001: Store local markdown notes inside isolated vault directories with path traversal guards.",
+      "scope": {
+        "in": [
+          "KNOW.VAULT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M04 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-knowledge/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M10-KNOW-VAULT-0001",
+          "statement": "Module KNOW/VAULT compiles with zero errors and passes cargo test -p crayon-knowledge.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M10-KNOW-VAULT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement KNOW VAULT types and handlers",
+        "Add deterministic unit tests for VAULT",
+        "Run `cargo test -p crayon-knowledge`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-knowledge",
+            "status": "verified",
+            "purpose": "Verify KNOW VAULT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M10-KNOW-VAULT-0001",
+            "kind": "unit",
+            "name": "test_know_vault",
+            "status": "existing_verified",
+            "expected_result": "KNOW VAULT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-KNOW-VAULT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-knowledge/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-knowledge/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-knowledge/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary KNOW VAULT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce KNOW/VAULT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in KNOW/VAULT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `know.vault` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert KNOW/VAULT feature changes in crates/crayon-knowledge/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M10-KNOW-VAULT-0001",
+          "kind": "adr",
+          "label": "Context for KNOW/VAULT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M10",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M10-KNOW-VAULT-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-knowledge/src/lib.rs",
+          "uri": "crates/crayon-knowledge/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-know",
+      "labels": [
+        "c",
+        "m10",
+        "know"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M10-KNOW-MARKDOWN-0001",
+      "title": "Build and verify KNOW MARKDOWN module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M10",
+      "universe_id": "U07-KNOWLEDGE",
+      "domain_id": "KNOW",
+      "capability_id": "MARKDOWN",
+      "requirement_ids": [
+        "CRY-REQ-KNOW-MARKDOWN-0001"
+      ],
+      "epic_id": "CRY-EPIC-KNOW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M10-KNOW-VAULT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement KNOW capability MARKDOWN inside crates/crayon-knowledge/src/lib.rs (Knowledge Workspace).",
+      "problem_statement": "Workspace lacks verified end-to-end KNOW/MARKDOWN behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M10-KNOW-MARKDOWN-0001: Parse frontmatter metadata, wikilinks, and section headings while preserving doc UUIDs.",
+      "scope": {
+        "in": [
+          "KNOW.MARKDOWN API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M04 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-knowledge/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M10-KNOW-MARKDOWN-0001",
+          "statement": "Module KNOW/MARKDOWN compiles with zero errors and passes cargo test -p crayon-knowledge.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M10-KNOW-MARKDOWN-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement KNOW MARKDOWN types and handlers",
+        "Add deterministic unit tests for MARKDOWN",
+        "Run `cargo test -p crayon-knowledge`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-knowledge",
+            "status": "verified",
+            "purpose": "Verify KNOW MARKDOWN compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M10-KNOW-MARKDOWN-0001",
+            "kind": "unit",
+            "name": "test_know_markdown",
+            "status": "existing_verified",
+            "expected_result": "KNOW MARKDOWN contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-KNOW-MARKDOWN-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-knowledge/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-knowledge/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-knowledge/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary KNOW MARKDOWN module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce KNOW/MARKDOWN capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in KNOW/MARKDOWN without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `know.markdown` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert KNOW/MARKDOWN feature changes in crates/crayon-knowledge/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M10-KNOW-MARKDOWN-0001",
+          "kind": "adr",
+          "label": "Context for KNOW/MARKDOWN",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M10",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M10-KNOW-MARKDOWN-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-knowledge/src/lib.rs",
+          "uri": "crates/crayon-knowledge/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-know",
+      "labels": [
+        "c",
+        "m10",
+        "know"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M10-KNOW-INDEX-0001",
+      "title": "Build and verify KNOW INDEX module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M10",
+      "universe_id": "U07-KNOWLEDGE",
+      "domain_id": "KNOW",
+      "capability_id": "INDEX",
+      "requirement_ids": [
+        "CRY-REQ-KNOW-INDEX-0001"
+      ],
+      "epic_id": "CRY-EPIC-KNOW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M10-KNOW-MARKDOWN-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement KNOW capability INDEX inside crates/crayon-knowledge/src/lib.rs (Knowledge Workspace).",
+      "problem_statement": "Workspace lacks verified end-to-end KNOW/INDEX behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M10-KNOW-INDEX-0001: Maintain inverted lexical term frequencies for millisecond workspace text search.",
+      "scope": {
+        "in": [
+          "KNOW.INDEX API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M04 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-knowledge/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M10-KNOW-INDEX-0001",
+          "statement": "Module KNOW/INDEX compiles with zero errors and passes cargo test -p crayon-knowledge.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M10-KNOW-INDEX-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement KNOW INDEX types and handlers",
+        "Add deterministic unit tests for INDEX",
+        "Run `cargo test -p crayon-knowledge`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-knowledge",
+            "status": "verified",
+            "purpose": "Verify KNOW INDEX compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M10-KNOW-INDEX-0001",
+            "kind": "unit",
+            "name": "test_know_index",
+            "status": "existing_verified",
+            "expected_result": "KNOW INDEX contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-KNOW-INDEX-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-knowledge/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-knowledge/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-knowledge/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary KNOW INDEX module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce KNOW/INDEX capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in KNOW/INDEX without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `know.index` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert KNOW/INDEX feature changes in crates/crayon-knowledge/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M10-KNOW-INDEX-0001",
+          "kind": "adr",
+          "label": "Context for KNOW/INDEX",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M10",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M10-KNOW-INDEX-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-knowledge/src/lib.rs",
+          "uri": "crates/crayon-knowledge/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-know",
+      "labels": [
+        "c",
+        "m10",
+        "know"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M10-KNOW-CONTEXT-0001",
+      "title": "Build and verify KNOW CONTEXT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M10",
+      "universe_id": "U07-KNOWLEDGE",
+      "domain_id": "KNOW",
+      "capability_id": "CONTEXT",
+      "requirement_ids": [
+        "CRY-REQ-KNOW-CONTEXT-0001"
+      ],
+      "epic_id": "CRY-EPIC-KNOW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M10-KNOW-INDEX-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement KNOW capability CONTEXT inside crates/crayon-knowledge/src/lib.rs (Knowledge Workspace).",
+      "problem_statement": "Workspace lacks verified end-to-end KNOW/CONTEXT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M10-KNOW-CONTEXT-0001: Assemble budget-capped retrieval snippets ordered by score and citation path.",
+      "scope": {
+        "in": [
+          "KNOW.CONTEXT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M04 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-knowledge/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M10-KNOW-CONTEXT-0001",
+          "statement": "Module KNOW/CONTEXT compiles with zero errors and passes cargo test -p crayon-knowledge.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M10-KNOW-CONTEXT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement KNOW CONTEXT types and handlers",
+        "Add deterministic unit tests for CONTEXT",
+        "Run `cargo test -p crayon-knowledge`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-knowledge",
+            "status": "verified",
+            "purpose": "Verify KNOW CONTEXT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M10-KNOW-CONTEXT-0001",
+            "kind": "unit",
+            "name": "test_know_context",
+            "status": "existing_verified",
+            "expected_result": "KNOW CONTEXT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-KNOW-CONTEXT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-knowledge/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-knowledge/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-knowledge/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary KNOW CONTEXT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce KNOW/CONTEXT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in KNOW/CONTEXT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `know.context` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert KNOW/CONTEXT feature changes in crates/crayon-knowledge/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M10-KNOW-CONTEXT-0001",
+          "kind": "adr",
+          "label": "Context for KNOW/CONTEXT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M10",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M10-KNOW-CONTEXT-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-knowledge/src/lib.rs",
+          "uri": "crates/crayon-knowledge/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-know",
+      "labels": [
+        "c",
+        "m10",
+        "know"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M11-FLOW-GRAPH-0001",
+      "title": "Build and verify FLOW GRAPH module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M11",
+      "universe_id": "U05-AUTOMATION",
+      "domain_id": "FLOW",
+      "capability_id": "GRAPH",
+      "requirement_ids": [
+        "CRY-REQ-FLOW-GRAPH-0001"
+      ],
+      "epic_id": "CRY-EPIC-FLOW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001",
+        "CRY-M05-AIGW-CANONICAL-0001",
+        "CRY-M07-AGENT-HARNESS-0001",
+        "CRY-M09-WORK-PROJECT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement FLOW capability GRAPH inside crates/crayon-workflow/src/lib.rs (Workflow Studio and Durable Runtime).",
+      "problem_statement": "Workspace lacks verified end-to-end FLOW/GRAPH behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M11-FLOW-GRAPH-0001: Validate workflow node wiring, edge schemas, and trigger entrypoints statically.",
+      "scope": {
+        "in": [
+          "FLOW.GRAPH API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-workflow/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M11-FLOW-GRAPH-0001",
+          "statement": "Module FLOW/GRAPH compiles with zero errors and passes cargo test -p crayon-workflow.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M11-FLOW-GRAPH-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement FLOW GRAPH types and handlers",
+        "Add deterministic unit tests for GRAPH",
+        "Run `cargo test -p crayon-workflow`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-workflow",
+            "status": "verified",
+            "purpose": "Verify FLOW GRAPH compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M11-FLOW-GRAPH-0001",
+            "kind": "unit",
+            "name": "test_flow_graph",
+            "status": "existing_verified",
+            "expected_result": "FLOW GRAPH contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-FLOW-GRAPH-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-workflow/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-workflow/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-workflow/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary FLOW GRAPH module"
+        },
+        {
+          "path": "apps/worker/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M11"
+        }
+      ],
+      "security_considerations": [
+        "Enforce FLOW/GRAPH capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in FLOW/GRAPH without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `flow.graph` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert FLOW/GRAPH feature changes in crates/crayon-workflow/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M11-FLOW-GRAPH-0001",
+          "kind": "adr",
+          "label": "Context for FLOW/GRAPH",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M11",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M11-FLOW-GRAPH-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-workflow/src/lib.rs",
+          "uri": "crates/crayon-workflow/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-flow",
+      "labels": [
+        "c",
+        "m11",
+        "flow"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M11-FLOW-REVISION-0001",
+      "title": "Build and verify FLOW REVISION module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M11",
+      "universe_id": "U05-AUTOMATION",
+      "domain_id": "FLOW",
+      "capability_id": "REVISION",
+      "requirement_ids": [
+        "CRY-REQ-FLOW-REVISION-0001"
+      ],
+      "epic_id": "CRY-EPIC-FLOW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M11-FLOW-GRAPH-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement FLOW capability REVISION inside crates/crayon-workflow/src/lib.rs (Workflow Studio and Durable Runtime).",
+      "problem_statement": "Workspace lacks verified end-to-end FLOW/REVISION behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M11-FLOW-REVISION-0001: Freeze numbered workflow graph snapshots whenever published for execution.",
+      "scope": {
+        "in": [
+          "FLOW.REVISION API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-workflow/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M11-FLOW-REVISION-0001",
+          "statement": "Module FLOW/REVISION compiles with zero errors and passes cargo test -p crayon-workflow.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M11-FLOW-REVISION-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement FLOW REVISION types and handlers",
+        "Add deterministic unit tests for REVISION",
+        "Run `cargo test -p crayon-workflow`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-workflow",
+            "status": "verified",
+            "purpose": "Verify FLOW REVISION compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M11-FLOW-REVISION-0001",
+            "kind": "unit",
+            "name": "test_flow_revision",
+            "status": "existing_verified",
+            "expected_result": "FLOW REVISION contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-FLOW-REVISION-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-workflow/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-workflow/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-workflow/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary FLOW REVISION module"
+        },
+        {
+          "path": "apps/worker/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M11"
+        }
+      ],
+      "security_considerations": [
+        "Enforce FLOW/REVISION capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in FLOW/REVISION without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `flow.revision` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert FLOW/REVISION feature changes in crates/crayon-workflow/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M11-FLOW-REVISION-0001",
+          "kind": "adr",
+          "label": "Context for FLOW/REVISION",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M11",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M11-FLOW-REVISION-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-workflow/src/lib.rs",
+          "uri": "crates/crayon-workflow/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-flow",
+      "labels": [
+        "c",
+        "m11",
+        "flow"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M11-FLOW-DURABLE-0001",
+      "title": "Build and verify FLOW DURABLE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M11",
+      "universe_id": "U05-AUTOMATION",
+      "domain_id": "FLOW",
+      "capability_id": "DURABLE",
+      "requirement_ids": [
+        "CRY-REQ-FLOW-DURABLE-0001"
+      ],
+      "epic_id": "CRY-EPIC-FLOW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M11-FLOW-REVISION-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement FLOW capability DURABLE inside crates/crayon-workflow/src/lib.rs (Workflow Studio and Durable Runtime).",
+      "problem_statement": "Workspace lacks verified end-to-end FLOW/DURABLE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M11-FLOW-DURABLE-0001: Persist node outputs per execution step so crashes resume from last checkpoint.",
+      "scope": {
+        "in": [
+          "FLOW.DURABLE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-workflow/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M11-FLOW-DURABLE-0001",
+          "statement": "Module FLOW/DURABLE compiles with zero errors and passes cargo test -p crayon-workflow.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M11-FLOW-DURABLE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement FLOW DURABLE types and handlers",
+        "Add deterministic unit tests for DURABLE",
+        "Run `cargo test -p crayon-workflow`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-workflow",
+            "status": "verified",
+            "purpose": "Verify FLOW DURABLE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M11-FLOW-DURABLE-0001",
+            "kind": "unit",
+            "name": "test_flow_durable",
+            "status": "existing_verified",
+            "expected_result": "FLOW DURABLE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-FLOW-DURABLE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-workflow/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-workflow/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-workflow/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary FLOW DURABLE module"
+        },
+        {
+          "path": "apps/worker/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M11"
+        }
+      ],
+      "security_considerations": [
+        "Enforce FLOW/DURABLE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in FLOW/DURABLE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `flow.durable` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert FLOW/DURABLE feature changes in crates/crayon-workflow/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M11-FLOW-DURABLE-0001",
+          "kind": "adr",
+          "label": "Context for FLOW/DURABLE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M11",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M11-FLOW-DURABLE-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-workflow/src/lib.rs",
+          "uri": "crates/crayon-workflow/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-flow",
+      "labels": [
+        "c",
+        "m11",
+        "flow"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M11-FLOW-SSRF-0001",
+      "title": "Build and verify FLOW SSRF module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M11",
+      "universe_id": "U05-AUTOMATION",
+      "domain_id": "FLOW",
+      "capability_id": "SSRF",
+      "requirement_ids": [
+        "CRY-REQ-FLOW-SSRF-0001"
+      ],
+      "epic_id": "CRY-EPIC-FLOW-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M11-FLOW-DURABLE-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement FLOW capability SSRF inside crates/crayon-workflow/src/lib.rs (Workflow Studio and Durable Runtime).",
+      "problem_statement": "Workspace lacks verified end-to-end FLOW/SSRF behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M11-FLOW-SSRF-0001: Block private IPv4/IPv6 CIDR ranges, loopback hosts, and metadata endpoints in HTTP nodes.",
+      "scope": {
+        "in": [
+          "FLOW.SSRF API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-workflow/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M11-FLOW-SSRF-0001",
+          "statement": "Module FLOW/SSRF compiles with zero errors and passes cargo test -p crayon-workflow.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M11-FLOW-SSRF-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement FLOW SSRF types and handlers",
+        "Add deterministic unit tests for SSRF",
+        "Run `cargo test -p crayon-workflow`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-workflow",
+            "status": "verified",
+            "purpose": "Verify FLOW SSRF compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M11-FLOW-SSRF-0001",
+            "kind": "unit",
+            "name": "test_flow_ssrf",
+            "status": "existing_verified",
+            "expected_result": "FLOW SSRF contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-FLOW-SSRF-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-workflow/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-workflow/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-workflow/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary FLOW SSRF module"
+        },
+        {
+          "path": "apps/worker/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M11"
+        }
+      ],
+      "security_considerations": [
+        "Enforce FLOW/SSRF capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in FLOW/SSRF without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `flow.ssrf` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert FLOW/SSRF feature changes in crates/crayon-workflow/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M11-FLOW-SSRF-0001",
+          "kind": "adr",
+          "label": "Context for FLOW/SSRF",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M11",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M11-FLOW-SSRF-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-workflow/src/lib.rs",
+          "uri": "crates/crayon-workflow/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-flow",
+      "labels": [
+        "c",
+        "m11",
+        "flow"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M12-IDE-BUFFER-0001",
+      "title": "Build and verify IDE BUFFER module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M12",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "IDE",
+      "capability_id": "BUFFER",
+      "requirement_ids": [
+        "CRY-REQ-IDE-BUFFER-0001"
+      ],
+      "epic_id": "CRY-EPIC-IDE-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M04-DESKTOP-SHELL-0001",
+        "CRY-M07-AGENT-HARNESS-0001",
+        "CRY-M09-WORK-PROJECT-0001",
+        "CRY-M10-KNOW-VAULT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement IDE capability BUFFER inside apps/cli/src/main.rs (Developer Studio / IDE).",
+      "problem_statement": "Workspace lacks verified end-to-end IDE/BUFFER behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M12-IDE-BUFFER-0001: Manage in-memory utf-8 text ropes with transactional edits and undo stacks.",
+      "scope": {
+        "in": [
+          "IDE.BUFFER API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M04 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M10 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/cli/src/main.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M12-IDE-BUFFER-0001",
+          "statement": "Module IDE/BUFFER compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M12-IDE-BUFFER-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement IDE BUFFER types and handlers",
+        "Add deterministic unit tests for BUFFER",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify IDE BUFFER compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M12-IDE-BUFFER-0001",
+            "kind": "unit",
+            "name": "test_ide_buffer",
+            "status": "existing_verified",
+            "expected_result": "IDE BUFFER contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-IDE-BUFFER-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/cli/src/main.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/cli/src/main.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/cli/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary IDE BUFFER module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce IDE/BUFFER capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in IDE/BUFFER without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `ide.buffer` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert IDE/BUFFER feature changes in apps/cli/src/main.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M12-IDE-BUFFER-0001",
+          "kind": "adr",
+          "label": "Context for IDE/BUFFER",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M12",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M12-IDE-BUFFER-0001",
+          "kind": "source_file",
+          "label": "Target path apps/cli/src/main.rs",
+          "uri": "apps/cli/src/main.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-ide",
+      "labels": [
+        "c",
+        "m12",
+        "ide"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M12-IDE-LSP-0001",
+      "title": "Build and verify IDE LSP module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M12",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "IDE",
+      "capability_id": "LSP",
+      "requirement_ids": [
+        "CRY-REQ-IDE-LSP-0001"
+      ],
+      "epic_id": "CRY-EPIC-IDE-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M12-IDE-BUFFER-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement IDE capability LSP inside apps/cli/src/main.rs (Developer Studio / IDE).",
+      "problem_statement": "Workspace lacks verified end-to-end IDE/LSP behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M12-IDE-LSP-0001: Broker language-server diagnostics, hover symbols, and completions per project root.",
+      "scope": {
+        "in": [
+          "IDE.LSP API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M04 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M10 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/cli/src/main.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M12-IDE-LSP-0001",
+          "statement": "Module IDE/LSP compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M12-IDE-LSP-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement IDE LSP types and handlers",
+        "Add deterministic unit tests for LSP",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify IDE LSP compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M12-IDE-LSP-0001",
+            "kind": "unit",
+            "name": "test_ide_lsp",
+            "status": "existing_verified",
+            "expected_result": "IDE LSP contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-IDE-LSP-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/cli/src/main.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/cli/src/main.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/cli/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary IDE LSP module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce IDE/LSP capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in IDE/LSP without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `ide.lsp` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert IDE/LSP feature changes in apps/cli/src/main.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M12-IDE-LSP-0001",
+          "kind": "adr",
+          "label": "Context for IDE/LSP",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M12",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M12-IDE-LSP-0001",
+          "kind": "source_file",
+          "label": "Target path apps/cli/src/main.rs",
+          "uri": "apps/cli/src/main.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-ide",
+      "labels": [
+        "c",
+        "m12",
+        "ide"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M12-IDE-GIT-0001",
+      "title": "Build and verify IDE GIT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M12",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "IDE",
+      "capability_id": "GIT",
+      "requirement_ids": [
+        "CRY-REQ-IDE-GIT-0001"
+      ],
+      "epic_id": "CRY-EPIC-IDE-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M12-IDE-LSP-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement IDE capability GIT inside apps/cli/src/main.rs (Developer Studio / IDE).",
+      "problem_statement": "Workspace lacks verified end-to-end IDE/GIT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M12-IDE-GIT-0001: Inspect working tree diff hunks, staged paths, and commit history read-only.",
+      "scope": {
+        "in": [
+          "IDE.GIT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M04 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M10 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/cli/src/main.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M12-IDE-GIT-0001",
+          "statement": "Module IDE/GIT compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M12-IDE-GIT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement IDE GIT types and handlers",
+        "Add deterministic unit tests for GIT",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify IDE GIT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M12-IDE-GIT-0001",
+            "kind": "unit",
+            "name": "test_ide_git",
+            "status": "existing_verified",
+            "expected_result": "IDE GIT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-IDE-GIT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/cli/src/main.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/cli/src/main.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/cli/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary IDE GIT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce IDE/GIT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in IDE/GIT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `ide.git` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert IDE/GIT feature changes in apps/cli/src/main.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M12-IDE-GIT-0001",
+          "kind": "adr",
+          "label": "Context for IDE/GIT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M12",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M12-IDE-GIT-0001",
+          "kind": "source_file",
+          "label": "Target path apps/cli/src/main.rs",
+          "uri": "apps/cli/src/main.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-ide",
+      "labels": [
+        "c",
+        "m12",
+        "ide"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M12-IDE-TERMINAL-0001",
+      "title": "Build and verify IDE TERMINAL module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M12",
+      "universe_id": "U04-DEVELOPER",
+      "domain_id": "IDE",
+      "capability_id": "TERMINAL",
+      "requirement_ids": [
+        "CRY-REQ-IDE-TERMINAL-0001"
+      ],
+      "epic_id": "CRY-EPIC-IDE-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M12-IDE-GIT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement IDE capability TERMINAL inside apps/cli/src/main.rs (Developer Studio / IDE).",
+      "problem_statement": "Workspace lacks verified end-to-end IDE/TERMINAL behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M12-IDE-TERMINAL-0001: Spawn scoped pseudo-terminal sessions bound to project workspace working directories.",
+      "scope": {
+        "in": [
+          "IDE.TERMINAL API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M04 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M10 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to apps/cli/src/main.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M12-IDE-TERMINAL-0001",
+          "statement": "Module IDE/TERMINAL compiles with zero errors and passes python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M12-IDE-TERMINAL-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement IDE TERMINAL types and handlers",
+        "Add deterministic unit tests for TERMINAL",
+        "Run `python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+            "status": "verified",
+            "purpose": "Verify IDE TERMINAL compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M12-IDE-TERMINAL-0001",
+            "kind": "unit",
+            "name": "test_ide_terminal",
+            "status": "existing_verified",
+            "expected_result": "IDE TERMINAL contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-IDE-TERMINAL-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in apps/cli/src/main.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "apps/cli/src/main.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "apps/cli/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary IDE TERMINAL module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce IDE/TERMINAL capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in IDE/TERMINAL without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `ide.terminal` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert IDE/TERMINAL feature changes in apps/cli/src/main.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M12-IDE-TERMINAL-0001",
+          "kind": "adr",
+          "label": "Context for IDE/TERMINAL",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M12",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M12-IDE-TERMINAL-0001",
+          "kind": "source_file",
+          "label": "Target path apps/cli/src/main.rs",
+          "uri": "apps/cli/src/main.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-c-ide",
+      "labels": [
+        "c",
+        "m12",
+        "ide"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    }
+  ],
+  "decisions_required": [
+    {
+      "id": "ADR-018",
+      "title": "Canonical work item model and execution status separation",
+      "question": "Which verified architecture and boundaries govern canonical work item model and execution status separation?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for canonical work item model and execution status separation",
+        "Deferred external runtime dependency for canonical work item model and execution status separation"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-WORK-ASSIGN-0001",
+        "CRY-REQ-WORK-DAG-0001",
+        "CRY-REQ-WORK-PROJECT-0001",
+        "CRY-REQ-WORK-WORKITEM-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M09-WORK-ASSIGN-0001",
+        "CRY-M09-WORK-DAG-0001",
+        "CRY-M09-WORK-PROJECT-0001",
+        "CRY-M09-WORK-WORKITEM-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-018-work-item-model-and-state-machine.md"
+    },
+    {
+      "id": "ADR-019",
+      "title": "Workflow immutable revisions, durable waits, and SSRF guard",
+      "question": "Which verified architecture and boundaries govern workflow immutable revisions, durable waits, and ssrf guard?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for workflow immutable revisions, durable waits, and ssrf guard",
+        "Deferred external runtime dependency for workflow immutable revisions, durable waits, and ssrf guard"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-FLOW-DURABLE-0001",
+        "CRY-REQ-FLOW-GRAPH-0001",
+        "CRY-REQ-FLOW-REVISION-0001",
+        "CRY-REQ-FLOW-SSRF-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M11-FLOW-DURABLE-0001",
+        "CRY-M11-FLOW-GRAPH-0001",
+        "CRY-M11-FLOW-REVISION-0001",
+        "CRY-M11-FLOW-SSRF-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-019-workflow-graph-and-durable-runtime.md"
+    },
+    {
+      "id": "ADR-020",
+      "title": "Markdown vault ownership, frontmatter preservation, and stable doc IDs",
+      "question": "Which verified architecture and boundaries govern markdown vault ownership, frontmatter preservation, and stable doc ids?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for markdown vault ownership, frontmatter preservation, and stable doc ids",
+        "Deferred external runtime dependency for markdown vault ownership, frontmatter preservation, and stable doc ids"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-KNOW-CONTEXT-0001",
+        "CRY-REQ-KNOW-INDEX-0001",
+        "CRY-REQ-KNOW-MARKDOWN-0001",
+        "CRY-REQ-KNOW-VAULT-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M10-KNOW-CONTEXT-0001",
+        "CRY-M10-KNOW-INDEX-0001",
+        "CRY-M10-KNOW-MARKDOWN-0001",
+        "CRY-M10-KNOW-VAULT-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-020-markdown-vault-and-doc-identity.md"
+    },
+    {
+      "id": "ADR-021",
+      "title": "Knowledge FTS retrieval evaluation and optional vector search gate",
+      "question": "Which verified architecture and boundaries govern knowledge fts retrieval evaluation and optional vector search gate?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for knowledge fts retrieval evaluation and optional vector search gate",
+        "Deferred external runtime dependency for knowledge fts retrieval evaluation and optional vector search gate"
+      ],
+      "impact": "low",
+      "related_requirement_ids": [
+        "CRY-REQ-KNOW-CONTEXT-0001",
+        "CRY-REQ-KNOW-INDEX-0001",
+        "CRY-REQ-KNOW-MARKDOWN-0001",
+        "CRY-REQ-KNOW-VAULT-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M10-KNOW-CONTEXT-0001",
+        "CRY-M10-KNOW-INDEX-0001",
+        "CRY-M10-KNOW-MARKDOWN-0001",
+        "CRY-M10-KNOW-VAULT-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-021-knowledge-retrieval-and-vector-gate.md"
+    },
+    {
+      "id": "ADR-022",
+      "title": "IDE incremental text buffer, LSP lifecycle, terminal, and Git guards",
+      "question": "Which verified architecture and boundaries govern ide incremental text buffer, lsp lifecycle, terminal, and git guards?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for ide incremental text buffer, lsp lifecycle, terminal, and git guards",
+        "Deferred external runtime dependency for ide incremental text buffer, lsp lifecycle, terminal, and git guards"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-IDE-BUFFER-0001",
+        "CRY-REQ-IDE-GIT-0001",
+        "CRY-REQ-IDE-LSP-0001",
+        "CRY-REQ-IDE-TERMINAL-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M12-IDE-BUFFER-0001",
+        "CRY-M12-IDE-GIT-0001",
+        "CRY-M12-IDE-LSP-0001",
+        "CRY-M12-IDE-TERMINAL-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-022-ide-buffer-lsp-terminal-git.md"
+    }
+  ],
+  "global_gates": [],
+  "deferred_items": [],
+  "assumptions": [],
+  "unresolved_questions": []
+}

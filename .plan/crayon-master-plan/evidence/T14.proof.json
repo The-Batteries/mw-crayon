@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W3/T14",
+  "code": "T14",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python .brain/scripts/validate_master_task.py --allow-implementation .brain/master_task.json",
+      "exit_code": 0,
+      "duration_ms": 275,
+      "stdout_sha256": "541b96dd31a738a9590836f22843a12194e21f0bef947c28a1d8d28754163741",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "PASS: .brain\\master_task.json valid (tasks=87, requirements=87, errors=0).\r\n\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "master_task.json and exported reports pass schema and semantic validation",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T16:56:43.855Z",
+  "envelope_sha256": "4d417b84a444946309b71d8b82021b1d1c4ccac2c5f1a6eaa190fec82e009e6f"
+}

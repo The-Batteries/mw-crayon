@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="crayonLogoTitle crayonLogoDesc">
+  <title id="crayonLogoTitle">MoonWitness x CRAYON — lunar prism mark</title>
+  <desc id="crayonLogoDesc">A lunar silver crescent witnessing a faceted spectral crayon prism on cosmic midnight obsidian.</desc>
+  <defs>
+    <linearGradient id="mw-night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18181B"/>
+      <stop offset="0.55" stop-color="#0F0F12"/>
+      <stop offset="1" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="mw-moon" x1="0.1" y1="0.9" x2="0.9" y2="0.1">
+      <stop offset="0" stop-color="#94A3B8"/>
+      <stop offset="0.45" stop-color="#E2E8F0"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="mw-facet-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="mw-facet-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <filter id="mw-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#mw-night)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#E2E8F0" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <!-- MoonWitness: crescent cut from lunar silver, opening toward the prism -->
+  <path fill="url(#mw-moon)" fill-rule="evenodd" d="M24 12a14 14 0 1 0 0 28 14 14 0 1 0 0-28Zm6 1a12.5 12.5 0 1 1 0 25 12.5 12.5 0 1 1 0-25Z"/>
+  <!-- proof tick: the crescent is an observed, measured arc -->
+  <path d="M11.5 26.5a13 13 0 0 0 9.5 11" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" opacity="0.95" filter="url(#mw-glow)"/>
+  <circle cx="21" cy="37.5" r="1.9" fill="#22D3EE"/>
+  <!-- witness star -->
+  <path d="M48 9.5l1.5 4.5 4.5 1.5-4.5 1.5L48 21.5l-1.5-4.5L42 15.5l4.5-1.5L48 9.5Z" fill="#E2E8F0" opacity="0.92"/>
+
+  <!-- CRAYON: faceted prism, rotated so the drawing edge points into the spectral trail -->
+  <g transform="rotate(-30 37 38)" stroke-linejoin="round">
+    <path d="M30 22 L37 18 L37 46 L30 50 Z" fill="url(#mw-facet-a)"/>
+    <path d="M37 18 L44 22 L44 46 L37 46 Z" fill="url(#mw-facet-b)"/>
+    <path d="M30 22 L37 18 L44 22 L37 26 Z" fill="#E2E8F0" opacity="0.85"/>
+    <path d="M30 50 L37 46 L37 58 Z" fill="#F59E0B"/>
+    <path d="M37 46 L44 46 L37 58 Z" fill="#EC4899"/>
+    <path d="M30 22 L37 18 L44 22 L44 46 L37 58 L30 46 Z" fill="none" stroke="#E2E8F0" stroke-opacity="0.42" stroke-width="0.9"/>
+    <path d="M37 26 L37 46" fill="none" stroke="#09090B" stroke-opacity="0.28" stroke-width="0.8"/>
+  </g>
+
+  <!-- five spectral universes streaming from the crayon tip -->
+  <g stroke-linecap="round" stroke-width="2.2" opacity="0.98">
+    <path d="M48 52.5 L51.5 54.5" stroke="#22D3EE"/>
+    <path d="M50 56 L54 57.5" stroke="#8B5CF6"/>
+    <path d="M52 59.5 L56 60.5" stroke="#EC4899"/>
+    <path d="M43.5 56 L46.5 58" stroke="#F59E0B"/>
+    <path d="M45 60 L47.5 62" stroke="#10B981"/>
+  </g>
+</svg>

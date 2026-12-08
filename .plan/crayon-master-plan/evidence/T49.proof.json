@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W8/T49",
+  "code": "T49",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-worker --offline",
+      "exit_code": 0,
+      "duration_ms": 621,
+      "stdout_sha256": "9325712147353b2d8c7b7aaf32f224476e58582eb2ac9803c87365a9a48953ac",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 5 tests\ntest tests::config_parses_cli_flags_and_rejects_invalid ... ok\ntest tests::approval_token_gate_is_single_use_on_resume ... ok\ntest tests::graceful_drain_waits_for_inflight_workers ... ok\ntest tests::retry_exhaustion_routes_to_dlq_with_secret_redaction ... ok\ntest tests::bounded_concurrency_dispatches_parallel_runs ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured;"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "apps/worker bounded job runtime and retry tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:46:43.737Z",
+  "envelope_sha256": "d438fe7897401dc121fbc207c4ae3a1d871e9b3ed0d1856d9d5201298159ce38"
+}

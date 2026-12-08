@@ -1,0 +1,2482 @@
+{
+  "milestones": [],
+  "requirements": [
+    {
+      "id": "CRY-REQ-BIZ-CRM-0001",
+      "title": "Implement BIZ CRM capability in M16",
+      "universe_id": "U10-BUSINESS",
+      "domain_id": "BIZ",
+      "capability_id": "CRM",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic BIZ/CRM contract in crates/crayon-business/src/lib.rs as part of Business, CRM, Commerce and Billing.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold CRM pipeline, catalog orders, immutable billing ledger, and verified webhooks across U10-BUSINESS.",
+      "scope_in": [
+        "BIZ.CRM data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M16"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-BIZ-CRM-0001",
+          "statement": "BIZ CRM exposes typed contracts in crates/crayon-business/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M16-BIZ-CRM-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-BIZ-CRM-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 BIZ/CRM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M16/BIZ",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-029"
+      ],
+      "task_ids": [
+        "CRY-M16-BIZ-CRM-0001"
+      ],
+      "milestone_id": "M16",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-BIZ-COMMERCE-0001",
+      "title": "Implement BIZ COMMERCE capability in M16",
+      "universe_id": "U10-BUSINESS",
+      "domain_id": "BIZ",
+      "capability_id": "COMMERCE",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic BIZ/COMMERCE contract in crates/crayon-business/src/lib.rs as part of Business, CRM, Commerce and Billing.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold CRM pipeline, catalog orders, immutable billing ledger, and verified webhooks across U10-BUSINESS.",
+      "scope_in": [
+        "BIZ.COMMERCE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M16"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-BIZ-COMMERCE-0001",
+          "statement": "BIZ COMMERCE exposes typed contracts in crates/crayon-business/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M16-BIZ-COMMERCE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-BIZ-COMMERCE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 BIZ/COMMERCE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M16/BIZ",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-029"
+      ],
+      "task_ids": [
+        "CRY-M16-BIZ-COMMERCE-0001"
+      ],
+      "milestone_id": "M16",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-BIZ-BILLING-0001",
+      "title": "Implement BIZ BILLING capability in M16",
+      "universe_id": "U10-BUSINESS",
+      "domain_id": "BIZ",
+      "capability_id": "BILLING",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic BIZ/BILLING contract in crates/crayon-business/src/lib.rs as part of Business, CRM, Commerce and Billing.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold CRM pipeline, catalog orders, immutable billing ledger, and verified webhooks across U10-BUSINESS.",
+      "scope_in": [
+        "BIZ.BILLING data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M16"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-BIZ-BILLING-0001",
+          "statement": "BIZ BILLING exposes typed contracts in crates/crayon-business/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M16-BIZ-BILLING-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-BIZ-BILLING-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 BIZ/BILLING",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M16/BIZ",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-029"
+      ],
+      "task_ids": [
+        "CRY-M16-BIZ-BILLING-0001"
+      ],
+      "milestone_id": "M16",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-BIZ-WEBHOOK-0001",
+      "title": "Implement BIZ WEBHOOK capability in M16",
+      "universe_id": "U10-BUSINESS",
+      "domain_id": "BIZ",
+      "capability_id": "WEBHOOK",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic BIZ/WEBHOOK contract in crates/crayon-business/src/lib.rs as part of Business, CRM, Commerce and Billing.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold CRM pipeline, catalog orders, immutable billing ledger, and verified webhooks across U10-BUSINESS.",
+      "scope_in": [
+        "BIZ.WEBHOOK data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M16"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-BIZ-WEBHOOK-0001",
+          "statement": "BIZ WEBHOOK exposes typed contracts in crates/crayon-business/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M16-BIZ-WEBHOOK-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-BIZ-WEBHOOK-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 BIZ/WEBHOOK",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M16/BIZ",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-029"
+      ],
+      "task_ids": [
+        "CRY-M16-BIZ-WEBHOOK-0001"
+      ],
+      "milestone_id": "M16",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-MEDIA-PIPELINE-0001",
+      "title": "Implement MEDIA PIPELINE capability in M17",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "MEDIA",
+      "capability_id": "PIPELINE",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic MEDIA/PIPELINE contract in crates/crayon-business/src/media.rs as part of Media Factory and Content Production.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Media production pipeline, asset licensing, render runner, and export manifests across U11-GROWTH.",
+      "scope_in": [
+        "MEDIA.PIPELINE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M17"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-MEDIA-PIPELINE-0001",
+          "statement": "MEDIA PIPELINE exposes typed contracts in crates/crayon-business/src/media.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M17-MEDIA-PIPELINE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-MEDIA-PIPELINE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 MEDIA/PIPELINE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M17/MEDIA",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-030"
+      ],
+      "task_ids": [
+        "CRY-M17-MEDIA-PIPELINE-0001"
+      ],
+      "milestone_id": "M17",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-MEDIA-LICENSE-0001",
+      "title": "Implement MEDIA LICENSE capability in M17",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "MEDIA",
+      "capability_id": "LICENSE",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic MEDIA/LICENSE contract in crates/crayon-business/src/media.rs as part of Media Factory and Content Production.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Media production pipeline, asset licensing, render runner, and export manifests across U11-GROWTH.",
+      "scope_in": [
+        "MEDIA.LICENSE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M17"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-MEDIA-LICENSE-0001",
+          "statement": "MEDIA LICENSE exposes typed contracts in crates/crayon-business/src/media.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M17-MEDIA-LICENSE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-MEDIA-LICENSE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 MEDIA/LICENSE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M17/MEDIA",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-030"
+      ],
+      "task_ids": [
+        "CRY-M17-MEDIA-LICENSE-0001"
+      ],
+      "milestone_id": "M17",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-MEDIA-RENDER-0001",
+      "title": "Implement MEDIA RENDER capability in M17",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "MEDIA",
+      "capability_id": "RENDER",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic MEDIA/RENDER contract in crates/crayon-business/src/media.rs as part of Media Factory and Content Production.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Media production pipeline, asset licensing, render runner, and export manifests across U11-GROWTH.",
+      "scope_in": [
+        "MEDIA.RENDER data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M17"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-MEDIA-RENDER-0001",
+          "statement": "MEDIA RENDER exposes typed contracts in crates/crayon-business/src/media.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M17-MEDIA-RENDER-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-MEDIA-RENDER-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 MEDIA/RENDER",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M17/MEDIA",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-030"
+      ],
+      "task_ids": [
+        "CRY-M17-MEDIA-RENDER-0001"
+      ],
+      "milestone_id": "M17",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-MEDIA-PUBLISH-0001",
+      "title": "Implement MEDIA PUBLISH capability in M17",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "MEDIA",
+      "capability_id": "PUBLISH",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic MEDIA/PUBLISH contract in crates/crayon-business/src/media.rs as part of Media Factory and Content Production.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Media production pipeline, asset licensing, render runner, and export manifests across U11-GROWTH.",
+      "scope_in": [
+        "MEDIA.PUBLISH data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M17"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-MEDIA-PUBLISH-0001",
+          "statement": "MEDIA PUBLISH exposes typed contracts in crates/crayon-business/src/media.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M17-MEDIA-PUBLISH-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-MEDIA-PUBLISH-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 MEDIA/PUBLISH",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M17/MEDIA",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-030"
+      ],
+      "task_ids": [
+        "CRY-M17-MEDIA-PUBLISH-0001"
+      ],
+      "milestone_id": "M17",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-OUTREACH-INBOX-0001",
+      "title": "Implement OUTREACH INBOX capability in M18",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "OUTREACH",
+      "capability_id": "INBOX",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic OUTREACH/INBOX contract in crates/crayon-business/src/outreach.rs as part of Outreach, Reach and Revenue Intelligence.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Outreach inbox, opt-in consent registry, suppression list, and attribution across U11-GROWTH.",
+      "scope_in": [
+        "OUTREACH.INBOX data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M18"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-OUTREACH-INBOX-0001",
+          "statement": "OUTREACH INBOX exposes typed contracts in crates/crayon-business/src/outreach.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M18-OUTREACH-INBOX-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-OUTREACH-INBOX-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 OUTREACH/INBOX",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M18/OUTREACH",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-031"
+      ],
+      "task_ids": [
+        "CRY-M18-OUTREACH-INBOX-0001"
+      ],
+      "milestone_id": "M18",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-OUTREACH-CONSENT-0001",
+      "title": "Implement OUTREACH CONSENT capability in M18",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "OUTREACH",
+      "capability_id": "CONSENT",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic OUTREACH/CONSENT contract in crates/crayon-business/src/outreach.rs as part of Outreach, Reach and Revenue Intelligence.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Outreach inbox, opt-in consent registry, suppression list, and attribution across U11-GROWTH.",
+      "scope_in": [
+        "OUTREACH.CONSENT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M18"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-OUTREACH-CONSENT-0001",
+          "statement": "OUTREACH CONSENT exposes typed contracts in crates/crayon-business/src/outreach.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M18-OUTREACH-CONSENT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-OUTREACH-CONSENT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 OUTREACH/CONSENT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M18/OUTREACH",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-031"
+      ],
+      "task_ids": [
+        "CRY-M18-OUTREACH-CONSENT-0001"
+      ],
+      "milestone_id": "M18",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-OUTREACH-SUPPRESS-0001",
+      "title": "Implement OUTREACH SUPPRESS capability in M18",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "OUTREACH",
+      "capability_id": "SUPPRESS",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic OUTREACH/SUPPRESS contract in crates/crayon-business/src/outreach.rs as part of Outreach, Reach and Revenue Intelligence.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Outreach inbox, opt-in consent registry, suppression list, and attribution across U11-GROWTH.",
+      "scope_in": [
+        "OUTREACH.SUPPRESS data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M18"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-OUTREACH-SUPPRESS-0001",
+          "statement": "OUTREACH SUPPRESS exposes typed contracts in crates/crayon-business/src/outreach.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M18-OUTREACH-SUPPRESS-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-OUTREACH-SUPPRESS-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 OUTREACH/SUPPRESS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M18/OUTREACH",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-031"
+      ],
+      "task_ids": [
+        "CRY-M18-OUTREACH-SUPPRESS-0001"
+      ],
+      "milestone_id": "M18",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-OUTREACH-ATTRIB-0001",
+      "title": "Implement OUTREACH ATTRIB capability in M18",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "OUTREACH",
+      "capability_id": "ATTRIB",
+      "normative_level": "SHOULD",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic OUTREACH/ATTRIB contract in crates/crayon-business/src/outreach.rs as part of Outreach, Reach and Revenue Intelligence.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Outreach inbox, opt-in consent registry, suppression list, and attribution across U11-GROWTH.",
+      "scope_in": [
+        "OUTREACH.ATTRIB data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M18"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-OUTREACH-ATTRIB-0001",
+          "statement": "OUTREACH ATTRIB exposes typed contracts in crates/crayon-business/src/outreach.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M18-OUTREACH-ATTRIB-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-OUTREACH-ATTRIB-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 OUTREACH/ATTRIB",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M18/OUTREACH",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-031"
+      ],
+      "task_ids": [
+        "CRY-M18-OUTREACH-ATTRIB-0001"
+      ],
+      "milestone_id": "M18",
+      "not_applicable_reason": null
+    }
+  ],
+  "epics": [
+    {
+      "id": "CRY-EPIC-BIZ-0001",
+      "milestone_id": "M16",
+      "domain_id": "BIZ",
+      "title": "BIZ Domain Execution (M16)",
+      "outcome": "Deliver all 4 verified capabilities for BIZ under Business, CRM, Commerce and Billing.",
+      "requirement_ids": [
+        "CRY-REQ-BIZ-CRM-0001",
+        "CRY-REQ-BIZ-COMMERCE-0001",
+        "CRY-REQ-BIZ-BILLING-0001",
+        "CRY-REQ-BIZ-WEBHOOK-0001"
+      ],
+      "task_ids": [
+        "CRY-M16-BIZ-CRM-0001",
+        "CRY-M16-BIZ-COMMERCE-0001",
+        "CRY-M16-BIZ-BILLING-0001",
+        "CRY-M16-BIZ-WEBHOOK-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-BIZ-0001",
+          "statement": "All requirements in BIZ compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M16-BIZ-CRM-0001",
+            "TST-CRY-M16-BIZ-COMMERCE-0001",
+            "TST-CRY-M16-BIZ-BILLING-0001",
+            "TST-CRY-M16-BIZ-WEBHOOK-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-MEDIA-0001",
+      "milestone_id": "M17",
+      "domain_id": "MEDIA",
+      "title": "MEDIA Domain Execution (M17)",
+      "outcome": "Deliver all 4 verified capabilities for MEDIA under Media Factory and Content Production.",
+      "requirement_ids": [
+        "CRY-REQ-MEDIA-PIPELINE-0001",
+        "CRY-REQ-MEDIA-LICENSE-0001",
+        "CRY-REQ-MEDIA-RENDER-0001",
+        "CRY-REQ-MEDIA-PUBLISH-0001"
+      ],
+      "task_ids": [
+        "CRY-M17-MEDIA-PIPELINE-0001",
+        "CRY-M17-MEDIA-LICENSE-0001",
+        "CRY-M17-MEDIA-RENDER-0001",
+        "CRY-M17-MEDIA-PUBLISH-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-MEDIA-0001",
+          "statement": "All requirements in MEDIA compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M17-MEDIA-PIPELINE-0001",
+            "TST-CRY-M17-MEDIA-LICENSE-0001",
+            "TST-CRY-M17-MEDIA-RENDER-0001",
+            "TST-CRY-M17-MEDIA-PUBLISH-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-OUTREACH-0001",
+      "milestone_id": "M18",
+      "domain_id": "OUTREACH",
+      "title": "OUTREACH Domain Execution (M18)",
+      "outcome": "Deliver all 4 verified capabilities for OUTREACH under Outreach, Reach and Revenue Intelligence.",
+      "requirement_ids": [
+        "CRY-REQ-OUTREACH-INBOX-0001",
+        "CRY-REQ-OUTREACH-CONSENT-0001",
+        "CRY-REQ-OUTREACH-SUPPRESS-0001",
+        "CRY-REQ-OUTREACH-ATTRIB-0001"
+      ],
+      "task_ids": [
+        "CRY-M18-OUTREACH-INBOX-0001",
+        "CRY-M18-OUTREACH-CONSENT-0001",
+        "CRY-M18-OUTREACH-SUPPRESS-0001",
+        "CRY-M18-OUTREACH-ATTRIB-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-OUTREACH-0001",
+          "statement": "All requirements in OUTREACH compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M18-OUTREACH-INBOX-0001",
+            "TST-CRY-M18-OUTREACH-CONSENT-0001",
+            "TST-CRY-M18-OUTREACH-SUPPRESS-0001",
+            "TST-CRY-M18-OUTREACH-ATTRIB-0001"
+          ]
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "CRY-M16-BIZ-CRM-0001",
+      "title": "Build and verify BIZ CRM module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M16",
+      "universe_id": "U10-BUSINESS",
+      "domain_id": "BIZ",
+      "capability_id": "CRM",
+      "requirement_ids": [
+        "CRY-REQ-BIZ-CRM-0001"
+      ],
+      "epic_id": "CRY-EPIC-BIZ-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001",
+        "CRY-M09-WORK-PROJECT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement BIZ capability CRM inside crates/crayon-business/src/lib.rs (Business, CRM, Commerce and Billing).",
+      "problem_statement": "Workspace lacks verified end-to-end BIZ/CRM behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M16-BIZ-CRM-0001: Manage accounts, contacts, and stage transitions across commercial pipelines.",
+      "scope": {
+        "in": [
+          "BIZ.CRM API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M09 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M16-BIZ-CRM-0001",
+          "statement": "Module BIZ/CRM compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M16-BIZ-CRM-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement BIZ CRM types and handlers",
+        "Add deterministic unit tests for CRM",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify BIZ CRM compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M16-BIZ-CRM-0001",
+            "kind": "unit",
+            "name": "test_biz_crm",
+            "status": "existing_verified",
+            "expected_result": "BIZ CRM contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-BIZ-CRM-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary BIZ CRM module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce BIZ/CRM capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in BIZ/CRM without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `biz.crm` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert BIZ/CRM feature changes in crates/crayon-business/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M16-BIZ-CRM-0001",
+          "kind": "adr",
+          "label": "Context for BIZ/CRM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M16",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M16-BIZ-CRM-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-business/src/lib.rs",
+          "uri": "crates/crayon-business/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-biz",
+      "labels": [
+        "e",
+        "m16",
+        "biz"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M16-BIZ-COMMERCE-0001",
+      "title": "Build and verify BIZ COMMERCE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M16",
+      "universe_id": "U10-BUSINESS",
+      "domain_id": "BIZ",
+      "capability_id": "COMMERCE",
+      "requirement_ids": [
+        "CRY-REQ-BIZ-COMMERCE-0001"
+      ],
+      "epic_id": "CRY-EPIC-BIZ-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M16-BIZ-CRM-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement BIZ capability COMMERCE inside crates/crayon-business/src/lib.rs (Business, CRM, Commerce and Billing).",
+      "problem_statement": "Workspace lacks verified end-to-end BIZ/COMMERCE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M16-BIZ-COMMERCE-0001: Compute line-item catalogs, discounts, taxes, and checkout totals in Decimal.",
+      "scope": {
+        "in": [
+          "BIZ.COMMERCE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M09 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M16-BIZ-COMMERCE-0001",
+          "statement": "Module BIZ/COMMERCE compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M16-BIZ-COMMERCE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement BIZ COMMERCE types and handlers",
+        "Add deterministic unit tests for COMMERCE",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify BIZ COMMERCE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M16-BIZ-COMMERCE-0001",
+            "kind": "unit",
+            "name": "test_biz_commerce",
+            "status": "existing_verified",
+            "expected_result": "BIZ COMMERCE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-BIZ-COMMERCE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary BIZ COMMERCE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce BIZ/COMMERCE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in BIZ/COMMERCE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `biz.commerce` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert BIZ/COMMERCE feature changes in crates/crayon-business/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M16-BIZ-COMMERCE-0001",
+          "kind": "adr",
+          "label": "Context for BIZ/COMMERCE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M16",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M16-BIZ-COMMERCE-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-business/src/lib.rs",
+          "uri": "crates/crayon-business/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-biz",
+      "labels": [
+        "e",
+        "m16",
+        "biz"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M16-BIZ-BILLING-0001",
+      "title": "Build and verify BIZ BILLING module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M16",
+      "universe_id": "U10-BUSINESS",
+      "domain_id": "BIZ",
+      "capability_id": "BILLING",
+      "requirement_ids": [
+        "CRY-REQ-BIZ-BILLING-0001"
+      ],
+      "epic_id": "CRY-EPIC-BIZ-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M16-BIZ-COMMERCE-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement BIZ capability BILLING inside crates/crayon-business/src/lib.rs (Business, CRM, Commerce and Billing).",
+      "problem_statement": "Workspace lacks verified end-to-end BIZ/BILLING behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M16-BIZ-BILLING-0001: Append immutable debit/credit journal entries, invoices, and usage-based charges.",
+      "scope": {
+        "in": [
+          "BIZ.BILLING API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M09 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M16-BIZ-BILLING-0001",
+          "statement": "Module BIZ/BILLING compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M16-BIZ-BILLING-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement BIZ BILLING types and handlers",
+        "Add deterministic unit tests for BILLING",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify BIZ BILLING compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M16-BIZ-BILLING-0001",
+            "kind": "unit",
+            "name": "test_biz_billing",
+            "status": "existing_verified",
+            "expected_result": "BIZ BILLING contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-BIZ-BILLING-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary BIZ BILLING module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce BIZ/BILLING capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in BIZ/BILLING without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `biz.billing` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert BIZ/BILLING feature changes in crates/crayon-business/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M16-BIZ-BILLING-0001",
+          "kind": "adr",
+          "label": "Context for BIZ/BILLING",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M16",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M16-BIZ-BILLING-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-business/src/lib.rs",
+          "uri": "crates/crayon-business/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-biz",
+      "labels": [
+        "e",
+        "m16",
+        "biz"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M16-BIZ-WEBHOOK-0001",
+      "title": "Build and verify BIZ WEBHOOK module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M16",
+      "universe_id": "U10-BUSINESS",
+      "domain_id": "BIZ",
+      "capability_id": "WEBHOOK",
+      "requirement_ids": [
+        "CRY-REQ-BIZ-WEBHOOK-0001"
+      ],
+      "epic_id": "CRY-EPIC-BIZ-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M16-BIZ-BILLING-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement BIZ capability WEBHOOK inside crates/crayon-business/src/lib.rs (Business, CRM, Commerce and Billing).",
+      "problem_statement": "Workspace lacks verified end-to-end BIZ/WEBHOOK behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M16-BIZ-WEBHOOK-0001: Verify HMAC-SHA256 webhook signatures with replay timestamp tolerance windows.",
+      "scope": {
+        "in": [
+          "BIZ.WEBHOOK API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M09 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M16-BIZ-WEBHOOK-0001",
+          "statement": "Module BIZ/WEBHOOK compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M16-BIZ-WEBHOOK-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement BIZ WEBHOOK types and handlers",
+        "Add deterministic unit tests for WEBHOOK",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify BIZ WEBHOOK compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M16-BIZ-WEBHOOK-0001",
+            "kind": "unit",
+            "name": "test_biz_webhook",
+            "status": "existing_verified",
+            "expected_result": "BIZ WEBHOOK contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-BIZ-WEBHOOK-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary BIZ WEBHOOK module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce BIZ/WEBHOOK capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in BIZ/WEBHOOK without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `biz.webhook` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert BIZ/WEBHOOK feature changes in crates/crayon-business/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M16-BIZ-WEBHOOK-0001",
+          "kind": "adr",
+          "label": "Context for BIZ/WEBHOOK",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M16",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M16-BIZ-WEBHOOK-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-business/src/lib.rs",
+          "uri": "crates/crayon-business/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-biz",
+      "labels": [
+        "e",
+        "m16",
+        "biz"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M17-MEDIA-PIPELINE-0001",
+      "title": "Build and verify MEDIA PIPELINE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M17",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "MEDIA",
+      "capability_id": "PIPELINE",
+      "requirement_ids": [
+        "CRY-REQ-MEDIA-PIPELINE-0001"
+      ],
+      "epic_id": "CRY-EPIC-MEDIA-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M05-AIGW-CANONICAL-0001",
+        "CRY-M07-AGENT-HARNESS-0001",
+        "CRY-M09-WORK-PROJECT-0001",
+        "CRY-M10-KNOW-VAULT-0001",
+        "CRY-M11-FLOW-GRAPH-0001",
+        "CRY-M16-BIZ-CRM-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement MEDIA capability PIPELINE inside crates/crayon-business/src/media.rs (Media Factory and Content Production).",
+      "problem_statement": "Workspace lacks verified end-to-end MEDIA/PIPELINE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M17-MEDIA-PIPELINE-0001: Coordinate script, storyboard, voiceover, and subtitle stages per media job.",
+      "scope": {
+        "in": [
+          "MEDIA.PIPELINE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M10 contracts available",
+        "Milestone dependency M11 contracts available",
+        "Milestone dependency M16 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/media.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M17-MEDIA-PIPELINE-0001",
+          "statement": "Module MEDIA/PIPELINE compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M17-MEDIA-PIPELINE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement MEDIA PIPELINE types and handlers",
+        "Add deterministic unit tests for PIPELINE",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify MEDIA PIPELINE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M17-MEDIA-PIPELINE-0001",
+            "kind": "unit",
+            "name": "test_media_pipeline",
+            "status": "existing_verified",
+            "expected_result": "MEDIA PIPELINE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-MEDIA-PIPELINE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/media.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/media.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/media.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary MEDIA PIPELINE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce MEDIA/PIPELINE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in MEDIA/PIPELINE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `media.pipeline` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert MEDIA/PIPELINE feature changes in crates/crayon-business/src/media.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M17-MEDIA-PIPELINE-0001",
+          "kind": "adr",
+          "label": "Context for MEDIA/PIPELINE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M17",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M17-MEDIA-PIPELINE-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-business/src/media.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-media",
+      "labels": [
+        "e",
+        "m17",
+        "media"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M17-MEDIA-LICENSE-0001",
+      "title": "Build and verify MEDIA LICENSE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M17",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "MEDIA",
+      "capability_id": "LICENSE",
+      "requirement_ids": [
+        "CRY-REQ-MEDIA-LICENSE-0001"
+      ],
+      "epic_id": "CRY-EPIC-MEDIA-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M17-MEDIA-PIPELINE-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement MEDIA capability LICENSE inside crates/crayon-business/src/media.rs (Media Factory and Content Production).",
+      "problem_statement": "Workspace lacks verified end-to-end MEDIA/LICENSE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M17-MEDIA-LICENSE-0001: Attach provenance license metadata and attribution rules to media assets.",
+      "scope": {
+        "in": [
+          "MEDIA.LICENSE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M10 contracts available",
+        "Milestone dependency M11 contracts available",
+        "Milestone dependency M16 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/media.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M17-MEDIA-LICENSE-0001",
+          "statement": "Module MEDIA/LICENSE compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M17-MEDIA-LICENSE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement MEDIA LICENSE types and handlers",
+        "Add deterministic unit tests for LICENSE",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify MEDIA LICENSE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M17-MEDIA-LICENSE-0001",
+            "kind": "unit",
+            "name": "test_media_license",
+            "status": "existing_verified",
+            "expected_result": "MEDIA LICENSE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-MEDIA-LICENSE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/media.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/media.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/media.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary MEDIA LICENSE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce MEDIA/LICENSE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in MEDIA/LICENSE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `media.license` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert MEDIA/LICENSE feature changes in crates/crayon-business/src/media.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M17-MEDIA-LICENSE-0001",
+          "kind": "adr",
+          "label": "Context for MEDIA/LICENSE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M17",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M17-MEDIA-LICENSE-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-business/src/media.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-media",
+      "labels": [
+        "e",
+        "m17",
+        "media"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M17-MEDIA-RENDER-0001",
+      "title": "Build and verify MEDIA RENDER module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M17",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "MEDIA",
+      "capability_id": "RENDER",
+      "requirement_ids": [
+        "CRY-REQ-MEDIA-RENDER-0001"
+      ],
+      "epic_id": "CRY-EPIC-MEDIA-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M17-MEDIA-LICENSE-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement MEDIA capability RENDER inside crates/crayon-business/src/media.rs (Media Factory and Content Production).",
+      "problem_statement": "Workspace lacks verified end-to-end MEDIA/RENDER behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M17-MEDIA-RENDER-0001: Produce deterministic FFmpeg filtergraph manifests and caption timing tracks.",
+      "scope": {
+        "in": [
+          "MEDIA.RENDER API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M10 contracts available",
+        "Milestone dependency M11 contracts available",
+        "Milestone dependency M16 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/media.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M17-MEDIA-RENDER-0001",
+          "statement": "Module MEDIA/RENDER compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M17-MEDIA-RENDER-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement MEDIA RENDER types and handlers",
+        "Add deterministic unit tests for RENDER",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify MEDIA RENDER compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M17-MEDIA-RENDER-0001",
+            "kind": "unit",
+            "name": "test_media_render",
+            "status": "existing_verified",
+            "expected_result": "MEDIA RENDER contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-MEDIA-RENDER-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/media.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/media.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/media.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary MEDIA RENDER module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce MEDIA/RENDER capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in MEDIA/RENDER without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `media.render` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert MEDIA/RENDER feature changes in crates/crayon-business/src/media.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M17-MEDIA-RENDER-0001",
+          "kind": "adr",
+          "label": "Context for MEDIA/RENDER",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M17",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M17-MEDIA-RENDER-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-business/src/media.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-media",
+      "labels": [
+        "e",
+        "m17",
+        "media"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M17-MEDIA-PUBLISH-0001",
+      "title": "Build and verify MEDIA PUBLISH module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M17",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "MEDIA",
+      "capability_id": "PUBLISH",
+      "requirement_ids": [
+        "CRY-REQ-MEDIA-PUBLISH-0001"
+      ],
+      "epic_id": "CRY-EPIC-MEDIA-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M17-MEDIA-RENDER-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement MEDIA capability PUBLISH inside crates/crayon-business/src/media.rs (Media Factory and Content Production).",
+      "problem_statement": "Workspace lacks verified end-to-end MEDIA/PUBLISH behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M17-MEDIA-PUBLISH-0001: Export release-ready media bundles alongside checksummed metadata manifests.",
+      "scope": {
+        "in": [
+          "MEDIA.PUBLISH API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M05 contracts available",
+        "Milestone dependency M07 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M10 contracts available",
+        "Milestone dependency M11 contracts available",
+        "Milestone dependency M16 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/media.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M17-MEDIA-PUBLISH-0001",
+          "statement": "Module MEDIA/PUBLISH compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M17-MEDIA-PUBLISH-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement MEDIA PUBLISH types and handlers",
+        "Add deterministic unit tests for PUBLISH",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify MEDIA PUBLISH compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M17-MEDIA-PUBLISH-0001",
+            "kind": "unit",
+            "name": "test_media_publish",
+            "status": "existing_verified",
+            "expected_result": "MEDIA PUBLISH contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-MEDIA-PUBLISH-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/media.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/media.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/media.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary MEDIA PUBLISH module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce MEDIA/PUBLISH capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in MEDIA/PUBLISH without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `media.publish` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert MEDIA/PUBLISH feature changes in crates/crayon-business/src/media.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M17-MEDIA-PUBLISH-0001",
+          "kind": "adr",
+          "label": "Context for MEDIA/PUBLISH",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M17",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M17-MEDIA-PUBLISH-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-business/src/media.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-media",
+      "labels": [
+        "e",
+        "m17",
+        "media"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M18-OUTREACH-INBOX-0001",
+      "title": "Build and verify OUTREACH INBOX module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M18",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "OUTREACH",
+      "capability_id": "INBOX",
+      "requirement_ids": [
+        "CRY-REQ-OUTREACH-INBOX-0001"
+      ],
+      "epic_id": "CRY-EPIC-OUTREACH-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001",
+        "CRY-M09-WORK-PROJECT-0001",
+        "CRY-M16-BIZ-CRM-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement OUTREACH capability INBOX inside crates/crayon-business/src/outreach.rs (Outreach, Reach and Revenue Intelligence).",
+      "problem_statement": "Workspace lacks verified end-to-end OUTREACH/INBOX behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M18-OUTREACH-INBOX-0001: Thread inbound replies and bounce notifications against campaign recipients.",
+      "scope": {
+        "in": [
+          "OUTREACH.INBOX API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M16 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/outreach.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M18-OUTREACH-INBOX-0001",
+          "statement": "Module OUTREACH/INBOX compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M18-OUTREACH-INBOX-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement OUTREACH INBOX types and handlers",
+        "Add deterministic unit tests for INBOX",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify OUTREACH INBOX compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M18-OUTREACH-INBOX-0001",
+            "kind": "unit",
+            "name": "test_outreach_inbox",
+            "status": "existing_verified",
+            "expected_result": "OUTREACH INBOX contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-OUTREACH-INBOX-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/outreach.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/outreach.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/outreach.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary OUTREACH INBOX module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce OUTREACH/INBOX capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in OUTREACH/INBOX without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `outreach.inbox` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert OUTREACH/INBOX feature changes in crates/crayon-business/src/outreach.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M18-OUTREACH-INBOX-0001",
+          "kind": "adr",
+          "label": "Context for OUTREACH/INBOX",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M18",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M18-OUTREACH-INBOX-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-business/src/outreach.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T01:44:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-outreach",
+      "labels": [
+        "e",
+        "m18",
+        "outreach"
+      ],
+      "notes": "Verified via CRAYON Agent-Reach bridge (crayon-business::reach, crayon reach CLI, and /api/v1/reach/* server routes, T65-T67).",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M18-OUTREACH-CONSENT-0001",
+      "title": "Build and verify OUTREACH CONSENT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M18",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "OUTREACH",
+      "capability_id": "CONSENT",
+      "requirement_ids": [
+        "CRY-REQ-OUTREACH-CONSENT-0001"
+      ],
+      "epic_id": "CRY-EPIC-OUTREACH-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M18-OUTREACH-INBOX-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement OUTREACH capability CONSENT inside crates/crayon-business/src/outreach.rs (Outreach, Reach and Revenue Intelligence).",
+      "problem_statement": "Workspace lacks verified end-to-end OUTREACH/CONSENT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M18-OUTREACH-CONSENT-0001: Require explicit opt-in consent timestamps before enqueueing outreach messages.",
+      "scope": {
+        "in": [
+          "OUTREACH.CONSENT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M16 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/outreach.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M18-OUTREACH-CONSENT-0001",
+          "statement": "Module OUTREACH/CONSENT compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M18-OUTREACH-CONSENT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement OUTREACH CONSENT types and handlers",
+        "Add deterministic unit tests for CONSENT",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify OUTREACH CONSENT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M18-OUTREACH-CONSENT-0001",
+            "kind": "unit",
+            "name": "test_outreach_consent",
+            "status": "existing_verified",
+            "expected_result": "OUTREACH CONSENT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-OUTREACH-CONSENT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/outreach.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/outreach.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/outreach.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary OUTREACH CONSENT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce OUTREACH/CONSENT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in OUTREACH/CONSENT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `outreach.consent` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert OUTREACH/CONSENT feature changes in crates/crayon-business/src/outreach.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M18-OUTREACH-CONSENT-0001",
+          "kind": "adr",
+          "label": "Context for OUTREACH/CONSENT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M18",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M18-OUTREACH-CONSENT-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-business/src/outreach.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-outreach",
+      "labels": [
+        "e",
+        "m18",
+        "outreach"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M18-OUTREACH-SUPPRESS-0001",
+      "title": "Build and verify OUTREACH SUPPRESS module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M18",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "OUTREACH",
+      "capability_id": "SUPPRESS",
+      "requirement_ids": [
+        "CRY-REQ-OUTREACH-SUPPRESS-0001"
+      ],
+      "epic_id": "CRY-EPIC-OUTREACH-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M18-OUTREACH-CONSENT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement OUTREACH capability SUPPRESS inside crates/crayon-business/src/outreach.rs (Outreach, Reach and Revenue Intelligence).",
+      "problem_statement": "Workspace lacks verified end-to-end OUTREACH/SUPPRESS behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M18-OUTREACH-SUPPRESS-0001: Enforce global unsubscribe and domain blocklists ahead of every send attempt.",
+      "scope": {
+        "in": [
+          "OUTREACH.SUPPRESS API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M16 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/outreach.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M18-OUTREACH-SUPPRESS-0001",
+          "statement": "Module OUTREACH/SUPPRESS compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M18-OUTREACH-SUPPRESS-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement OUTREACH SUPPRESS types and handlers",
+        "Add deterministic unit tests for SUPPRESS",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify OUTREACH SUPPRESS compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M18-OUTREACH-SUPPRESS-0001",
+            "kind": "unit",
+            "name": "test_outreach_suppress",
+            "status": "existing_verified",
+            "expected_result": "OUTREACH SUPPRESS contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-OUTREACH-SUPPRESS-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/outreach.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/outreach.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/outreach.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary OUTREACH SUPPRESS module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce OUTREACH/SUPPRESS capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in OUTREACH/SUPPRESS without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `outreach.suppress` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert OUTREACH/SUPPRESS feature changes in crates/crayon-business/src/outreach.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M18-OUTREACH-SUPPRESS-0001",
+          "kind": "adr",
+          "label": "Context for OUTREACH/SUPPRESS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M18",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M18-OUTREACH-SUPPRESS-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-business/src/outreach.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-outreach",
+      "labels": [
+        "e",
+        "m18",
+        "outreach"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M18-OUTREACH-ATTRIB-0001",
+      "title": "Build and verify OUTREACH ATTRIB module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P2",
+      "risk": "medium",
+      "size": "M",
+      "milestone_id": "M18",
+      "universe_id": "U11-GROWTH",
+      "domain_id": "OUTREACH",
+      "capability_id": "ATTRIB",
+      "requirement_ids": [
+        "CRY-REQ-OUTREACH-ATTRIB-0001"
+      ],
+      "epic_id": "CRY-EPIC-OUTREACH-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M18-OUTREACH-SUPPRESS-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement OUTREACH capability ATTRIB inside crates/crayon-business/src/outreach.rs (Outreach, Reach and Revenue Intelligence).",
+      "problem_statement": "Workspace lacks verified end-to-end OUTREACH/ATTRIB behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M18-OUTREACH-ATTRIB-0001: Link reply events and conversions back to originating outreach touchpoints.",
+      "scope": {
+        "in": [
+          "OUTREACH.ATTRIB API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M09 contracts available",
+        "Milestone dependency M16 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-business/src/outreach.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M18-OUTREACH-ATTRIB-0001",
+          "statement": "Module OUTREACH/ATTRIB compiles with zero errors and passes cargo test -p crayon-business.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M18-OUTREACH-ATTRIB-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement OUTREACH ATTRIB types and handlers",
+        "Add deterministic unit tests for ATTRIB",
+        "Run `cargo test -p crayon-business`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-business",
+            "status": "verified",
+            "purpose": "Verify OUTREACH ATTRIB compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M18-OUTREACH-ATTRIB-0001",
+            "kind": "unit",
+            "name": "test_outreach_attrib",
+            "status": "existing_verified",
+            "expected_result": "OUTREACH ATTRIB contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-OUTREACH-ATTRIB-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-business/src/outreach.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-business/src/outreach.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-business/src/outreach.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary OUTREACH ATTRIB module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce OUTREACH/ATTRIB capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in OUTREACH/ATTRIB without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `outreach.attrib` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert OUTREACH/ATTRIB feature changes in crates/crayon-business/src/outreach.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M18-OUTREACH-ATTRIB-0001",
+          "kind": "adr",
+          "label": "Context for OUTREACH/ATTRIB",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M18",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M18-OUTREACH-ATTRIB-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-business/src/outreach.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T01:44:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-e-outreach",
+      "labels": [
+        "e",
+        "m18",
+        "outreach"
+      ],
+      "notes": "Verified via CRAYON Agent-Reach bridge (crayon-business::reach, crayon reach CLI, and /api/v1/reach/* server routes, T65-T67).",
+      "supersedes": [],
+      "deferred_reason": null
+    }
+  ],
+  "decisions_required": [
+    {
+      "id": "ADR-029",
+      "title": "Decimal money, multi-currency, tax jurisdiction, and payment adapters",
+      "question": "Which verified architecture and boundaries govern decimal money, multi-currency, tax jurisdiction, and payment adapters?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for decimal money, multi-currency, tax jurisdiction, and payment adapters",
+        "Deferred external runtime dependency for decimal money, multi-currency, tax jurisdiction, and payment adapters"
+      ],
+      "impact": "critical",
+      "related_requirement_ids": [
+        "CRY-REQ-BIZ-BILLING-0001",
+        "CRY-REQ-BIZ-COMMERCE-0001",
+        "CRY-REQ-BIZ-CRM-0001",
+        "CRY-REQ-BIZ-WEBHOOK-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M16-BIZ-BILLING-0001",
+        "CRY-M16-BIZ-COMMERCE-0001",
+        "CRY-M16-BIZ-CRM-0001",
+        "CRY-M16-BIZ-WEBHOOK-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-029-business-decimal-money-and-payments.md"
+    },
+    {
+      "id": "ADR-030",
+      "title": "Media render manifest pinning, FFmpeg arg isolation, and asset license gate",
+      "question": "Which verified architecture and boundaries govern media render manifest pinning, ffmpeg arg isolation, and asset license gate?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for media render manifest pinning, ffmpeg arg isolation, and asset license gate",
+        "Deferred external runtime dependency for media render manifest pinning, ffmpeg arg isolation, and asset license gate"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-MEDIA-LICENSE-0001",
+        "CRY-REQ-MEDIA-PIPELINE-0001",
+        "CRY-REQ-MEDIA-PUBLISH-0001",
+        "CRY-REQ-MEDIA-RENDER-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M17-MEDIA-LICENSE-0001",
+        "CRY-M17-MEDIA-PIPELINE-0001",
+        "CRY-M17-MEDIA-PUBLISH-0001",
+        "CRY-M17-MEDIA-RENDER-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-030-media-render-manifest-and-licensing.md"
+    },
+    {
+      "id": "ADR-031",
+      "title": "Outreach consent, suppression list, AgentReach ambiguity, and rate policy",
+      "question": "Which verified architecture and boundaries govern outreach consent, suppression list, agentreach ambiguity, and rate policy?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for outreach consent, suppression list, agentreach ambiguity, and rate policy",
+        "Deferred external runtime dependency for outreach consent, suppression list, agentreach ambiguity, and rate policy"
+      ],
+      "impact": "high",
+      "related_requirement_ids": [
+        "CRY-REQ-OUTREACH-ATTRIB-0001",
+        "CRY-REQ-OUTREACH-CONSENT-0001",
+        "CRY-REQ-OUTREACH-INBOX-0001",
+        "CRY-REQ-OUTREACH-SUPPRESS-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M18-OUTREACH-ATTRIB-0001",
+        "CRY-M18-OUTREACH-CONSENT-0001",
+        "CRY-M18-OUTREACH-INBOX-0001",
+        "CRY-M18-OUTREACH-SUPPRESS-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-031-outreach-consent-suppression-and-agentreach.md"
+    }
+  ],
+  "global_gates": [],
+  "deferred_items": [],
+  "assumptions": [],
+  "unresolved_questions": []
+}

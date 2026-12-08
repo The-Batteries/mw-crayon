@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W10",
+  "title": "Phase 2 Full Verification and Stage-2 Hostile Audit",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W10/T54",
+      "code": "T54",
+      "kind": "task",
+      "title": "Run full Phase 2 workspace verification and save transcript",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "deep",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/phase2_verification.txt"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W10.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python -c \"assert all(k in open('.brain/audit/phase2_verification.txt',encoding='utf-8').read() for k in ('CARGO_TEST_RC=0','CARGO_CLIPPY_RC=0'))\"",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "All workspace tests, clippy, apps/web checks, and schema tests pass in phase2_verification.txt"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T54",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T54.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W10/T55",
+      "code": "T55",
+      "kind": "task",
+      "title": "Execute Stage-2 cross-family hostile audit on Phase 2 deliverables",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "deep",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          ".brain/audit/phase2_hostile_audit.md"
+        ],
+        "owner_globs": [],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W10.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "python .brain/scripts/test_validator.py",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "Cross-family hostile auditor certifies UNBROKEN in phase2_hostile_audit.md"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T55",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T55.proof.json"
+      }
+    }
+  ]
+}

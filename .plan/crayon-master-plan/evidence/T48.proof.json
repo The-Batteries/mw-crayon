@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W8/T48",
+  "code": "T48",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-cli --offline",
+      "exit_code": 0,
+      "duration_ms": 362,
+      "stdout_sha256": "937647095b238caabb440f6f8a95f9726e910ecf95aa421120adc7f6a5f7b6ed",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 7 tests\ntest tests::json_output_for_invalid_addon_is_an_error ... ok\ntest tests::status_reports_all_universes ... ok\ntest tests::doctor_reports_ready_kernel ... ok\ntest tests::universes_lists_twelve_ids ... ok\ntest tests::cli_parses_and_validates_addon_ids ... ok\ntest tests::check_permission_validates_forms ... ok\ntest tests::json_flag_is_global_and_applies_to_commands ... ok\n\ntest result"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "apps/cli subcommands and unit tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:38:18.878Z",
+  "envelope_sha256": "3d18ab836102d7c8ed023562c453952e30d44f1bfc36e3bfc4abdd7f201477f4"
+}

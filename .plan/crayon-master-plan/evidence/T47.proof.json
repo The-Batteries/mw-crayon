@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W8/T47",
+  "code": "T47",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-server --offline",
+      "exit_code": 0,
+      "duration_ms": 379,
+      "stdout_sha256": "2ae112ffda94dd370d5557afca46de84aa9e55fd1650abc169162cac182b37bb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 10 tests\ntest tests::test_readyz ... ok\ntest tests::test_security_headers_presence ... ok\ntest tests::test_healthz ... ok\ntest tests::test_business_ledger_route ... ok\ntest tests::test_rbac_rejection_on_protected_post_without_role ... ok\ntest tests::test_ai_normalize ... ok\ntest tests::test_universes ... ok\ntest tests::test_cloud_status_route ... ok\ntest tests::test_knowledge_search_route"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "apps/server compiles with routes for all universes and integration tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:56:04.659Z",
+  "envelope_sha256": "06b6e24d36b0facae21b6c2fc84216422769101787b8f2b4bf657be5f789072d"
+}

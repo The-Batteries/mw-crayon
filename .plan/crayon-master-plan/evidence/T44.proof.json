@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W7/T44",
+  "code": "T44",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-network --offline",
+      "exit_code": 0,
+      "duration_ms": 420,
+      "stdout_sha256": "7417e5aaf0da16c834a9a26a90608d0d60d43d5a77ee3742fffa1939901f7a2b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 9 tests\ntest nas_client_and_radius_packet ... ok\ntest radius_coa_types ... ok\ntest radius_accounting_session_lifecycle ... ok\ntest radius_vsa_map ... ok\ntest radius_ipam_allocate ... ok\ntest radius_server_register_nas_secret_validation ... ok\ntest radius_code_and_transport_mode"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "crayon-network RADIUS and WireGuard modules compile and network_aaa_vpn_tests pass",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T17:38:16.602Z",
+  "envelope_sha256": "b41e6d8fee78af2a26e93c237ebbe766bf3b836b9017769ee19325e9fc9c05e6"
+}

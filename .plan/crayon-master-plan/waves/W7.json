@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "crayon-master-plan",
+  "wave_id": "W7",
+  "title": "Deep Crates Batch 2 (Network, Business, Observability)",
+  "tasks": [
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W7/T44",
+      "code": "T44",
+      "kind": "task",
+      "title": "Deepen crayon-network RADIUS RFC modules, IPAM, and WireGuard",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-network/src/lib.rs",
+          "crates/crayon-network/src/wireguard.rs",
+          "crates/crayon-network/src/radius/mod.rs"
+        ],
+        "owner_globs": [
+          "crates/crayon-network/src/radius/packet.rs",
+          "crates/crayon-network/src/radius/vsa.rs",
+          "crates/crayon-network/src/radius/accounting.rs",
+          "crates/crayon-network/src/radius/coa.rs",
+          "crates/crayon-network/src/radius/ipam.rs",
+          "crates/crayon-network/tests/network_aaa_vpn_tests.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W7.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-network --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "crayon-network RADIUS and WireGuard modules compile and network_aaa_vpn_tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T44",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T44.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W7/T45",
+      "code": "T45",
+      "kind": "task",
+      "title": "Deepen crayon-business CRM, commerce, billing, media, and outreach",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-business/src/lib.rs",
+          "crates/crayon-business/src/crm.rs",
+          "crates/crayon-business/src/commerce.rs"
+        ],
+        "owner_globs": [
+          "crates/crayon-business/src/billing.rs",
+          "crates/crayon-business/src/media.rs",
+          "crates/crayon-business/src/outreach.rs",
+          "crates/crayon-business/tests/business_ops_tests.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W7.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-business --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "crayon-business modular implementation compiles and business_ops_tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T45",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T45.proof.json"
+      }
+    },
+    {
+      "urn": "urn:mw:work:local/repo:crayon-master-plan:W7/T46",
+      "code": "T46",
+      "kind": "task",
+      "title": "Deepen crayon-observability redaction, audit chain, metrics, and cost",
+      "lifecycle": {
+        "status": "done",
+        "delivery_stage": "verified_dev",
+        "model_tier": "standard",
+        "risk_tier": "R2",
+        "attempts": 0
+      },
+      "governance": {
+        "owner_files": [
+          "crates/crayon-observability/src/lib.rs",
+          "crates/crayon-observability/src/redaction.rs",
+          "crates/crayon-observability/src/audit_chain.rs"
+        ],
+        "owner_globs": [
+          "crates/crayon-observability/src/metrics.rs",
+          "crates/crayon-observability/src/cost.rs",
+          "crates/crayon-observability/tests/observability_tests.rs"
+        ],
+        "invariants": [],
+        "do_not": [
+          "Never modify files outside owner_files/owner_globs"
+        ]
+      },
+      "graph": {
+        "depends_on": []
+      },
+      "knowledge": {
+        "spec_files": [
+          ".plan/crayon-master-plan/specs/W7.md"
+        ],
+        "adr_files": [
+          ".plan/crayon-master-plan/ADR-001-crayon-master-plan.md"
+        ],
+        "invariant_urns": [],
+        "doc_urns": []
+      },
+      "verification": {
+        "commands": [
+          {
+            "cmd": "cargo test -p crayon-observability --offline",
+            "expected_exit_code": 0
+          }
+        ],
+        "acceptance_criteria": [
+          "crayon-observability modular implementation compiles and observability_tests pass"
+        ]
+      },
+      "projections": {
+        "taskos_code": "T46",
+        "evidence_ref": ".plan/crayon-master-plan/evidence/T46.proof.json"
+      }
+    }
+  ]
+}

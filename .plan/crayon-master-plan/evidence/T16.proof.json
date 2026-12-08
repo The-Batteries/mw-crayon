@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W4/T16",
+  "code": "T16",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test -p crayon-core",
+      "exit_code": 0,
+      "duration_ms": 516,
+      "stdout_sha256": "939ddb56bb283fcd502014a0cf3975938f4b21e0af7a25c9fe07e91cfec94969",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 10 tests\ntest all_eight_actor_types_roundtrip_snake_case ... ok\ntest money_decimal_arithmetic_and_currency_mismatch_rejection ... ok\ntest config_registry_precedence_and_sensitive_redaction ... ok\ntest cross_workspace_and_cross_org_access_denied_by_default ... ok\ntest ai_agent_c"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "cargo check --workspace --tests and cargo test -p crayon-core exit 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "deep",
+  "agent_runtime": "coordinator",
+  "verified_at": "2026-12-08T16:23:36.878Z",
+  "envelope_sha256": "9305f7ad04baca9cbc5ea09b4d8a68a3748312819d5b1b08c460779898bafc69"
+}

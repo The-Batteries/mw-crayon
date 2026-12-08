@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W1/T06",
+  "code": "T06",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python -c \"import glob; files=glob.glob('.brain/decisions/ADR-*.md'); assert sum(1 for f in files if any(f'ADR-{i:03d}' in f for i in range(1,19)))==18\"",
+      "exit_code": 0,
+      "duration_ms": 202,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "18 proposed ADR markdown files exist for ADR-001 through ADR-018",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "standard",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T16:54:19.783Z",
+  "envelope_sha256": "6fe09f3a869a201842d7b07893aa86f6167e7bf65820bdf7a3fe46150acad1d6"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W14/T72b",
+  "code": "T72b",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "plan-taskos lint crayon-master-plan",
+      "exit_code": 0,
+      "duration_ms": 798,
+      "stdout_sha256": "c6a1f739fe3b9af81f9537f204c32c8510eff85ed197c4f9443410720d41138d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "PASS crayon-master-plan (errors=0, conflicts=0, cycles=0)\n\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T72b verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:57:01.540Z",
+  "envelope_sha256": "5b6fd332837e871aefe26dead76dca7fe0faddfea86104a930f0de54818f96f9"
+}

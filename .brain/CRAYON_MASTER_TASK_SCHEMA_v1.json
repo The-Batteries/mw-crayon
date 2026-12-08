@@ -1,0 +1,400 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://crayon.local/schemas/master_task.schema.json",
+  "title": "CRAYON Master Task Plan",
+  "description": "Schema for a repository-audited CRAYON execution backlog. This validates structure; semantic checks such as dependency DAGs and duplicate outcomes require a separate validator.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project",
+    "blueprint",
+    "generation",
+    "milestones",
+    "requirements",
+    "epics",
+    "tasks",
+    "global_gates",
+    "decisions_required",
+    "deferred_items",
+    "id_registry",
+    "validation"
+  ],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "project": {"$ref": "#/$defs/project"},
+    "blueprint": {"$ref": "#/$defs/blueprint"},
+    "generation": {"$ref": "#/$defs/generation"},
+    "milestones": {"type": "array", "items": {"$ref": "#/$defs/milestone"}},
+    "requirements": {"type": "array", "items": {"$ref": "#/$defs/requirement"}},
+    "epics": {"type": "array", "items": {"$ref": "#/$defs/epic"}},
+    "tasks": {"type": "array", "items": {"$ref": "#/$defs/task"}},
+    "global_gates": {"type": "array", "items": {"$ref": "#/$defs/gate"}},
+    "decisions_required": {"type": "array", "items": {"$ref": "#/$defs/decision"}},
+    "deferred_items": {"type": "array", "items": {"$ref": "#/$defs/deferredItem"}},
+    "id_registry": {"$ref": "#/$defs/idRegistry"},
+    "validation": {"$ref": "#/$defs/validation"}
+  },
+  "$defs": {
+    "nonEmpty": {"type": "string", "minLength": 1},
+    "nullableString": {"type": ["string", "null"]},
+    "stringArray": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "repository", "primary_stack"],
+      "properties": {
+        "id": {"type": "string", "const": "crayon"},
+        "name": {"type": "string", "const": "CRAYON — COLORING UNIVERSE"},
+        "repository": {"$ref": "#/$defs/nullableString"},
+        "primary_stack": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      }
+    },
+    "blueprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["document_id", "document", "version", "status"],
+      "properties": {
+        "document_id": {"type": "string", "const": "CRY-BP-001"},
+        "document": {"type": "string"},
+        "version": {"type": "string"},
+        "status": {"type": "string", "enum": ["draft", "planning_baseline", "approved", "superseded"]}
+      }
+    },
+    "generation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "repository_commit", "branch", "generated_at", "planner_version", "assumptions", "unresolved_questions", "evidence_summary"],
+      "properties": {
+        "mode": {"type": "string", "enum": ["plan_only", "refresh_plan", "delta_plan"]},
+        "repository_commit": {"$ref": "#/$defs/nullableString"},
+        "branch": {"$ref": "#/$defs/nullableString"},
+        "generated_at": {"type": ["string", "null"], "format": "date-time"},
+        "planner_version": {"$ref": "#/$defs/nullableString"},
+        "assumptions": {"type": "array", "items": {"$ref": "#/$defs/assumption"}},
+        "unresolved_questions": {"type": "array", "items": {"$ref": "#/$defs/question"}},
+        "evidence_summary": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}
+      }
+    },
+    "assumption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "statement", "evidence_status", "impact", "owner"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmpty"},
+        "statement": {"$ref": "#/$defs/nonEmpty"},
+        "evidence_status": {"type": "string", "enum": ["inferred", "proposed", "unknown"]},
+        "impact": {"type": "string", "enum": ["low", "medium", "high", "critical"]},
+        "owner": {"$ref": "#/$defs/nullableString"},
+        "related_requirement_ids": {"$ref": "#/$defs/stringArray"}
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "question", "why_blocking", "blocking_scope", "suggested_owner"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmpty"},
+        "question": {"$ref": "#/$defs/nonEmpty"},
+        "why_blocking": {"$ref": "#/$defs/nonEmpty"},
+        "blocking_scope": {"type": "string", "enum": ["task", "epic", "milestone", "global"]},
+        "suggested_owner": {"$ref": "#/$defs/nullableString"},
+        "related_ids": {"$ref": "#/$defs/stringArray"}
+      }
+    },
+    "milestone": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "goal", "depends_on", "status", "priority", "requirement_ids", "task_ids", "exit_criteria", "verification_gates", "known_risks"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^M[0-9]{2}$"},
+        "title": {"$ref": "#/$defs/nonEmpty"},
+        "goal": {"$ref": "#/$defs/nonEmpty"},
+        "depends_on": {"$ref": "#/$defs/stringArray"},
+        "status": {"type": "string", "enum": ["not_started", "design_in_progress", "design_complete", "implementation_in_progress", "implementation_complete", "verified", "blocked", "deferred"]},
+        "priority": {"$ref": "#/$defs/priority"},
+        "requirement_ids": {"$ref": "#/$defs/stringArray"},
+        "task_ids": {"$ref": "#/$defs/stringArray"},
+        "exit_criteria": {"type": "array", "items": {"$ref": "#/$defs/criterion"}},
+        "verification_gates": {"type": "array", "items": {"$ref": "#/$defs/gateReference"}},
+        "known_risks": {"type": "array", "items": {"$ref": "#/$defs/riskItem"}}
+      }
+    },
+    "requirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "universe_id", "domain_id", "capability_id", "normative_level", "lifecycle", "current_state", "description", "rationale", "acceptance_criteria", "evidence_refs", "task_ids", "milestone_id"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^CRY-REQ-[A-Z0-9-]+-[0-9]{4}$"},
+        "title": {"$ref": "#/$defs/nonEmpty"},
+        "universe_id": {"$ref": "#/$defs/nonEmpty"},
+        "domain_id": {"$ref": "#/$defs/nonEmpty"},
+        "capability_id": {"$ref": "#/$defs/nonEmpty"},
+        "normative_level": {"type": "string", "enum": ["MUST", "MUST_NOT", "SHOULD", "SHOULD_NOT", "MAY"]},
+        "lifecycle": {"type": "string", "enum": ["proposed", "approved", "implemented", "verified", "deprecated"]},
+        "current_state": {"type": "string", "enum": ["verified_done", "partial", "missing", "unknown", "not_applicable", "blocked_by_decision"]},
+        "description": {"$ref": "#/$defs/nonEmpty"},
+        "rationale": {"$ref": "#/$defs/nonEmpty"},
+        "scope_in": {"$ref": "#/$defs/stringArray"},
+        "scope_out": {"$ref": "#/$defs/stringArray"},
+        "acceptance_criteria": {"type": "array", "items": {"$ref": "#/$defs/criterion"}},
+        "evidence_refs": {"type": "array", "items": {"$ref": "#/$defs/evidenceRef"}},
+        "related_adr_ids": {"$ref": "#/$defs/stringArray"},
+        "task_ids": {"$ref": "#/$defs/stringArray"},
+        "milestone_id": {"type": "string", "pattern": "^M[0-9]{2}$"},
+        "not_applicable_reason": {"$ref": "#/$defs/nullableString"}
+      }
+    },
+    "epic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "milestone_id", "domain_id", "title", "outcome", "requirement_ids", "task_ids", "depends_on", "acceptance_criteria"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^CRY-EPIC-[A-Z0-9-]+-[0-9]{4}$"},
+        "milestone_id": {"type": "string", "pattern": "^M[0-9]{2}$"},
+        "domain_id": {"$ref": "#/$defs/nonEmpty"},
+        "title": {"$ref": "#/$defs/nonEmpty"},
+        "outcome": {"$ref": "#/$defs/nonEmpty"},
+        "requirement_ids": {"$ref": "#/$defs/stringArray"},
+        "task_ids": {"$ref": "#/$defs/stringArray"},
+        "depends_on": {"$ref": "#/$defs/stringArray"},
+        "acceptance_criteria": {"type": "array", "items": {"$ref": "#/$defs/criterion"}}
+      }
+    },
+    "priority": {"type": "string", "enum": ["P0", "P1", "P2", "P3"]},
+    "taskType": {"type": "string", "enum": ["audit", "research", "product_requirement", "architecture", "proof_of_concept", "implementation", "refactor", "migration", "integration", "test", "security", "performance", "documentation", "operations", "release"]},
+    "taskStatus": {"type": "string", "enum": ["not_started", "ready", "in_progress", "blocked", "review", "done", "cancelled", "deferred"]},
+    "risk": {"type": "string", "enum": ["low", "medium", "high", "critical"]},
+    "size": {"type": "string", "enum": ["XS", "S", "M", "L"]},
+    "criterion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "statement", "verification_method"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmpty"},
+        "statement": {"$ref": "#/$defs/nonEmpty"},
+        "verification_method": {"type": "string", "enum": ["unit_test", "integration_test", "contract_test", "e2e_test", "security_test", "performance_test", "manual_check", "inspection"]},
+        "test_refs": {"$ref": "#/$defs/stringArray"}
+      }
+    },
+    "verificationCommand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["command", "status", "purpose"],
+      "properties": {
+        "command": {"$ref": "#/$defs/nullableString"},
+        "status": {"type": "string", "enum": ["verified", "unresolved", "planned", "not_applicable"]},
+        "purpose": {"$ref": "#/$defs/nonEmpty"},
+        "expected_exit_code": {"type": ["integer", "null"]},
+        "environment": {"$ref": "#/$defs/nullableString"}
+      }
+    },
+    "verificationTest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["test_id", "kind", "name", "status", "expected_result"],
+      "properties": {
+        "test_id": {"$ref": "#/$defs/nullableString"},
+        "kind": {"type": "string", "enum": ["unit", "component", "integration", "contract", "e2e", "security", "performance", "manual"]},
+        "name": {"$ref": "#/$defs/nonEmpty"},
+        "status": {"type": "string", "enum": ["existing_verified", "planned", "unresolved", "not_applicable"]},
+        "expected_result": {"$ref": "#/$defs/nonEmpty"},
+        "requirement_ids": {"$ref": "#/$defs/stringArray"}
+      }
+    },
+    "targetPath": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "evidence_status", "purpose"],
+      "properties": {
+        "path": {"$ref": "#/$defs/nonEmpty"},
+        "evidence_status": {"type": "string", "enum": ["verified_existing", "candidate_target", "unknown", "not_applicable"]},
+        "purpose": {"$ref": "#/$defs/nonEmpty"},
+        "notes": {"type": "string"}
+      }
+    },
+    "evidenceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "label", "evidence_status"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmpty"},
+        "kind": {"type": "string", "enum": ["source_file", "test", "command_output", "runtime_observation", "official_docs", "source_repository", "adr", "external_reference"]},
+        "label": {"$ref": "#/$defs/nonEmpty"},
+        "uri": {"$ref": "#/$defs/nullableString"},
+        "commit": {"$ref": "#/$defs/nullableString"},
+        "line_or_location": {"$ref": "#/$defs/nullableString"},
+        "evidence_status": {"type": "string", "enum": ["verified_source", "verified_docs", "verified_runtime", "inferred", "proposed", "unknown"]}
+      }
+    },
+    "riskItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["description", "severity", "mitigation"],
+      "properties": {
+        "description": {"$ref": "#/$defs/nonEmpty"},
+        "severity": {"$ref": "#/$defs/risk"},
+        "mitigation": {"$ref": "#/$defs/nonEmpty"},
+        "owner": {"$ref": "#/$defs/nullableString"}
+      }
+    },
+    "gateReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "description", "status"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmpty"},
+        "description": {"$ref": "#/$defs/nonEmpty"},
+        "status": {"type": "string", "enum": ["not_started", "in_progress", "passed", "failed", "blocked", "not_applicable"]}
+      }
+    },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "title", "type", "status", "priority", "risk", "size",
+        "milestone_id", "universe_id", "domain_id", "capability_id", "requirement_ids",
+        "parent_id", "depends_on", "summary", "problem_statement", "desired_outcome",
+        "scope", "preconditions", "implementation_notes", "constraints",
+        "acceptance_criteria", "checklist", "verification", "expected_artifacts",
+        "target_paths", "security_considerations", "data_migration_impact",
+        "observability_requirements", "rollback_or_recovery", "context_refs",
+        "evidence_refs", "created_by_generation", "updated_at"
+      ],
+      "properties": {
+        "id": {"type": "string", "pattern": "^CRY-M[0-9]{2}-[A-Z0-9-]+-[0-9]{4}$"},
+        "title": {"$ref": "#/$defs/nonEmpty"},
+        "type": {"$ref": "#/$defs/taskType"},
+        "status": {"$ref": "#/$defs/taskStatus"},
+        "priority": {"$ref": "#/$defs/priority"},
+        "risk": {"$ref": "#/$defs/risk"},
+        "size": {"$ref": "#/$defs/size"},
+        "milestone_id": {"type": "string", "pattern": "^M[0-9]{2}$"},
+        "universe_id": {"$ref": "#/$defs/nonEmpty"},
+        "domain_id": {"$ref": "#/$defs/nonEmpty"},
+        "capability_id": {"$ref": "#/$defs/nonEmpty"},
+        "requirement_ids": {"$ref": "#/$defs/stringArray"},
+        "epic_id": {"$ref": "#/$defs/nullableString"},
+        "parent_id": {"$ref": "#/$defs/nullableString"},
+        "child_ids": {"$ref": "#/$defs/stringArray"},
+        "depends_on": {"$ref": "#/$defs/stringArray"},
+        "blocks": {"$ref": "#/$defs/stringArray"},
+        "summary": {"$ref": "#/$defs/nonEmpty"},
+        "problem_statement": {"$ref": "#/$defs/nonEmpty"},
+        "desired_outcome": {"$ref": "#/$defs/nonEmpty"},
+        "scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in", "out"],
+          "properties": {"in": {"$ref": "#/$defs/stringArray"}, "out": {"$ref": "#/$defs/stringArray"}}
+        },
+        "preconditions": {"$ref": "#/$defs/stringArray"},
+        "implementation_notes": {"type": "array", "items": {"type": "string"}},
+        "constraints": {"type": "array", "items": {"type": "string"}},
+        "acceptance_criteria": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/criterion"}},
+        "checklist": {"type": "array", "items": {"type": "string"}},
+        "verification": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["commands", "tests", "manual_checks"],
+          "properties": {
+            "commands": {"type": "array", "items": {"$ref": "#/$defs/verificationCommand"}},
+            "tests": {"type": "array", "items": {"$ref": "#/$defs/verificationTest"}},
+            "manual_checks": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "expected_artifacts": {"$ref": "#/$defs/stringArray"},
+        "target_paths": {"type": "array", "items": {"$ref": "#/$defs/targetPath"}},
+        "security_considerations": {"type": "array", "items": {"type": "string"}},
+        "data_migration_impact": {"type": "string"},
+        "observability_requirements": {"type": "array", "items": {"type": "string"}},
+        "rollback_or_recovery": {"type": "string"},
+        "context_refs": {"type": "array", "items": {"$ref": "#/$defs/evidenceRef"}},
+        "evidence_refs": {"type": "array", "items": {"$ref": "#/$defs/evidenceRef"}},
+        "created_by_generation": {"$ref": "#/$defs/nonEmpty"},
+        "updated_at": {"type": ["string", "null"], "format": "date-time"},
+        "estimate_minutes_min": {"type": "integer", "minimum": 0},
+        "estimate_minutes_max": {"type": "integer", "minimum": 0},
+        "assignee_role": {"$ref": "#/$defs/nullableString"},
+        "agent_profile": {"$ref": "#/$defs/nullableString"},
+        "reviewer_role": {"$ref": "#/$defs/nullableString"},
+        "parallel_group": {"$ref": "#/$defs/nullableString"},
+        "labels": {"$ref": "#/$defs/stringArray"},
+        "notes": {"type": "string"},
+        "supersedes": {"$ref": "#/$defs/stringArray"},
+        "deferred_reason": {"$ref": "#/$defs/nullableString"}
+      }
+    },
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "description", "scope", "verification_method", "status", "blocking"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmpty"},
+        "title": {"$ref": "#/$defs/nonEmpty"},
+        "description": {"$ref": "#/$defs/nonEmpty"},
+        "scope": {"type": "string", "enum": ["global", "milestone", "release", "domain"]},
+        "verification_method": {"$ref": "#/$defs/nonEmpty"},
+        "status": {"type": "string", "enum": ["not_started", "in_progress", "passed", "failed", "blocked", "not_applicable"]},
+        "blocking": {"type": "boolean"},
+        "evidence_refs": {"type": "array", "items": {"$ref": "#/$defs/evidenceRef"}}
+      }
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "question", "status", "alternatives", "impact", "related_requirement_ids"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^ADR-[0-9]{3,}$"},
+        "title": {"$ref": "#/$defs/nonEmpty"},
+        "question": {"$ref": "#/$defs/nonEmpty"},
+        "status": {"type": "string", "enum": ["proposed", "open", "accepted", "rejected", "superseded"]},
+        "alternatives": {"type": "array", "items": {"type": "string"}},
+        "impact": {"$ref": "#/$defs/risk"},
+        "related_requirement_ids": {"$ref": "#/$defs/stringArray"},
+        "related_task_ids": {"$ref": "#/$defs/stringArray"},
+        "decision_record_path": {"$ref": "#/$defs/nullableString"}
+      }
+    },
+    "deferredItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "reason", "revisit_condition", "related_requirement_ids"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonEmpty"},
+        "title": {"$ref": "#/$defs/nonEmpty"},
+        "reason": {"$ref": "#/$defs/nonEmpty"},
+        "revisit_condition": {"$ref": "#/$defs/nonEmpty"},
+        "related_requirement_ids": {"$ref": "#/$defs/stringArray"}
+      }
+    },
+    "idRegistry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["task_id_prefixes", "reserved_ids", "next_counters"],
+      "properties": {
+        "task_id_prefixes": {"type": "array", "items": {"type": "string"}},
+        "reserved_ids": {"$ref": "#/$defs/stringArray"},
+        "next_counters": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 1}},
+        "deprecated_ids": {"type": "object", "additionalProperties": {"type": "string"}}
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_valid", "unique_ids", "dependency_dag_valid", "requirement_coverage_valid", "duplicate_check_passed"],
+      "properties": {
+        "schema_valid": {"type": "boolean"},
+        "unique_ids": {"type": "boolean"},
+        "dependency_dag_valid": {"type": "boolean"},
+        "requirement_coverage_valid": {"type": "boolean"},
+        "duplicate_check_passed": {"type": "boolean"},
+        "task_count": {"type": "integer", "minimum": 0},
+        "requirement_count": {"type": "integer", "minimum": 0},
+        "unresolved_reference_count": {"type": "integer", "minimum": 0},
+        "duplicate_candidate_count": {"type": "integer", "minimum": 0},
+        "validation_errors": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Growth Universe">
+  <title>Growth Universe</title>
+  <path d="M3.5 19.5h17M6 16V11M11 16V7.5M16 16v-7"/>
+  <path d="M4 10.5l6-5 4 3.5 6-6" stroke="#EC4899"/>
+  <path d="M17 3h3v3" stroke="#EC4899"/>
+</svg>

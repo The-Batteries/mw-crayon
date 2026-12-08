@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W0/T01",
+  "code": "T01",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "python -c \"import json; d=json.load(open('.brain/audit/repository_audit.json',encoding='utf-8')); assert len(d)>=1\"",
+      "exit_code": 0,
+      "duration_ms": 193,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\n"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "repository_audit.json and repository_audit.md exist with SHA256 hashes and toolchain outputs",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "coordinator",
+  "verified_at": "2026-12-08T16:12:35.425Z",
+  "envelope_sha256": "71156d2761cd4c31752142dc437d3caa876b7bc70115694347883e2e571406ea"
+}

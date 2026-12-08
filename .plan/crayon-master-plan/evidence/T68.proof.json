@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "task_urn": "urn:mw:work:local/repo:crayon-master-plan:W13/T68",
+  "code": "T68",
+  "parent_proof_hashes": [],
+  "commands": [
+    {
+      "cmd": "cargo test --workspace --offline",
+      "exit_code": 0,
+      "duration_ms": 4387,
+      "stdout_sha256": "43505747dc16550f07e68369b9056b963f2d9eeba4d15523dd7d8ef4e3709250",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted_excerpt": "\nrunning 1 test\ntest hash::tests::sha256_matches_nist_vectors ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 9 tests\ntest organization_reporting_hierarchy_rejects_cycles ... ok\ntest remote_host_trust_enrollment_key_change_rejection_and_revocation ... ok\ntest agent_cannot_self_grant_permissions_and_policy_precedence_enforced ... ok\nte"
+    }
+  ],
+  "diff_files": [],
+  "owner_files_verified": true,
+  "acceptance_criteria_state": [
+    {
+      "criterion": "T68 verification command exits 0",
+      "satisfied": true
+    }
+  ],
+  "commit_sha": null,
+  "model_tier": "fast",
+  "agent_runtime": "cli",
+  "verified_at": "2026-12-08T18:43:33.608Z",
+  "envelope_sha256": "540a31c4b3d839344c5266f573be25cc1a318ddc62877d889c172dd65b1bed6d"
+}

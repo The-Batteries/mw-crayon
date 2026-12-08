@@ -1,0 +1,15 @@
+{
+  "harness": "antigravity",
+  "tool": "Write",
+  "file": "z:\\RZ\\repository\\experiments\\mw-crayon\\assets\\BRAND_DNA.md",
+  "before": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "length": 0
+  },
+  "after": {
+    "hash": "f67b7b7e702768695c3ec5432d665c6781cb6983c824164ecd0c73e96316b74e",
+    "length": 1141
+  },
+  "timestamp": "2026-12-08T16:46:07.901Z",
+  "taskUrn": "urn:mw:work:local/repo:crayon-master-plan:W2/T13"
+}

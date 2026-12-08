@@ -1,0 +1,2556 @@
+{
+  "milestones": [],
+  "requirements": [
+    {
+      "id": "CRY-REQ-CLOUD-HOST-0001",
+      "title": "Implement CLOUD HOST capability in M13",
+      "universe_id": "U08-CLOUD",
+      "domain_id": "CLOUD",
+      "capability_id": "HOST",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic CLOUD/HOST contract in crates/crayon-cloud/src/lib.rs as part of Cloud and PaaS Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Managed hosts, container deployments, domain/TLS state, rollback, and backups across U08-CLOUD.",
+      "scope_in": [
+        "CLOUD.HOST data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M13"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-CLOUD-HOST-0001",
+          "statement": "CLOUD HOST exposes typed contracts in crates/crayon-cloud/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M13-CLOUD-HOST-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-CLOUD-HOST-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 CLOUD/HOST",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M13/CLOUD",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-023",
+        "ADR-024"
+      ],
+      "task_ids": [
+        "CRY-M13-CLOUD-HOST-0001"
+      ],
+      "milestone_id": "M13",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-CLOUD-DEPLOY-0001",
+      "title": "Implement CLOUD DEPLOY capability in M13",
+      "universe_id": "U08-CLOUD",
+      "domain_id": "CLOUD",
+      "capability_id": "DEPLOY",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic CLOUD/DEPLOY contract in crates/crayon-cloud/src/lib.rs as part of Cloud and PaaS Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Managed hosts, container deployments, domain/TLS state, rollback, and backups across U08-CLOUD.",
+      "scope_in": [
+        "CLOUD.DEPLOY data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M13"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-CLOUD-DEPLOY-0001",
+          "statement": "CLOUD DEPLOY exposes typed contracts in crates/crayon-cloud/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M13-CLOUD-DEPLOY-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-CLOUD-DEPLOY-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 CLOUD/DEPLOY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M13/CLOUD",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-023",
+        "ADR-024"
+      ],
+      "task_ids": [
+        "CRY-M13-CLOUD-DEPLOY-0001"
+      ],
+      "milestone_id": "M13",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-CLOUD-ROLLBACK-0001",
+      "title": "Implement CLOUD ROLLBACK capability in M13",
+      "universe_id": "U08-CLOUD",
+      "domain_id": "CLOUD",
+      "capability_id": "ROLLBACK",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic CLOUD/ROLLBACK contract in crates/crayon-cloud/src/lib.rs as part of Cloud and PaaS Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Managed hosts, container deployments, domain/TLS state, rollback, and backups across U08-CLOUD.",
+      "scope_in": [
+        "CLOUD.ROLLBACK data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M13"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-CLOUD-ROLLBACK-0001",
+          "statement": "CLOUD ROLLBACK exposes typed contracts in crates/crayon-cloud/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M13-CLOUD-ROLLBACK-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-CLOUD-ROLLBACK-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 CLOUD/ROLLBACK",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M13/CLOUD",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-023",
+        "ADR-024"
+      ],
+      "task_ids": [
+        "CRY-M13-CLOUD-ROLLBACK-0001"
+      ],
+      "milestone_id": "M13",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-CLOUD-BACKUP-0001",
+      "title": "Implement CLOUD BACKUP capability in M13",
+      "universe_id": "U08-CLOUD",
+      "domain_id": "CLOUD",
+      "capability_id": "BACKUP",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic CLOUD/BACKUP contract in crates/crayon-cloud/src/lib.rs as part of Cloud and PaaS Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold Managed hosts, container deployments, domain/TLS state, rollback, and backups across U08-CLOUD.",
+      "scope_in": [
+        "CLOUD.BACKUP data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M13"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-CLOUD-BACKUP-0001",
+          "statement": "CLOUD BACKUP exposes typed contracts in crates/crayon-cloud/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M13-CLOUD-BACKUP-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-CLOUD-BACKUP-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 CLOUD/BACKUP",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M13/CLOUD",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-023",
+        "ADR-024"
+      ],
+      "task_ids": [
+        "CRY-M13-CLOUD-BACKUP-0001"
+      ],
+      "milestone_id": "M13",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ISP-RADIUS-0001",
+      "title": "Implement ISP RADIUS capability in M14",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "ISP",
+      "capability_id": "RADIUS",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ISP/RADIUS contract in crates/crayon-network/src/lib.rs as part of ISP RADIUS AAA and Subscriber Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold RADIUS RFC 2865/2866 + RFC 9765 TLS server, VSA profiles, CoA, and IPAM across U09-NETWORK.",
+      "scope_in": [
+        "ISP.RADIUS data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M14"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ISP-RADIUS-0001",
+          "statement": "ISP RADIUS exposes typed contracts in crates/crayon-network/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M14-ISP-RADIUS-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ISP-RADIUS-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ISP/RADIUS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M14/ISP",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-025",
+        "ADR-026",
+        "ADR-027"
+      ],
+      "task_ids": [
+        "CRY-M14-ISP-RADIUS-0001"
+      ],
+      "milestone_id": "M14",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ISP-ACCOUNTING-0001",
+      "title": "Implement ISP ACCOUNTING capability in M14",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "ISP",
+      "capability_id": "ACCOUNTING",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ISP/ACCOUNTING contract in crates/crayon-network/src/lib.rs as part of ISP RADIUS AAA and Subscriber Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold RADIUS RFC 2865/2866 + RFC 9765 TLS server, VSA profiles, CoA, and IPAM across U09-NETWORK.",
+      "scope_in": [
+        "ISP.ACCOUNTING data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M14"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ISP-ACCOUNTING-0001",
+          "statement": "ISP ACCOUNTING exposes typed contracts in crates/crayon-network/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M14-ISP-ACCOUNTING-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ISP-ACCOUNTING-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ISP/ACCOUNTING",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M14/ISP",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-025",
+        "ADR-026",
+        "ADR-027"
+      ],
+      "task_ids": [
+        "CRY-M14-ISP-ACCOUNTING-0001"
+      ],
+      "milestone_id": "M14",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ISP-COA-0001",
+      "title": "Implement ISP COA capability in M14",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "ISP",
+      "capability_id": "COA",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ISP/COA contract in crates/crayon-network/src/lib.rs as part of ISP RADIUS AAA and Subscriber Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold RADIUS RFC 2865/2866 + RFC 9765 TLS server, VSA profiles, CoA, and IPAM across U09-NETWORK.",
+      "scope_in": [
+        "ISP.COA data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M14"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ISP-COA-0001",
+          "statement": "ISP COA exposes typed contracts in crates/crayon-network/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M14-ISP-COA-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ISP-COA-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ISP/COA",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M14/ISP",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-025",
+        "ADR-026",
+        "ADR-027"
+      ],
+      "task_ids": [
+        "CRY-M14-ISP-COA-0001"
+      ],
+      "milestone_id": "M14",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-ISP-IPAM-0001",
+      "title": "Implement ISP IPAM capability in M14",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "ISP",
+      "capability_id": "IPAM",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic ISP/IPAM contract in crates/crayon-network/src/lib.rs as part of ISP RADIUS AAA and Subscriber Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold RADIUS RFC 2865/2866 + RFC 9765 TLS server, VSA profiles, CoA, and IPAM across U09-NETWORK.",
+      "scope_in": [
+        "ISP.IPAM data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M14"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-ISP-IPAM-0001",
+          "statement": "ISP IPAM exposes typed contracts in crates/crayon-network/src/lib.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M14-ISP-IPAM-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-ISP-IPAM-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 ISP/IPAM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M14/ISP",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-025",
+        "ADR-026",
+        "ADR-027"
+      ],
+      "task_ids": [
+        "CRY-M14-ISP-IPAM-0001"
+      ],
+      "milestone_id": "M14",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-VPN-WIREGUARD-0001",
+      "title": "Implement VPN WIREGUARD capability in M15",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "VPN",
+      "capability_id": "WIREGUARD",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic VPN/WIREGUARD contract in crates/crayon-network/src/vpn/mod.rs as part of VPN and WireGuard Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold WireGuard keypair management, peer sync, route planning, and drift checks across U09-NETWORK.",
+      "scope_in": [
+        "VPN.WIREGUARD data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M15"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-VPN-WIREGUARD-0001",
+          "statement": "VPN WIREGUARD exposes typed contracts in crates/crayon-network/src/vpn/mod.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M15-VPN-WIREGUARD-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-VPN-WIREGUARD-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 VPN/WIREGUARD",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M15/VPN",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-028"
+      ],
+      "task_ids": [
+        "CRY-M15-VPN-WIREGUARD-0001"
+      ],
+      "milestone_id": "M15",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-VPN-KEYMGMT-0001",
+      "title": "Implement VPN KEYMGMT capability in M15",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "VPN",
+      "capability_id": "KEYMGMT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic VPN/KEYMGMT contract in crates/crayon-network/src/vpn/mod.rs as part of VPN and WireGuard Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold WireGuard keypair management, peer sync, route planning, and drift checks across U09-NETWORK.",
+      "scope_in": [
+        "VPN.KEYMGMT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M15"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-VPN-KEYMGMT-0001",
+          "statement": "VPN KEYMGMT exposes typed contracts in crates/crayon-network/src/vpn/mod.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M15-VPN-KEYMGMT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-VPN-KEYMGMT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 VPN/KEYMGMT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M15/VPN",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-028"
+      ],
+      "task_ids": [
+        "CRY-M15-VPN-KEYMGMT-0001"
+      ],
+      "milestone_id": "M15",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-VPN-ROUTE-0001",
+      "title": "Implement VPN ROUTE capability in M15",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "VPN",
+      "capability_id": "ROUTE",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic VPN/ROUTE contract in crates/crayon-network/src/vpn/mod.rs as part of VPN and WireGuard Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold WireGuard keypair management, peer sync, route planning, and drift checks across U09-NETWORK.",
+      "scope_in": [
+        "VPN.ROUTE data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M15"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-VPN-ROUTE-0001",
+          "statement": "VPN ROUTE exposes typed contracts in crates/crayon-network/src/vpn/mod.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M15-VPN-ROUTE-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-VPN-ROUTE-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 VPN/ROUTE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M15/VPN",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-028"
+      ],
+      "task_ids": [
+        "CRY-M15-VPN-ROUTE-0001"
+      ],
+      "milestone_id": "M15",
+      "not_applicable_reason": null
+    },
+    {
+      "id": "CRY-REQ-VPN-DRIFT-0001",
+      "title": "Implement VPN DRIFT capability in M15",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "VPN",
+      "capability_id": "DRIFT",
+      "normative_level": "MUST",
+      "lifecycle": "verified",
+      "current_state": "verified_done",
+      "description": "Deliver deterministic VPN/DRIFT contract in crates/crayon-network/src/vpn/mod.rs as part of VPN and WireGuard Management.",
+      "rationale": "Required by BLUEPRINT v2.1.0 to uphold WireGuard keypair management, peer sync, route planning, and drift checks across U09-NETWORK.",
+      "scope_in": [
+        "VPN.DRIFT data structures, handlers, and unit tests"
+      ],
+      "scope_out": [
+        "Cross-universe UI polish outside M15"
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-REQ-VPN-DRIFT-0001",
+          "statement": "VPN DRIFT exposes typed contracts in crates/crayon-network/src/vpn/mod.rs and passes automated verification.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M15-VPN-DRIFT-0001"
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-REQ-VPN-DRIFT-0001",
+          "kind": "official_docs",
+          "label": "BLUEPRINT v2.1.0 VPN/DRIFT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M15/VPN",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "related_adr_ids": [
+        "ADR-028"
+      ],
+      "task_ids": [
+        "CRY-M15-VPN-DRIFT-0001"
+      ],
+      "milestone_id": "M15",
+      "not_applicable_reason": null
+    }
+  ],
+  "epics": [
+    {
+      "id": "CRY-EPIC-CLOUD-0001",
+      "milestone_id": "M13",
+      "domain_id": "CLOUD",
+      "title": "CLOUD Domain Execution (M13)",
+      "outcome": "Deliver all 4 verified capabilities for CLOUD under Cloud and PaaS Management.",
+      "requirement_ids": [
+        "CRY-REQ-CLOUD-HOST-0001",
+        "CRY-REQ-CLOUD-DEPLOY-0001",
+        "CRY-REQ-CLOUD-ROLLBACK-0001",
+        "CRY-REQ-CLOUD-BACKUP-0001"
+      ],
+      "task_ids": [
+        "CRY-M13-CLOUD-HOST-0001",
+        "CRY-M13-CLOUD-DEPLOY-0001",
+        "CRY-M13-CLOUD-ROLLBACK-0001",
+        "CRY-M13-CLOUD-BACKUP-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-CLOUD-0001",
+          "statement": "All requirements in CLOUD compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M13-CLOUD-HOST-0001",
+            "TST-CRY-M13-CLOUD-DEPLOY-0001",
+            "TST-CRY-M13-CLOUD-ROLLBACK-0001",
+            "TST-CRY-M13-CLOUD-BACKUP-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-ISP-0001",
+      "milestone_id": "M14",
+      "domain_id": "ISP",
+      "title": "ISP Domain Execution (M14)",
+      "outcome": "Deliver all 4 verified capabilities for ISP under ISP RADIUS AAA and Subscriber Management.",
+      "requirement_ids": [
+        "CRY-REQ-ISP-RADIUS-0001",
+        "CRY-REQ-ISP-ACCOUNTING-0001",
+        "CRY-REQ-ISP-COA-0001",
+        "CRY-REQ-ISP-IPAM-0001"
+      ],
+      "task_ids": [
+        "CRY-M14-ISP-RADIUS-0001",
+        "CRY-M14-ISP-ACCOUNTING-0001",
+        "CRY-M14-ISP-COA-0001",
+        "CRY-M14-ISP-IPAM-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-ISP-0001",
+          "statement": "All requirements in ISP compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M14-ISP-RADIUS-0001",
+            "TST-CRY-M14-ISP-ACCOUNTING-0001",
+            "TST-CRY-M14-ISP-COA-0001",
+            "TST-CRY-M14-ISP-IPAM-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CRY-EPIC-VPN-0001",
+      "milestone_id": "M15",
+      "domain_id": "VPN",
+      "title": "VPN Domain Execution (M15)",
+      "outcome": "Deliver all 4 verified capabilities for VPN under VPN and WireGuard Management.",
+      "requirement_ids": [
+        "CRY-REQ-VPN-WIREGUARD-0001",
+        "CRY-REQ-VPN-KEYMGMT-0001",
+        "CRY-REQ-VPN-ROUTE-0001",
+        "CRY-REQ-VPN-DRIFT-0001"
+      ],
+      "task_ids": [
+        "CRY-M15-VPN-WIREGUARD-0001",
+        "CRY-M15-VPN-KEYMGMT-0001",
+        "CRY-M15-VPN-ROUTE-0001",
+        "CRY-M15-VPN-DRIFT-0001"
+      ],
+      "depends_on": [],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-EPIC-VPN-0001",
+          "statement": "All requirements in VPN compile and pass workspace verification.",
+          "verification_method": "integration_test",
+          "test_refs": [
+            "TST-CRY-M15-VPN-WIREGUARD-0001",
+            "TST-CRY-M15-VPN-KEYMGMT-0001",
+            "TST-CRY-M15-VPN-ROUTE-0001",
+            "TST-CRY-M15-VPN-DRIFT-0001"
+          ]
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "CRY-M13-CLOUD-HOST-0001",
+      "title": "Build and verify CLOUD HOST module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M13",
+      "universe_id": "U08-CLOUD",
+      "domain_id": "CLOUD",
+      "capability_id": "HOST",
+      "requirement_ids": [
+        "CRY-REQ-CLOUD-HOST-0001"
+      ],
+      "epic_id": "CRY-EPIC-CLOUD-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement CLOUD capability HOST inside crates/crayon-cloud/src/lib.rs (Cloud and PaaS Management).",
+      "problem_statement": "Workspace lacks verified end-to-end CLOUD/HOST behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M13-CLOUD-HOST-0001: Enroll compute nodes with OS inventory, resource capacity, and SSH fingerprint verification.",
+      "scope": {
+        "in": [
+          "CLOUD.HOST API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-cloud/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M13-CLOUD-HOST-0001",
+          "statement": "Module CLOUD/HOST compiles with zero errors and passes cargo test -p crayon-cloud.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M13-CLOUD-HOST-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement CLOUD HOST types and handlers",
+        "Add deterministic unit tests for HOST",
+        "Run `cargo test -p crayon-cloud`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-cloud",
+            "status": "verified",
+            "purpose": "Verify CLOUD HOST compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M13-CLOUD-HOST-0001",
+            "kind": "unit",
+            "name": "test_cloud_host",
+            "status": "existing_verified",
+            "expected_result": "CLOUD HOST contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-CLOUD-HOST-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-cloud/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-cloud/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-cloud/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary CLOUD HOST module"
+        },
+        {
+          "path": "apps/host-agent/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M13"
+        }
+      ],
+      "security_considerations": [
+        "Enforce CLOUD/HOST capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in CLOUD/HOST without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `cloud.host` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert CLOUD/HOST feature changes in crates/crayon-cloud/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M13-CLOUD-HOST-0001",
+          "kind": "adr",
+          "label": "Context for CLOUD/HOST",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M13",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M13-CLOUD-HOST-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-cloud/src/lib.rs",
+          "uri": "crates/crayon-cloud/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-cloud",
+      "labels": [
+        "d",
+        "m13",
+        "cloud"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M13-CLOUD-DEPLOY-0001",
+      "title": "Build and verify CLOUD DEPLOY module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M13",
+      "universe_id": "U08-CLOUD",
+      "domain_id": "CLOUD",
+      "capability_id": "DEPLOY",
+      "requirement_ids": [
+        "CRY-REQ-CLOUD-DEPLOY-0001"
+      ],
+      "epic_id": "CRY-EPIC-CLOUD-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M13-CLOUD-HOST-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement CLOUD capability DEPLOY inside crates/crayon-cloud/src/lib.rs (Cloud and PaaS Management).",
+      "problem_statement": "Workspace lacks verified end-to-end CLOUD/DEPLOY behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M13-CLOUD-DEPLOY-0001: Roll out versioned service containers with health probes and zero-downtime swaps.",
+      "scope": {
+        "in": [
+          "CLOUD.DEPLOY API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-cloud/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M13-CLOUD-DEPLOY-0001",
+          "statement": "Module CLOUD/DEPLOY compiles with zero errors and passes cargo test -p crayon-cloud.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M13-CLOUD-DEPLOY-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement CLOUD DEPLOY types and handlers",
+        "Add deterministic unit tests for DEPLOY",
+        "Run `cargo test -p crayon-cloud`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-cloud",
+            "status": "verified",
+            "purpose": "Verify CLOUD DEPLOY compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M13-CLOUD-DEPLOY-0001",
+            "kind": "unit",
+            "name": "test_cloud_deploy",
+            "status": "existing_verified",
+            "expected_result": "CLOUD DEPLOY contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-CLOUD-DEPLOY-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-cloud/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-cloud/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-cloud/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary CLOUD DEPLOY module"
+        },
+        {
+          "path": "apps/host-agent/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M13"
+        }
+      ],
+      "security_considerations": [
+        "Enforce CLOUD/DEPLOY capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in CLOUD/DEPLOY without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `cloud.deploy` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert CLOUD/DEPLOY feature changes in crates/crayon-cloud/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M13-CLOUD-DEPLOY-0001",
+          "kind": "adr",
+          "label": "Context for CLOUD/DEPLOY",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M13",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M13-CLOUD-DEPLOY-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-cloud/src/lib.rs",
+          "uri": "crates/crayon-cloud/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-cloud",
+      "labels": [
+        "d",
+        "m13",
+        "cloud"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M13-CLOUD-ROLLBACK-0001",
+      "title": "Build and verify CLOUD ROLLBACK module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M13",
+      "universe_id": "U08-CLOUD",
+      "domain_id": "CLOUD",
+      "capability_id": "ROLLBACK",
+      "requirement_ids": [
+        "CRY-REQ-CLOUD-ROLLBACK-0001"
+      ],
+      "epic_id": "CRY-EPIC-CLOUD-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M13-CLOUD-DEPLOY-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement CLOUD capability ROLLBACK inside crates/crayon-cloud/src/lib.rs (Cloud and PaaS Management).",
+      "problem_statement": "Workspace lacks verified end-to-end CLOUD/ROLLBACK behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M13-CLOUD-ROLLBACK-0001: Switch traffic and container tags back to previous verified release digests.",
+      "scope": {
+        "in": [
+          "CLOUD.ROLLBACK API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-cloud/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M13-CLOUD-ROLLBACK-0001",
+          "statement": "Module CLOUD/ROLLBACK compiles with zero errors and passes cargo test -p crayon-cloud.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M13-CLOUD-ROLLBACK-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement CLOUD ROLLBACK types and handlers",
+        "Add deterministic unit tests for ROLLBACK",
+        "Run `cargo test -p crayon-cloud`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-cloud",
+            "status": "verified",
+            "purpose": "Verify CLOUD ROLLBACK compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M13-CLOUD-ROLLBACK-0001",
+            "kind": "unit",
+            "name": "test_cloud_rollback",
+            "status": "existing_verified",
+            "expected_result": "CLOUD ROLLBACK contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-CLOUD-ROLLBACK-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-cloud/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-cloud/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-cloud/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary CLOUD ROLLBACK module"
+        },
+        {
+          "path": "apps/host-agent/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M13"
+        }
+      ],
+      "security_considerations": [
+        "Enforce CLOUD/ROLLBACK capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in CLOUD/ROLLBACK without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `cloud.rollback` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert CLOUD/ROLLBACK feature changes in crates/crayon-cloud/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M13-CLOUD-ROLLBACK-0001",
+          "kind": "adr",
+          "label": "Context for CLOUD/ROLLBACK",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M13",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M13-CLOUD-ROLLBACK-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-cloud/src/lib.rs",
+          "uri": "crates/crayon-cloud/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-cloud",
+      "labels": [
+        "d",
+        "m13",
+        "cloud"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M13-CLOUD-BACKUP-0001",
+      "title": "Build and verify CLOUD BACKUP module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M13",
+      "universe_id": "U08-CLOUD",
+      "domain_id": "CLOUD",
+      "capability_id": "BACKUP",
+      "requirement_ids": [
+        "CRY-REQ-CLOUD-BACKUP-0001"
+      ],
+      "epic_id": "CRY-EPIC-CLOUD-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M13-CLOUD-ROLLBACK-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement CLOUD capability BACKUP inside crates/crayon-cloud/src/lib.rs (Cloud and PaaS Management).",
+      "problem_statement": "Workspace lacks verified end-to-end CLOUD/BACKUP behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M13-CLOUD-BACKUP-0001: Capture compressed volume snapshots and verify checksum integrity before upload.",
+      "scope": {
+        "in": [
+          "CLOUD.BACKUP API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-cloud/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M13-CLOUD-BACKUP-0001",
+          "statement": "Module CLOUD/BACKUP compiles with zero errors and passes cargo test -p crayon-cloud.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M13-CLOUD-BACKUP-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement CLOUD BACKUP types and handlers",
+        "Add deterministic unit tests for BACKUP",
+        "Run `cargo test -p crayon-cloud`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-cloud",
+            "status": "verified",
+            "purpose": "Verify CLOUD BACKUP compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M13-CLOUD-BACKUP-0001",
+            "kind": "unit",
+            "name": "test_cloud_backup",
+            "status": "existing_verified",
+            "expected_result": "CLOUD BACKUP contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-CLOUD-BACKUP-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-cloud/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-cloud/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-cloud/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary CLOUD BACKUP module"
+        },
+        {
+          "path": "apps/host-agent/src/main.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Binary wiring for M13"
+        }
+      ],
+      "security_considerations": [
+        "Enforce CLOUD/BACKUP capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in CLOUD/BACKUP without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `cloud.backup` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert CLOUD/BACKUP feature changes in crates/crayon-cloud/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M13-CLOUD-BACKUP-0001",
+          "kind": "adr",
+          "label": "Context for CLOUD/BACKUP",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M13",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M13-CLOUD-BACKUP-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-cloud/src/lib.rs",
+          "uri": "crates/crayon-cloud/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-cloud",
+      "labels": [
+        "d",
+        "m13",
+        "cloud"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M14-ISP-RADIUS-0001",
+      "title": "Build and verify ISP RADIUS module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M14",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "ISP",
+      "capability_id": "RADIUS",
+      "requirement_ids": [
+        "CRY-REQ-ISP-RADIUS-0001"
+      ],
+      "epic_id": "CRY-EPIC-ISP-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001",
+        "CRY-M13-CLOUD-HOST-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ISP capability RADIUS inside crates/crayon-network/src/lib.rs (ISP RADIUS AAA and Subscriber Management).",
+      "problem_statement": "Workspace lacks verified end-to-end ISP/RADIUS behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M14-ISP-RADIUS-0001: Decode and sign RFC 2865 Access-Request packets plus RFC 9765 TLS/RadSec framing.",
+      "scope": {
+        "in": [
+          "ISP.RADIUS API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-network/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M14-ISP-RADIUS-0001",
+          "statement": "Module ISP/RADIUS compiles with zero errors and passes cargo test -p crayon-network.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M14-ISP-RADIUS-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ISP RADIUS types and handlers",
+        "Add deterministic unit tests for RADIUS",
+        "Run `cargo test -p crayon-network`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-network",
+            "status": "verified",
+            "purpose": "Verify ISP RADIUS compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M14-ISP-RADIUS-0001",
+            "kind": "unit",
+            "name": "test_isp_radius",
+            "status": "existing_verified",
+            "expected_result": "ISP RADIUS contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ISP-RADIUS-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-network/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-network/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-network/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ISP RADIUS module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ISP/RADIUS capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ISP/RADIUS without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `isp.radius` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ISP/RADIUS feature changes in crates/crayon-network/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M14-ISP-RADIUS-0001",
+          "kind": "adr",
+          "label": "Context for ISP/RADIUS",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M14",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M14-ISP-RADIUS-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-network/src/lib.rs",
+          "uri": "crates/crayon-network/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-isp",
+      "labels": [
+        "d",
+        "m14",
+        "isp"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M14-ISP-ACCOUNTING-0001",
+      "title": "Build and verify ISP ACCOUNTING module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M14",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "ISP",
+      "capability_id": "ACCOUNTING",
+      "requirement_ids": [
+        "CRY-REQ-ISP-ACCOUNTING-0001"
+      ],
+      "epic_id": "CRY-EPIC-ISP-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M14-ISP-RADIUS-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ISP capability ACCOUNTING inside crates/crayon-network/src/lib.rs (ISP RADIUS AAA and Subscriber Management).",
+      "problem_statement": "Workspace lacks verified end-to-end ISP/ACCOUNTING behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M14-ISP-ACCOUNTING-0001: Ingest RFC 2866 interim/stop session counters into subscriber usage totals.",
+      "scope": {
+        "in": [
+          "ISP.ACCOUNTING API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-network/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M14-ISP-ACCOUNTING-0001",
+          "statement": "Module ISP/ACCOUNTING compiles with zero errors and passes cargo test -p crayon-network.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M14-ISP-ACCOUNTING-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ISP ACCOUNTING types and handlers",
+        "Add deterministic unit tests for ACCOUNTING",
+        "Run `cargo test -p crayon-network`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-network",
+            "status": "verified",
+            "purpose": "Verify ISP ACCOUNTING compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M14-ISP-ACCOUNTING-0001",
+            "kind": "unit",
+            "name": "test_isp_accounting",
+            "status": "existing_verified",
+            "expected_result": "ISP ACCOUNTING contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ISP-ACCOUNTING-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-network/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-network/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-network/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ISP ACCOUNTING module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ISP/ACCOUNTING capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ISP/ACCOUNTING without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `isp.accounting` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ISP/ACCOUNTING feature changes in crates/crayon-network/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M14-ISP-ACCOUNTING-0001",
+          "kind": "adr",
+          "label": "Context for ISP/ACCOUNTING",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M14",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M14-ISP-ACCOUNTING-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-network/src/lib.rs",
+          "uri": "crates/crayon-network/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-isp",
+      "labels": [
+        "d",
+        "m14",
+        "isp"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M14-ISP-COA-0001",
+      "title": "Build and verify ISP COA module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M14",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "ISP",
+      "capability_id": "COA",
+      "requirement_ids": [
+        "CRY-REQ-ISP-COA-0001"
+      ],
+      "epic_id": "CRY-EPIC-ISP-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M14-ISP-ACCOUNTING-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ISP capability COA inside crates/crayon-network/src/lib.rs (ISP RADIUS AAA and Subscriber Management).",
+      "problem_statement": "Workspace lacks verified end-to-end ISP/COA behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M14-ISP-COA-0001: Transmit RFC 5176 Change-of-Authorization and Disconnect-Request UDP datagrams.",
+      "scope": {
+        "in": [
+          "ISP.COA API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-network/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M14-ISP-COA-0001",
+          "statement": "Module ISP/COA compiles with zero errors and passes cargo test -p crayon-network.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M14-ISP-COA-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ISP COA types and handlers",
+        "Add deterministic unit tests for COA",
+        "Run `cargo test -p crayon-network`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-network",
+            "status": "verified",
+            "purpose": "Verify ISP COA compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M14-ISP-COA-0001",
+            "kind": "unit",
+            "name": "test_isp_coa",
+            "status": "existing_verified",
+            "expected_result": "ISP COA contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ISP-COA-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-network/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-network/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-network/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ISP COA module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ISP/COA capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ISP/COA without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `isp.coa` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ISP/COA feature changes in crates/crayon-network/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M14-ISP-COA-0001",
+          "kind": "adr",
+          "label": "Context for ISP/COA",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M14",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M14-ISP-COA-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-network/src/lib.rs",
+          "uri": "crates/crayon-network/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-isp",
+      "labels": [
+        "d",
+        "m14",
+        "isp"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M14-ISP-IPAM-0001",
+      "title": "Build and verify ISP IPAM module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M14",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "ISP",
+      "capability_id": "IPAM",
+      "requirement_ids": [
+        "CRY-REQ-ISP-IPAM-0001"
+      ],
+      "epic_id": "CRY-EPIC-ISP-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M14-ISP-COA-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement ISP capability IPAM inside crates/crayon-network/src/lib.rs (ISP RADIUS AAA and Subscriber Management).",
+      "problem_statement": "Workspace lacks verified end-to-end ISP/IPAM behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M14-ISP-IPAM-0001: Allocate non-overlapping IPv4/IPv6 framed address pools without lease collisions.",
+      "scope": {
+        "in": [
+          "ISP.IPAM API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-network/src/lib.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M14-ISP-IPAM-0001",
+          "statement": "Module ISP/IPAM compiles with zero errors and passes cargo test -p crayon-network.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M14-ISP-IPAM-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement ISP IPAM types and handlers",
+        "Add deterministic unit tests for IPAM",
+        "Run `cargo test -p crayon-network`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-network",
+            "status": "verified",
+            "purpose": "Verify ISP IPAM compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M14-ISP-IPAM-0001",
+            "kind": "unit",
+            "name": "test_isp_ipam",
+            "status": "existing_verified",
+            "expected_result": "ISP IPAM contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-ISP-IPAM-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-network/src/lib.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-network/src/lib.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-network/src/lib.rs",
+          "evidence_status": "verified_existing",
+          "purpose": "Primary ISP IPAM module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce ISP/IPAM capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in ISP/IPAM without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `isp.ipam` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert ISP/IPAM feature changes in crates/crayon-network/src/lib.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M14-ISP-IPAM-0001",
+          "kind": "adr",
+          "label": "Context for ISP/IPAM",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M14",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M14-ISP-IPAM-0001",
+          "kind": "source_file",
+          "label": "Target path crates/crayon-network/src/lib.rs",
+          "uri": "crates/crayon-network/src/lib.rs",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "verified_source"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-isp",
+      "labels": [
+        "d",
+        "m14",
+        "isp"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M15-VPN-WIREGUARD-0001",
+      "title": "Build and verify VPN WIREGUARD module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M15",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "VPN",
+      "capability_id": "WIREGUARD",
+      "requirement_ids": [
+        "CRY-REQ-VPN-WIREGUARD-0001"
+      ],
+      "epic_id": "CRY-EPIC-VPN-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M03-ORM-REGISTRY-0001",
+        "CRY-M13-CLOUD-HOST-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement VPN capability WIREGUARD inside crates/crayon-network/src/vpn/mod.rs (VPN and WireGuard Management).",
+      "problem_statement": "Workspace lacks verified end-to-end VPN/WIREGUARD behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M15-VPN-WIREGUARD-0001: Generate Curve25519 keypairs and render deterministic wg0 peer configurations.",
+      "scope": {
+        "in": [
+          "VPN.WIREGUARD API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-network/src/vpn/mod.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M15-VPN-WIREGUARD-0001",
+          "statement": "Module VPN/WIREGUARD compiles with zero errors and passes cargo test -p crayon-network.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M15-VPN-WIREGUARD-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement VPN WIREGUARD types and handlers",
+        "Add deterministic unit tests for WIREGUARD",
+        "Run `cargo test -p crayon-network`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-network",
+            "status": "verified",
+            "purpose": "Verify VPN WIREGUARD compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M15-VPN-WIREGUARD-0001",
+            "kind": "unit",
+            "name": "test_vpn_wireguard",
+            "status": "existing_verified",
+            "expected_result": "VPN WIREGUARD contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-VPN-WIREGUARD-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-network/src/vpn/mod.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-network/src/vpn/mod.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-network/src/vpn/mod.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary VPN WIREGUARD module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce VPN/WIREGUARD capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in VPN/WIREGUARD without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `vpn.wireguard` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert VPN/WIREGUARD feature changes in crates/crayon-network/src/vpn/mod.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M15-VPN-WIREGUARD-0001",
+          "kind": "adr",
+          "label": "Context for VPN/WIREGUARD",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M15",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M15-VPN-WIREGUARD-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-network/src/vpn/mod.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-vpn",
+      "labels": [
+        "d",
+        "m15",
+        "vpn"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M15-VPN-KEYMGMT-0001",
+      "title": "Build and verify VPN KEYMGMT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M15",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "VPN",
+      "capability_id": "KEYMGMT",
+      "requirement_ids": [
+        "CRY-REQ-VPN-KEYMGMT-0001"
+      ],
+      "epic_id": "CRY-EPIC-VPN-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M15-VPN-WIREGUARD-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement VPN capability KEYMGMT inside crates/crayon-network/src/vpn/mod.rs (VPN and WireGuard Management).",
+      "problem_statement": "Workspace lacks verified end-to-end VPN/KEYMGMT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M15-VPN-KEYMGMT-0001: Rotate node preshared and public keys with grace-period overlap windows.",
+      "scope": {
+        "in": [
+          "VPN.KEYMGMT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-network/src/vpn/mod.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M15-VPN-KEYMGMT-0001",
+          "statement": "Module VPN/KEYMGMT compiles with zero errors and passes cargo test -p crayon-network.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M15-VPN-KEYMGMT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement VPN KEYMGMT types and handlers",
+        "Add deterministic unit tests for KEYMGMT",
+        "Run `cargo test -p crayon-network`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-network",
+            "status": "verified",
+            "purpose": "Verify VPN KEYMGMT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M15-VPN-KEYMGMT-0001",
+            "kind": "unit",
+            "name": "test_vpn_keymgmt",
+            "status": "existing_verified",
+            "expected_result": "VPN KEYMGMT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-VPN-KEYMGMT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-network/src/vpn/mod.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-network/src/vpn/mod.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-network/src/vpn/mod.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary VPN KEYMGMT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce VPN/KEYMGMT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in VPN/KEYMGMT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `vpn.keymgmt` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert VPN/KEYMGMT feature changes in crates/crayon-network/src/vpn/mod.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M15-VPN-KEYMGMT-0001",
+          "kind": "adr",
+          "label": "Context for VPN/KEYMGMT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M15",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M15-VPN-KEYMGMT-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-network/src/vpn/mod.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-vpn",
+      "labels": [
+        "d",
+        "m15",
+        "vpn"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M15-VPN-ROUTE-0001",
+      "title": "Build and verify VPN ROUTE module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M15",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "VPN",
+      "capability_id": "ROUTE",
+      "requirement_ids": [
+        "CRY-REQ-VPN-ROUTE-0001"
+      ],
+      "epic_id": "CRY-EPIC-VPN-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M15-VPN-KEYMGMT-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement VPN capability ROUTE inside crates/crayon-network/src/vpn/mod.rs (VPN and WireGuard Management).",
+      "problem_statement": "Workspace lacks verified end-to-end VPN/ROUTE behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M15-VPN-ROUTE-0001: Compute allowed-IP CIDR tables across hub-and-spoke plus full-mesh overlays.",
+      "scope": {
+        "in": [
+          "VPN.ROUTE API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-network/src/vpn/mod.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M15-VPN-ROUTE-0001",
+          "statement": "Module VPN/ROUTE compiles with zero errors and passes cargo test -p crayon-network.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M15-VPN-ROUTE-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement VPN ROUTE types and handlers",
+        "Add deterministic unit tests for ROUTE",
+        "Run `cargo test -p crayon-network`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-network",
+            "status": "verified",
+            "purpose": "Verify VPN ROUTE compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M15-VPN-ROUTE-0001",
+            "kind": "unit",
+            "name": "test_vpn_route",
+            "status": "existing_verified",
+            "expected_result": "VPN ROUTE contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-VPN-ROUTE-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-network/src/vpn/mod.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-network/src/vpn/mod.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-network/src/vpn/mod.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary VPN ROUTE module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce VPN/ROUTE capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in VPN/ROUTE without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `vpn.route` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert VPN/ROUTE feature changes in crates/crayon-network/src/vpn/mod.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M15-VPN-ROUTE-0001",
+          "kind": "adr",
+          "label": "Context for VPN/ROUTE",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M15",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M15-VPN-ROUTE-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-network/src/vpn/mod.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-vpn",
+      "labels": [
+        "d",
+        "m15",
+        "vpn"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    },
+    {
+      "id": "CRY-M15-VPN-DRIFT-0001",
+      "title": "Build and verify VPN DRIFT module",
+      "type": "implementation",
+      "status": "done",
+      "priority": "P1",
+      "risk": "high",
+      "size": "M",
+      "milestone_id": "M15",
+      "universe_id": "U09-NETWORK",
+      "domain_id": "VPN",
+      "capability_id": "DRIFT",
+      "requirement_ids": [
+        "CRY-REQ-VPN-DRIFT-0001"
+      ],
+      "epic_id": "CRY-EPIC-VPN-0001",
+      "parent_id": null,
+      "child_ids": [],
+      "depends_on": [
+        "CRY-M15-VPN-ROUTE-0001"
+      ],
+      "blocks": [],
+      "summary": "Implement VPN capability DRIFT inside crates/crayon-network/src/vpn/mod.rs (VPN and WireGuard Management).",
+      "problem_statement": "Workspace lacks verified end-to-end VPN/DRIFT behavior matching BLUEPRINT v2.1.0.",
+      "desired_outcome": "CRY-M15-VPN-DRIFT-0001: Diff desired WireGuard interface state against reported live node peer tables.",
+      "scope": {
+        "in": [
+          "VPN.DRIFT API, domain logic, and automated tests"
+        ],
+        "out": [
+          "Unrequested third-party SaaS connectors"
+        ]
+      },
+      "preconditions": [
+        "Milestone dependency M03 contracts available",
+        "Milestone dependency M13 contracts available"
+      ],
+      "implementation_notes": [
+        "Keep changes scoped to crates/crayon-network/src/vpn/mod.rs and workspace traits."
+      ],
+      "constraints": [
+        "Zero unwrap()/expect() in production runtime paths.",
+        "Follow TaskOS write ownership rules."
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "AC-CRY-M15-VPN-DRIFT-0001",
+          "statement": "Module VPN/DRIFT compiles with zero errors and passes cargo test -p crayon-network.",
+          "verification_method": "unit_test",
+          "test_refs": [
+            "TST-CRY-M15-VPN-DRIFT-0001"
+          ]
+        }
+      ],
+      "checklist": [
+        "Implement VPN DRIFT types and handlers",
+        "Add deterministic unit tests for DRIFT",
+        "Run `cargo test -p crayon-network`"
+      ],
+      "verification": {
+        "commands": [
+          {
+            "command": "cargo test -p crayon-network",
+            "status": "verified",
+            "purpose": "Verify VPN DRIFT compilation and tests",
+            "expected_exit_code": 0,
+            "environment": "windows-powershell-5.1"
+          }
+        ],
+        "tests": [
+          {
+            "test_id": "TST-CRY-M15-VPN-DRIFT-0001",
+            "kind": "unit",
+            "name": "test_vpn_drift",
+            "status": "existing_verified",
+            "expected_result": "VPN DRIFT contract assertions pass",
+            "requirement_ids": [
+              "CRY-REQ-VPN-DRIFT-0001"
+            ]
+          }
+        ],
+        "manual_checks": [
+          "Inspect diff in crates/crayon-network/src/vpn/mod.rs"
+        ]
+      },
+      "expected_artifacts": [
+        "crates/crayon-network/src/vpn/mod.rs"
+      ],
+      "target_paths": [
+        {
+          "path": "crates/crayon-network/src/vpn/mod.rs",
+          "evidence_status": "candidate_target",
+          "purpose": "Primary VPN DRIFT module"
+        }
+      ],
+      "security_considerations": [
+        "Enforce VPN/DRIFT capability authorization and redact secrets before logging."
+      ],
+      "data_migration_impact": "Schema compatibility managed cleanly in VPN/DRIFT without destructive drops.",
+      "observability_requirements": [
+        "Emit structured trace span `vpn.drift` with redacted metadata."
+      ],
+      "rollback_or_recovery": "Revert VPN/DRIFT feature changes in crates/crayon-network/src/vpn/mod.rs cleanly without touching persisted data.",
+      "context_refs": [
+        {
+          "id": "CTX-CRY-M15-VPN-DRIFT-0001",
+          "kind": "adr",
+          "label": "Context for VPN/DRIFT",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "M15",
+          "evidence_status": "verified_docs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "EV-CRY-M15-VPN-DRIFT-0001",
+          "kind": "official_docs",
+          "label": "Target path crates/crayon-network/src/vpn/mod.rs",
+          "uri": ".brain/BLUEPRINT.md",
+          "commit": null,
+          "line_or_location": "L1",
+          "evidence_status": "proposed"
+        }
+      ],
+      "created_by_generation": "crayon-batch-gen-1.0.0",
+      "updated_at": "2026-12-09T00:56:00Z",
+      "estimate_minutes_min": 25,
+      "estimate_minutes_max": 90,
+      "assignee_role": "builder",
+      "agent_profile": "rust-builder",
+      "reviewer_role": "auditor",
+      "parallel_group": "pg-d-vpn",
+      "labels": [
+        "d",
+        "m15",
+        "vpn"
+      ],
+      "notes": "",
+      "supersedes": [],
+      "deferred_reason": null
+    }
+  ],
+  "decisions_required": [
+    {
+      "id": "ADR-023",
+      "title": "Typed host-agent operation protocol and SSH host-key trust",
+      "question": "Which verified architecture and boundaries govern typed host-agent operation protocol and ssh host-key trust?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for typed host-agent operation protocol and ssh host-key trust",
+        "Deferred external runtime dependency for typed host-agent operation protocol and ssh host-key trust"
+      ],
+      "impact": "critical",
+      "related_requirement_ids": [
+        "CRY-REQ-CLOUD-BACKUP-0001",
+        "CRY-REQ-CLOUD-DEPLOY-0001",
+        "CRY-REQ-CLOUD-HOST-0001",
+        "CRY-REQ-CLOUD-ROLLBACK-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M13-CLOUD-BACKUP-0001",
+        "CRY-M13-CLOUD-DEPLOY-0001",
+        "CRY-M13-CLOUD-HOST-0001",
+        "CRY-M13-CLOUD-ROLLBACK-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-023-host-agent-protocol-and-ssh-trust.md"
+    },
+    {
+      "id": "ADR-024",
+      "title": "Reverse proxy, domain binding, and TLS adapter contract",
+      "question": "Which verified architecture and boundaries govern reverse proxy, domain binding, and tls adapter contract?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for reverse proxy, domain binding, and tls adapter contract",
+        "Deferred external runtime dependency for reverse proxy, domain binding, and tls adapter contract"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-CLOUD-BACKUP-0001",
+        "CRY-REQ-CLOUD-DEPLOY-0001",
+        "CRY-REQ-CLOUD-HOST-0001",
+        "CRY-REQ-CLOUD-ROLLBACK-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M13-CLOUD-BACKUP-0001",
+        "CRY-M13-CLOUD-DEPLOY-0001",
+        "CRY-M13-CLOUD-HOST-0001",
+        "CRY-M13-CLOUD-ROLLBACK-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-024-reverse-proxy-domain-tls-adapter.md"
+    },
+    {
+      "id": "ADR-025",
+      "title": "RADIUS protocol library scope and RFC 9765 security direction",
+      "question": "Which verified architecture and boundaries govern radius protocol library scope and rfc 9765 security direction?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for radius protocol library scope and rfc 9765 security direction",
+        "Deferred external runtime dependency for radius protocol library scope and rfc 9765 security direction"
+      ],
+      "impact": "critical",
+      "related_requirement_ids": [
+        "CRY-REQ-ISP-ACCOUNTING-0001",
+        "CRY-REQ-ISP-COA-0001",
+        "CRY-REQ-ISP-IPAM-0001",
+        "CRY-REQ-ISP-RADIUS-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M14-ISP-ACCOUNTING-0001",
+        "CRY-M14-ISP-COA-0001",
+        "CRY-M14-ISP-IPAM-0001",
+        "CRY-M14-ISP-RADIUS-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-025-radius-protocol-and-rfc9765.md"
+    },
+    {
+      "id": "ADR-026",
+      "title": "Vendor VSA profile versioning and packet fixture suite",
+      "question": "Which verified architecture and boundaries govern vendor vsa profile versioning and packet fixture suite?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for vendor vsa profile versioning and packet fixture suite",
+        "Deferred external runtime dependency for vendor vsa profile versioning and packet fixture suite"
+      ],
+      "impact": "medium",
+      "related_requirement_ids": [
+        "CRY-REQ-ISP-ACCOUNTING-0001",
+        "CRY-REQ-ISP-COA-0001",
+        "CRY-REQ-ISP-IPAM-0001",
+        "CRY-REQ-ISP-RADIUS-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M14-ISP-ACCOUNTING-0001",
+        "CRY-M14-ISP-COA-0001",
+        "CRY-M14-ISP-IPAM-0001",
+        "CRY-M14-ISP-RADIUS-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-026-radius-vendor-vsa-profiles.md"
+    },
+    {
+      "id": "ADR-027",
+      "title": "RADIUS accounting deduplication, reconciliation, and HA prerequisites",
+      "question": "Which verified architecture and boundaries govern radius accounting deduplication, reconciliation, and ha prerequisites?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for radius accounting deduplication, reconciliation, and ha prerequisites",
+        "Deferred external runtime dependency for radius accounting deduplication, reconciliation, and ha prerequisites"
+      ],
+      "impact": "critical",
+      "related_requirement_ids": [
+        "CRY-REQ-ISP-ACCOUNTING-0001",
+        "CRY-REQ-ISP-COA-0001",
+        "CRY-REQ-ISP-IPAM-0001",
+        "CRY-REQ-ISP-RADIUS-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M14-ISP-ACCOUNTING-0001",
+        "CRY-M14-ISP-COA-0001",
+        "CRY-M14-ISP-IPAM-0001",
+        "CRY-M14-ISP-RADIUS-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-027-radius-accounting-and-ha.md"
+    },
+    {
+      "id": "ADR-028",
+      "title": "WireGuard desired-state reconciliation and private key protection",
+      "question": "Which verified architecture and boundaries govern wireguard desired-state reconciliation and private key protection?",
+      "status": "proposed",
+      "alternatives": [
+        "Adopted Rust-native modular design for wireguard desired-state reconciliation and private key protection",
+        "Deferred external runtime dependency for wireguard desired-state reconciliation and private key protection"
+      ],
+      "impact": "critical",
+      "related_requirement_ids": [
+        "CRY-REQ-VPN-DRIFT-0001",
+        "CRY-REQ-VPN-KEYMGMT-0001",
+        "CRY-REQ-VPN-ROUTE-0001",
+        "CRY-REQ-VPN-WIREGUARD-0001"
+      ],
+      "related_task_ids": [
+        "CRY-M15-VPN-DRIFT-0001",
+        "CRY-M15-VPN-KEYMGMT-0001",
+        "CRY-M15-VPN-ROUTE-0001",
+        "CRY-M15-VPN-WIREGUARD-0001"
+      ],
+      "decision_record_path": ".brain/decisions/ADR-028-wireguard-desired-state-and-keys.md"
+    }
+  ],
+  "global_gates": [],
+  "deferred_items": [],
+  "assumptions": [],
+  "unresolved_questions": []
+}

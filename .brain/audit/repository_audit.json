@@ -1,0 +1,433 @@
+{
+  "schema_version": "1.0.0",
+  "audit_id": "M00-repo-toolchain-audit",
+  "milestone": "M00",
+  "blueprint_section": "27 (M00 — Repository, Toolchain and Reference Audit, lines 3240-3265)",
+  "audited_at_utc": "2026-12-08T16:12:00Z",
+  "auditor": "repo-auditor",
+  "audit_mode": "read_only_audit",
+  "repository": {
+    "local_path": "z:\\RZ\\repository\\experiments\\mw-crayon",
+    "repository_url": null,
+    "is_git_repo": false,
+    "branch": null,
+    "repository_commit": null,
+    "dirty_working_tree": null,
+    "git_status_command": "git status",
+    "git_status_exit_code": 128,
+    "git_status_output": "fatal: not a git repository (or any of the parent directories): .git",
+    "evidence_label": "verified_runtime"
+  },
+  "workspace_inventory": {
+    "evidence_label": "verified_source",
+    "total_directories": 6,
+    "total_files": 15,
+    "directories": [
+      ".brain",
+      ".plan",
+      ".plan\\.brain",
+      ".plan\\crayon-master-plan",
+      ".plan\\crayon-master-plan\\specs",
+      ".plan\\crayon-master-plan\\waves"
+    ],
+    "files": [
+      {
+        "path": ".brain\\BLUEPRINT.md",
+        "bytes": 212634,
+        "lines": 5826,
+        "sha256": "2260CF79FC39D8C9326A24E8484FEC52B54897AB971DE7E2D62AEDC589345BD1"
+      },
+      {
+        "path": ".brain\\CRAYON_MASTER_TASK_SCHEMA_v1.json",
+        "bytes": 20165,
+        "lines": 400,
+        "sha256": "57B0F37BCE23D8FCE249F9E1AC12C7FD2524B6FA8A38A86E021DCA3A53F95E4D"
+      },
+      {
+        "path": ".plan\\crayon-master-plan.md",
+        "bytes": 227
+      },
+      {
+        "path": ".plan\\.brain\\taskos.sqlite",
+        "bytes": 253952
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\.leases.local.json",
+        "bytes": 1375
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\ADR-001-crayon-master-plan.md",
+        "bytes": 146
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\manifest.json",
+        "bytes": 1588
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\specs\\W0.md",
+        "bytes": 970
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\specs\\W1.md",
+        "bytes": 642
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\specs\\W2.md",
+        "bytes": 1617
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\specs\\W3.md",
+        "bytes": 645
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\waves\\W0.json",
+        "bytes": 5496
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\waves\\W1.json",
+        "bytes": 4101
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\waves\\W2.json",
+        "bytes": 8314
+      },
+      {
+        "path": ".plan\\crayon-master-plan\\waves\\W3.json",
+        "bytes": 3078
+      }
+    ],
+    "absent_scaffold_artifacts": {
+      "cargo_toml_count": 0,
+      "src_dir_present": false,
+      "migrations_dir_present": false,
+      "tests_dir_present": false,
+      "ci_workflows_present": false,
+      "docker_files_present": false,
+      "rust_toolchain_toml_present": false,
+      "env_template_present": false,
+      "package_json_present": false
+    }
+  },
+  "host_environment": {
+    "evidence_label": "verified_runtime",
+    "os_caption": "Microsoft Windows 11 Pro",
+    "os_version": "10.0.26200",
+    "os_build": "26200",
+    "os_architecture": "64-bit",
+    "cpu_name": "AMD Ryzen 5 7500F 6-Core Processor",
+    "cpu_physical_cores": 6,
+    "cpu_logical_processors": 12,
+    "ram_bytes": 33948598272,
+    "ram_gb": 31.62
+  },
+  "toolchain": {
+    "evidence_label": "verified_runtime",
+    "rust": {
+      "rustc": {
+        "present": true,
+        "exit_code": 0,
+        "path": "C:\\Users\\bjo16\\.cargo\\bin\\rustc.exe",
+        "output": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+      },
+      "cargo": {
+        "present": true,
+        "exit_code": 0,
+        "path": "C:\\Users\\bjo16\\.cargo\\bin\\cargo.exe",
+        "output": "cargo 1.100.1 (3acc79c0c 2026-11-05)"
+      },
+      "rustup": {
+        "present": true,
+        "exit_code": 0,
+        "path": "C:\\Users\\bjo16\\.cargo\\bin\\rustup.exe",
+        "default_host": "x86_64-pc-windows-msvc",
+        "rustup_home": "Z:\\.rustup",
+        "active_toolchain": "stable-x86_64-pc-windows-msvc",
+        "installed_toolchains": [
+          "stable-x86_64-pc-windows-msvc",
+          "1.99.1-x86_64-pc-windows-msvc"
+        ],
+        "installed_targets": [
+          "wasm32-unknown-unknown",
+          "x86_64-pc-windows-msvc",
+          "x86_64-unknown-linux-gnu"
+        ]
+      },
+      "loco": {
+        "present": true,
+        "exit_code": 0,
+        "path": "C:\\Users\\bjo16\\.cargo\\bin\\loco.exe",
+        "output": "loco 1.2.0"
+      }
+    },
+    "general_tools": {
+      "git": {
+        "present": true,
+        "exit_code": 0,
+        "path": "C:\\Program Files\\Git\\cmd\\git.exe",
+        "output": "git version 2.56.0.windows.2"
+      },
+      "docker": {
+        "present": true,
+        "exit_code": 0,
+        "path": "Z:\\Docker\\DockerDesktop\\resources\\bin\\docker.exe",
+        "output": "Docker version 29.9.3, build 5457199"
+      },
+      "python": {
+        "present": true,
+        "exit_code": 0,
+        "path": "C:\\Users\\bjo16\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "output": "Python 3.12.10"
+      },
+      "node": {
+        "present": true,
+        "exit_code": 0,
+        "path": "C:\\nvm4w\\nodejs\\node.exe",
+        "output": "v26.14.0"
+      },
+      "bun": {
+        "present": true,
+        "exit_code": 0,
+        "path": "C:\\Users\\bjo16\\AppData\\Local\\vite-plus\\data\\fallback-bin\\bun.exe",
+        "output": "1.4.5"
+      },
+      "npm": {
+        "present": true,
+        "functional": false,
+        "exit_code": 1,
+        "path": "C:\\Users\\bjo16\\AppData\\Local\\vite-plus\\data\\fallback-bin\\npm.exe",
+        "output": "vp: Tool 'npm' not found: Tool 'npm' not found at C:\\Users\\bjo16\\AppData\\Local\\nvm\\v26.14.0\\npm.cmd"
+      }
+    },
+    "missing_tools": [
+      {
+        "name": "dx",
+        "present": false,
+        "role": "Dioxus CLI for desktop/web frontend development"
+      },
+      {
+        "name": "psql",
+        "present": false,
+        "role": "PostgreSQL client CLI"
+      },
+      {
+        "name": "sqlite3",
+        "present": false,
+        "role": "SQLite CLI for local DB inspection/migrations"
+      },
+      {
+        "name": "ffmpeg",
+        "present": false,
+        "role": "Media processing CLI (MoneyPrinterTurbo / content pipeline)"
+      },
+      {
+        "name": "wg",
+        "present": false,
+        "role": "WireGuard CLI for network/VPN management"
+      }
+    ]
+  },
+  "m00_repository_audit_checklist": [
+    {
+      "item_number": 1,
+      "blueprint_line": 3248,
+      "requirement": "Record repository URL, local path, branch, commit SHA and dirty working-tree status.",
+      "status": "audited",
+      "evidence_label": "verified_runtime",
+      "finding": "Local path is z:\\RZ\\repository\\experiments\\mw-crayon. Not a git repository (is_git_repo: false, repository_url: null, branch: null, repository_commit: null, dirty_working_tree: null).",
+      "command": "git status; Test-Path .git",
+      "output": "fatal: not a git repository (or any of the parent directories): .git (exit 128); IS_GIT_DIR=False"
+    },
+    {
+      "item_number": 2,
+      "blueprint_line": 3249,
+      "requirement": "Inventory all workspace/package manifests.",
+      "status": "audited",
+      "evidence_label": "verified_source",
+      "finding": "Zero Cargo.toml, package.json, or other build/package manifests exist. Only planning/blueprint artifacts exist under .brain/ and .plan/.",
+      "command": "Get-ChildItem -Path 'z:\\RZ\\repository\\experiments\\mw-crayon' -Recurse -Force",
+      "output": "15 files total: .brain/BLUEPRINT.md, .brain/CRAYON_MASTER_TASK_SCHEMA_v1.json, and 13 TaskOS plan files under .plan/."
+    },
+    {
+      "item_number": 3,
+      "blueprint_line": 3250,
+      "requirement": "Record Rust toolchain, target triples, cargo aliases and build profiles.",
+      "status": "audited",
+      "evidence_label": "verified_runtime",
+      "finding": "Host Rust toolchain is rustc 1.100.1 / cargo 1.100.1 (stable-x86_64-pc-windows-msvc), targets: wasm32-unknown-unknown, x86_64-pc-windows-msvc, x86_64-unknown-linux-gnu. No workspace .cargo/config.toml, cargo aliases, or build profiles exist.",
+      "command": "rustc --version; cargo --version; rustup show",
+      "output": "rustc 1.100.1 (20ddd0171 2026-11-25); cargo 1.100.1 (3acc79c0c 2026-11-05); active stable-x86_64-pc-windows-msvc"
+    },
+    {
+      "item_number": 4,
+      "blueprint_line": 3251,
+      "requirement": "Record exact Loco, ORM, SQLx, Axum/Tower and desktop framework versions.",
+      "status": "audited",
+      "evidence_label": "verified_runtime",
+      "finding": "Global loco CLI is loco 1.2.0. No Cargo.toml/Cargo.lock exists in workspace, so ORM (SeaORM), SQLx, Axum/Tower, and desktop framework (Dioxus/GPUI/Tauri) versions are not_applicable in workspace yet.",
+      "command": "loco --version",
+      "output": "loco 1.2.0"
+    },
+    {
+      "item_number": 5,
+      "blueprint_line": 3252,
+      "requirement": "Inspect Cargo features and optional dependencies.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No Cargo.toml exists in the workspace.",
+      "command": "Get-ChildItem -Recurse -Filter Cargo.toml",
+      "output": "0 matches"
+    },
+    {
+      "item_number": 6,
+      "blueprint_line": 3253,
+      "requirement": "Record current database engine, migrations and seed strategy.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No application database config, migrations/, or seed scripts exist. Only TaskOS internal metadata DB (.plan/.brain/taskos.sqlite, 253952 bytes) is present.",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "No migrations/ directory; no DB config files."
+    },
+    {
+      "item_number": 7,
+      "blueprint_line": 3254,
+      "requirement": "Inventory controllers, services, models, workers, tasks, initializers and config.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No src/ directory or backend code exists in the workspace.",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "0 source files"
+    },
+    {
+      "item_number": 8,
+      "blueprint_line": 3255,
+      "requirement": "Inventory desktop/frontend routes, components, themes, assets and state patterns.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No desktop or frontend source code, routes, components, themes, or assets exist in the workspace.",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "0 frontend/desktop files"
+    },
+    {
+      "item_number": 9,
+      "blueprint_line": 3256,
+      "requirement": "Record current API routes and DTOs.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No API routes or DTOs exist in the workspace.",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "0 API source files"
+    },
+    {
+      "item_number": 10,
+      "blueprint_line": 3257,
+      "requirement": "Inspect auth, session and permission implementation.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No auth, session, or permission implementation exists in the workspace.",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "0 auth source files"
+    },
+    {
+      "item_number": 11,
+      "blueprint_line": 3258,
+      "requirement": "Inspect test count, test commands, fixtures and failures.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No tests/, test files, or fixtures exist in the workspace (0 tests).",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "0 test files"
+    },
+    {
+      "item_number": 12,
+      "blueprint_line": 3259,
+      "requirement": "Inspect formatting, clippy, CI workflows and release process.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No rustfmt.toml, clippy.toml, .github/workflows/, or release scripts exist in the workspace.",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "0 CI/lint config files"
+    },
+    {
+      "item_number": 13,
+      "blueprint_line": 3260,
+      "requirement": "Inspect Docker/Compose, deployment files and environment templates.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No Dockerfile, docker-compose.yml, deployment manifests, or .env.example templates exist in the workspace.",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "0 Docker/deployment/env files"
+    },
+    {
+      "item_number": 14,
+      "blueprint_line": 3261,
+      "requirement": "Identify secrets accidentally committed or exposed in examples.",
+      "status": "audited",
+      "evidence_label": "verified_source",
+      "finding": "No git history, no source code, and no .env/example files exist. Only blueprint/schema docs and TaskOS plan metadata are present; zero secrets exposed.",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "No .env, key, or credential files present."
+    },
+    {
+      "item_number": 15,
+      "blueprint_line": 3262,
+      "requirement": "Identify duplicate modules, unused dependencies, placeholder code and TODOs.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "No source modules or dependency manifests exist in the workspace.",
+      "command": "Get-ChildItem -Recurse -Force",
+      "output": "0 source modules"
+    },
+    {
+      "item_number": 16,
+      "blueprint_line": 3263,
+      "requirement": "Run baseline format/check/test/lint commands without changing source.",
+      "status": "audited",
+      "evidence_label": "not_applicable",
+      "finding": "Baseline cargo fmt/check/test/clippy commands cannot run because no Cargo.toml or Rust crate exists in the workspace.",
+      "command": "Get-ChildItem -Recurse -Filter Cargo.toml",
+      "output": "0 Cargo.toml files; baseline build/test deferred until M02 scaffold."
+    },
+    {
+      "item_number": 17,
+      "blueprint_line": 3264,
+      "requirement": "Record OS/tooling prerequisites and reproducibility gaps.",
+      "status": "audited",
+      "evidence_label": "verified_runtime",
+      "finding": "Host is Windows 11 Pro (10.0.26200, 6C/12T Ryzen 5 7500F, 31.62 GB RAM). Missing CLIs: dx, psql, sqlite3, ffmpeg, wg. npm shim is broken (exit 1 via vite-plus fallback). Reproducibility gaps: no .git, no rust-toolchain.toml, no Cargo workspace/lockfile.",
+      "command": "Get-CimInstance + Get-Command tool probes",
+      "output": "Missing: dx, psql, sqlite3, ffmpeg, wg; Broken: npm (exit 1); Absent: .git, rust-toolchain.toml, Cargo.toml."
+    }
+  ],
+  "reproducibility_gaps": [
+    {
+      "gap": "No Git repository initialized",
+      "severity": "high",
+      "evidence_label": "verified_runtime",
+      "detail": "Workspace has no .git directory; git status exits 128. Commits, branches, and provenance cannot be tracked until initialized."
+    },
+    {
+      "gap": "No rust-toolchain.toml",
+      "severity": "medium",
+      "evidence_label": "verified_source",
+      "detail": "Host uses stable-x86_64-pc-windows-msvc (rustc 1.100.1) by default without a repo-pinned toolchain file."
+    },
+    {
+      "gap": "No Cargo workspace or lockfile",
+      "severity": "high",
+      "evidence_label": "verified_source",
+      "detail": "Zero Cargo.toml / Cargo.lock files exist; baseline cargo check/test/clippy cannot execute."
+    },
+    {
+      "gap": "Missing required domain/platform CLIs",
+      "severity": "medium",
+      "evidence_label": "verified_runtime",
+      "detail": "dx (Dioxus), psql (PostgreSQL), sqlite3, ffmpeg (media pipeline), and wg (WireGuard) are not installed on PATH."
+    },
+    {
+      "gap": "Broken npm shim",
+      "severity": "low",
+      "evidence_label": "verified_runtime",
+      "detail": "npm resolves to vite-plus fallback-bin\\npm.exe which fails with exit 1 looking for C:\\Users\\bjo16\\AppData\\Local\\nvm\\v26.14.0\\npm.cmd (bun 1.4.5 and node v26.14.0 work)."
+    }
+  ]
+}
