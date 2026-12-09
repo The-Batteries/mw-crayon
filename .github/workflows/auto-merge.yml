@@ -1,0 +1,36 @@
+name: CRAYON Auto Merge
+
+on:
+  workflow_run:
+    workflows: ["CRAYON CI"]
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge:
+    name: Merge PR when CI succeeds
+    runs-on: ubuntu-latest
+    if: >-
+      ${{ github.event.workflow_run.conclusion == 'success' &&
+          github.event.workflow_run.head_branch != 'main' }}
+    steps:
+      - name: Enable auto-merge and merge safe PRs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
+        run: |
+          pr=$(gh api repos/$GITHUB_REPOSITORY/commits/$HEAD_SHA/pulls \
+            --jq '.[] | select(.state == "open" and .draft == false) | .number' | head -n 1)
+          if [ -z "$pr" ]; then
+            echo "No open PR for $HEAD_SHA"
+            exit 0
+          fi
+          if [ "$HEAD_REPO" != "$GITHUB_REPOSITORY" ]; then
+            echo "Foreign PR $pr; skipping auto merge"
+            exit 0
+          fi
+          gh pr merge "$pr" --auto --squash

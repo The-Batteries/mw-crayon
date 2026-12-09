@@ -9,8 +9,50 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: release-${{ github.ref_name }}
+  cancel-in-progress: false
+
 jobs:
-  build-release:
+  windows-installers:
+    name: Windows MSI + NSIS Installers
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: oven-sh/setup-bun@v2
+      - uses: Swatinem/rust-cache@v2
+      - name: Build Web Dist
+        working-directory: apps/web
+        run: |
+          bun install --frozen-lockfile || bun install
+          bun run build
+      - name: Install Tauri CLI
+        run: cargo install tauri-cli --version "^2" --locked
+      - name: Build MSI and NSIS
+        working-directory: apps/desktop
+        run: cargo tauri build --bundles msi,nsis
+      - name: Package artifacts and SHA256SUMS
+        shell: pwsh
+        run: |
+          $version = $env:GITHUB_REF_NAME -replace '^v', ''
+          if ($version -notmatch '^\d+\.\d+\.\d+$') {
+            $version = (Get-Content apps/desktop/tauri.conf.json -Raw | ConvertFrom-Json).version
+          }
+          ./scripts/release-package.ps1 -Version $version -SkipInstallTest
+      - uses: actions/upload-artifact@v4
+        with:
+          name: crayon-windows-installers
+          path: release/
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release/*.msi
+            release/*-setup.exe
+            release/*SHA256SUMS.txt
+          generate_release_notes: true
+
+  linux-server:
     name: Build Release Binary & Web Dist
     runs-on: ubuntu-latest
     steps:
@@ -38,3 +80,16 @@ jobs:
         with:
           files: crayon-linux-amd64.tar.gz
           generate_release_notes: true
+
+  coolify-production:
+    name: Trigger Coolify Production Deploy
+    needs: [windows-installers, linux-server]
+    runs-on: ubuntu-latest
+    if: ${{ vars.COOLIFY_DEPLOY_ENABLED == 'true' }}
+    env:
+      COOLIFY_WEBHOOK_URL: ${{ secrets.COOLIFY_WEBHOOK_URL }}
+    steps:
+      - name: Call Coolify deploy webhook
+        run: |
+          test -n "$COOLIFY_WEBHOOK_URL"
+          curl --fail --silent --show-error --request POST "$COOLIFY_WEBHOOK_URL"
